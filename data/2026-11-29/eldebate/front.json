@@ -1,0 +1,152 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3329,
+ "bytes": 252816,
+ "hotspots": [
+  {
+   "n": 7,
+   "title": "Qué es y cómo funciona la Ley D'Hondt",
+   "x": 67.857,
+   "y": 28.657,
+   "w": 15.714,
+   "h": 2.734
+  },
+  {
+   "n": 4,
+   "title": "Estos serán los resultados de las elecciones generales del 29N según los últimos datos",
+   "x": 16.429,
+   "y": 28.657,
+   "w": 15.714,
+   "h": 4.236
+  },
+  {
+   "n": 6,
+   "title": "El pueblo que vota en un tiempo récord: ¿conseguirá hacerlo en menos de 26 segundos?",
+   "x": 50.714,
+   "y": 28.657,
+   "w": 15.714,
+   "h": 4.236
+  },
+  {
+   "n": 13,
+   "title": "Cómo influyen el voto en blanco, el voto nulo y la abstención en las elecciones de este 29N",
+   "x": 16.429,
+   "y": 68.219,
+   "w": 21.429,
+   "h": 3.184
+  },
+  {
+   "n": 14,
+   "title": "Cuánto cobrarán los nuevos diputados tras las elecciones generales del 29 de noviembre",
+   "x": 39.286,
+   "y": 68.219,
+   "w": 21.429,
+   "h": 3.184
+  },
+  {
+   "n": 9,
+   "title": "¿Cómo acaban dentro de las urnas los votos emitidos por correo en las elecciones?",
+   "x": 16.429,
+   "y": 50.195,
+   "w": 21.643,
+   "h": 3.184
+  },
+  {
+   "n": 5,
+   "title": "Así queda la batalla final por los últimos escaños en juego en cada provincia, según las últimas encuestas",
+   "x": 33.571,
+   "y": 28.657,
+   "w": 15.714,
+   "h": 5.257
+  },
+  {
+   "n": 10,
+   "title": "Fuerzas de Seguridad y Ejército activan un dispositivo preventivo en Ceuta para evitar nuevas entradas el 29N",
+   "x": 39.143,
+   "y": 50.195,
+   "w": 21.643,
+   "h": 3.935
+  },
+  {
+   "n": 17,
+   "title": "Qué necesito para votar en las elecciones generales este 29 de noviembre",
+   "x": 50.714,
+   "y": 72.634,
+   "w": 15.714,
+   "h": 9.162
+  },
+  {
+   "n": 16,
+   "title": "El censo, la identidad y las urnas de Sánchez: nueve meses de revelaciones de El Debate",
+   "x": 33.571,
+   "y": 72.634,
+   "w": 15.714,
+   "h": 9.432
+  },
+  {
+   "n": 8,
+   "title": "Las 7 cuestiones capitales que se juega España en estas elecciones",
+   "x": 16.429,
+   "y": 45.599,
+   "w": 44.286,
+   "h": 3.605
+  },
+  {
+   "n": 18,
+   "title": "Sánchez pasará el día pendiente de Cataluña, donde se juega gran parte de sus opciones de continuidad",
+   "x": 67.857,
+   "y": 72.634,
+   "w": 15.714,
+   "h": 10.934
+  },
+  {
+   "n": 15,
+   "title": "Lo que Sánchez teme el día después: el banquillo de Begoña, el rescate de Plus Ultra, las 'cloacas', Ceuta y la financiación ilegal del PSOE",
+   "x": 16.429,
+   "y": 72.634,
+   "w": 15.714,
+   "h": 10.934
+  },
+  {
+   "n": 11,
+   "title": "José Bono, el sanchista repentino que se juega «mucho» este 29-N",
+   "x": 16.429,
+   "y": 55.392,
+   "w": 21.429,
+   "h": 10.063
+  },
+  {
+   "n": 3,
+   "title": "Una web pide a los ciudadanos fotografiar las actas electorales para verificar el recuento del 29-N",
+   "x": 62.143,
+   "y": 12.767,
+   "w": 21.429,
+   "h": 10.574
+  },
+  {
+   "n": 19,
+   "title": "«La IA ofensiva y la amenaza cuántica no son ciencia ficción. Son un peligro más que real»",
+   "x": 16.429,
+   "y": 84.8,
+   "w": 21.429,
+   "h": 11.235
+  },
+  {
+   "n": 12,
+   "title": "Entrambasaguas y Jamardo alertan tras las últimas imputaciones : «Correos está bajo la sombra de la sospecha»",
+   "x": 39.286,
+   "y": 55.392,
+   "w": 21.429,
+   "h": 11.595
+  },
+  {
+   "n": 20,
+   "title": "Treinta minutos en el infierno de Irak: la emboscada en la que siete agentes del CNI dieron su vida por España",
+   "x": 39.286,
+   "y": 84.8,
+   "w": 21.429,
+   "h": 11.595
+  }
+ ]
+}

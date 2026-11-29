@@ -1,0 +1,136 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4962,
+ "bytes": 501896,
+ "hotspots": [
+  {
+   "n": 5,
+   "title": "Última hora de las elecciones generales",
+   "x": 16,
+   "y": 2.499,
+   "w": 15.143,
+   "h": 1.008
+  },
+  {
+   "n": 6,
+   "title": "¿De qué partido político estás más cerca?",
+   "x": 33.643,
+   "y": 2.499,
+   "w": 15.143,
+   "h": 1.008
+  },
+  {
+   "n": 7,
+   "title": "Lo que dicen las últimas encuestas",
+   "x": 51.286,
+   "y": 2.499,
+   "w": 15.143,
+   "h": 1.008
+  },
+  {
+   "n": 13,
+   "title": "De la ruptura con Rajoy al horizonte con Feijóo: el examen a un Vox renovado que aspira a su mejor marca histórica",
+   "x": 53.357,
+   "y": 96.292,
+   "w": 16.214,
+   "h": 1.29
+  },
+  {
+   "n": 9,
+   "title": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
+   "x": 53.357,
+   "y": 94.035,
+   "w": 16.214,
+   "h": 1.612
+  },
+  {
+   "n": 20,
+   "title": "El primer chispazo de 2027, el año del cortocircuito",
+   "x": 46.857,
+   "y": 27.529,
+   "w": 19.5,
+   "h": 1.653
+  },
+  {
+   "n": 18,
+   "title": "La batalla de Frederiksen contra el 'Gran Reemplazo' para salvar el estado de bienestar danés",
+   "x": 46.857,
+   "y": 21.524,
+   "w": 19.5,
+   "h": 2.076
+  },
+  {
+   "n": 14,
+   "title": "Cómo el giro a la emoción y a la épica dio una vida extra a Colau frente al llamamiento al \"voto útil\" de Sánchez",
+   "x": 73.357,
+   "y": 11.387,
+   "w": 19.5,
+   "h": 2.076
+  },
+  {
+   "n": 12,
+   "title": "Estrategia. Feijóo se vuelca en la disputa del voto joven con Vox: \"Los problemas no se solucionan con fiereza, sino con gestión\"",
+   "x": 29.214,
+   "y": 18.138,
+   "w": 41.571,
+   "h": 1.149
+  },
+  {
+   "n": 19,
+   "title": "Así se sube el sueldo en campaña a los empleados públicos con 9.700 millones sin tener Presupuestos: decreto-ley, crédito extra y al BOE",
+   "x": 46.857,
+   "y": 24.325,
+   "w": 19.5,
+   "h": 2.479
+  },
+  {
+   "n": 16,
+   "title": "Economía. Así convenció Hernández de Cos incluso a los halcones del norte para presidir el BCE",
+   "x": 7.143,
+   "y": 32.749,
+   "w": 37.143,
+   "h": 1.491
+  },
+  {
+   "n": 10,
+   "title": "La vivienda, en el centro para el voto joven: \"No creo que nunca pueda comprarme una casa\"",
+   "x": 29.214,
+   "y": 16.586,
+   "w": 41.571,
+   "h": 1.411
+  },
+  {
+   "n": 15,
+   "title": "Hernández de Cos, un \"milagro político\" y el primer español en llegar a la cima de la política económica europea",
+   "x": 7.143,
+   "y": 30.814,
+   "w": 37.143,
+   "h": 1.773
+  },
+  {
+   "n": 2,
+   "title": "Alberto Núñez Feijóo",
+   "x": 7.143,
+   "y": 8.585,
+   "w": 19.5,
+   "h": 4.615
+  },
+  {
+   "n": 3,
+   "title": "La Esperanza de María",
+   "x": 73.357,
+   "y": 14.188,
+   "w": 19.5,
+   "h": 5.885
+  },
+  {
+   "n": 1,
+   "title": "Elecciones generales",
+   "x": 7.143,
+   "y": 4.172,
+   "w": 85.714,
+   "h": 4.232
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2820,
+ "bytes": 208994,
+ "hotspots": [
+  {
+   "n": 19,
+   "title": "Aquí hay consenso. PP, PSOE, Vox y Frente Amplio 'acuerdan' controlar los pisos turísticos ilegales",
+   "x": 8.857,
+   "y": 68.688,
+   "w": 26.286,
+   "h": 2.163
+  },
+  {
+   "n": 15,
+   "title": "El 29-N de los periódicos y los tebeos",
+   "x": 64.857,
+   "y": 34.61,
+   "w": 26.286,
+   "h": 3.794
+  },
+  {
+   "n": 16,
+   "title": "Pese al ruido, nuestro proceso electoral es seguro",
+   "x": 64.857,
+   "y": 48.014,
+   "w": 26.286,
+   "h": 3.794
+  },
+  {
+   "n": 13,
+   "title": "El PP enmienda el triunfalismo de las generales del 23 y avisa de que \"al menos 30 escaños se deciden en foto finish\"",
+   "x": 8.857,
+   "y": 40.319,
+   "w": 26.286,
+   "h": 5.248
+  },
+  {
+   "n": 18,
+   "title": "Jaime Luque: \"Los políticos prefieren ser criticados por no hacer nada a atreverse a gestionar el mercado inmobiliario\"",
+   "x": 8.857,
+   "y": 62.872,
+   "w": 26.286,
+   "h": 5.248
+  },
+  {
+   "n": 1,
+   "title": "Elecciones Generales 2026",
+   "x": 8.857,
+   "y": 46.135,
+   "w": 26.286,
+   "h": 6.383
+  },
+  {
+   "n": 20,
+   "title": "La Justicia investiga el uso de 3.263 M de dinero público en las 9 tramas de corrupción",
+   "x": 8.857,
+   "y": 79.433,
+   "w": 19.714,
+   "h": 16.312
+  },
+  {
+   "n": 11,
+   "title": "Sí o no a Sánchez y a la legislatura del muro: 38 millones de españoles, llamados a votar",
+   "x": 8.857,
+   "y": 25.816,
+   "w": 82.286,
+   "h": 7.482
+  },
+  {
+   "n": 17,
+   "title": "Balance de la vivienda tras ocho años del PSOE: correr cada vez más rápido para seguir en el mismo sitio",
+   "x": 8.857,
+   "y": 56.17,
+   "w": 54.286,
+   "h": 19.574
+  }
+ ]
+}
