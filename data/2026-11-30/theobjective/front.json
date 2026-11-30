@@ -1,0 +1,32 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 1754,
+ "bytes": 86452,
+ "hotspots": [
+  {
+   "n": 16,
+   "title": "El PP rubrica su victoria en el Senado aunque no alcanza los tres quintos de la cámara con Vox",
+   "x": 39.286,
+   "y": 75.029,
+   "w": 22.714,
+   "h": 18.13
+  },
+  {
+   "n": 20,
+   "title": "«Misión cumplida, hemos echado a Sánchez»: Vox será determinante con 52 escaños",
+   "x": 14.5,
+   "y": 54.903,
+   "w": 22.714,
+   "h": 18.415
+  },
+  {
+   "n": 17,
+   "title": "España pone fin a la era Sánchez",
+   "x": 14.5,
+   "y": 42.873,
+   "w": 71.071,
+   "h": 9.749
+  }
+ ]
+}

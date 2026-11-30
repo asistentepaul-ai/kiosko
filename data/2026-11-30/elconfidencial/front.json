@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2045,
+ "bytes": 138556,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "España vota en defensa propia: fin de la era Sánchez",
+   "x": 64.857,
+   "y": 47.237,
+   "w": 26.286,
+   "h": 5.232
+  },
+  {
+   "n": 11,
+   "title": "Caída del régimen y el futuro (dramático) de Sánchez",
+   "x": 64.857,
+   "y": 54.083,
+   "w": 26.286,
+   "h": 5.232
+  },
+  {
+   "n": 12,
+   "title": "A la p... calle, señor presidente",
+   "x": 64.857,
+   "y": 60.929,
+   "w": 26.286,
+   "h": 5.232
+  },
+  {
+   "n": 13,
+   "title": "Feijóo no viene a cargarse el Estado del Bienestar",
+   "x": 64.857,
+   "y": 67.775,
+   "w": 26.286,
+   "h": 5.232
+  },
+  {
+   "n": 14,
+   "title": "\"¡Sonreíd, Sánchez es pasado!\": el PP enloquece, Génova estalla de alegría",
+   "x": 8.857,
+   "y": 78.142,
+   "w": 19.286,
+   "h": 15.99
+  },
+  {
+   "n": 15,
+   "title": "Vox es el partido que más sube y Abascal celebra ser la llave: \"Misión cumplida\"",
+   "x": 29.857,
+   "y": 78.142,
+   "w": 19.286,
+   "h": 15.99
+  },
+  {
+   "n": 16,
+   "title": "Las fuerzas territoriales y el aguante socialista dejan al Frente Amplio en los huesos",
+   "x": 50.857,
+   "y": 78.142,
+   "w": 19.286,
+   "h": 15.99
+  },
+  {
+   "n": 17,
+   "title": "Podemos culmina su final con la dimisión de Montero y el PNV pierde el grupo propio",
+   "x": 71.857,
+   "y": 78.142,
+   "w": 19.286,
+   "h": 15.99
+  },
+  {
+   "n": 7,
+   "title": "De Ceuta a Urda y el extraño caso del PSOE en Melilla: las urnas de la tragedia empujan el cambio",
+   "x": 8.857,
+   "y": 28.313,
+   "w": 82.286,
+   "h": 5.477
+  },
+  {
+   "n": 9,
+   "title": "Sánchez no dimite en la noche electoral pese a lo duro de su derrota y las voces internas que piden su salida",
+   "x": 8.857,
+   "y": 68.264,
+   "w": 54.286,
+   "h": 8.704
+  },
+  {
+   "n": 8,
+   "title": "España vota contra el sanchismo y encarga a Feijóo y Abascal el fin de la política del muro",
+   "x": 8.857,
+   "y": 35.11,
+   "w": 82.286,
+   "h": 10.318
+  }
+ ]
+}
