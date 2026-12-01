@@ -1,0 +1,80 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2843,
+ "bytes": 225934,
+ "hotspots": [
+  {
+   "n": 1,
+   "title": "Pedro Sánchez dimite",
+   "x": 8.857,
+   "y": 72.388,
+   "w": 26.286,
+   "h": 2.146
+  },
+  {
+   "n": 13,
+   "title": "No hay 14 millones de fascistas",
+   "x": 64.857,
+   "y": 33.873,
+   "w": 26.286,
+   "h": 3.764
+  },
+  {
+   "n": 14,
+   "title": "Un adiós útil, necesario y oportuno",
+   "x": 64.857,
+   "y": 38.797,
+   "w": 26.286,
+   "h": 3.764
+  },
+  {
+   "n": 20,
+   "title": "Rabat supedita la primera visita de Feijóo a que apoye su plan para el Sahara",
+   "x": 8.857,
+   "y": 88.252,
+   "w": 19.714,
+   "h": 5.206
+  },
+  {
+   "n": 15,
+   "title": "¿Oleada fascista? España tiene la derecha radical más pequeña de Europa",
+   "x": 64.857,
+   "y": 43.721,
+   "w": 26.286,
+   "h": 4.608
+  },
+  {
+   "n": 11,
+   "title": "Una oferta de Harvard, entre los planes de futuro del ex secretario general tras su segunda dimisión en el partido",
+   "x": 8.857,
+   "y": 42.314,
+   "w": 26.286,
+   "h": 9.145
+  },
+  {
+   "n": 17,
+   "title": "Vox avanza en el \"Saint-Denis de Madrid\": cómo Abascal se hizo fuerte en Parla y rebasó el 20% de los votos",
+   "x": 8.857,
+   "y": 61.695,
+   "w": 26.286,
+   "h": 10.13
+  },
+  {
+   "n": 19,
+   "title": "Los servicios de información españoles investigan una posible injerencia marroquí el 29-N para entregar Melilla al PSOE",
+   "x": 8.857,
+   "y": 79.599,
+   "w": 19.714,
+   "h": 16.18
+  },
+  {
+   "n": 10,
+   "title": "Bolaños gana enteros para suceder a Sánchez ante la resistencia de Salvador Illa y mientras Lastra empieza a postularse",
+   "x": 8.857,
+   "y": 33.873,
+   "w": 54.286,
+   "h": 19.416
+  }
+ ]
+}

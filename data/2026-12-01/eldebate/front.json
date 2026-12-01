@@ -1,0 +1,136 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3047,
+ "bytes": 230826,
+ "hotspots": [
+  {
+   "n": 9,
+   "title": "Colau y los restos del naufragio: qué le espera ahora a Frente Amplio tras su mal resultado en las elecciones",
+   "x": 62.143,
+   "y": 27.076,
+   "w": 21.429,
+   "h": 2.822
+  },
+  {
+   "n": 10,
+   "title": "Esplendor y caída de Pedro Sánchez: la trayectoria del líder del PSOE hasta su dimisión",
+   "x": 62.143,
+   "y": 29.898,
+   "w": 21.429,
+   "h": 2.822
+  },
+  {
+   "n": 14,
+   "title": "Cómo afectará el cambio de gobierno al posible regreso del Rey Juan Carlos",
+   "x": 67.857,
+   "y": 46.012,
+   "w": 15.714,
+   "h": 4.923
+  },
+  {
+   "n": 20,
+   "title": "Felipe González: «Estaría dispuesto a participar en un debate para recuperar al PSOE y un proyecto para España»",
+   "x": 39.286,
+   "y": 91.762,
+   "w": 21.429,
+   "h": 4.299
+  },
+  {
+   "n": 6,
+   "title": "Los dos escaños que aún pueden cambiar de manos tras el escrutinio definitivo",
+   "x": 16.429,
+   "y": 30.916,
+   "w": 21.643,
+   "h": 4.299
+  },
+  {
+   "n": 16,
+   "title": "La derecha también arrasa a la izquierda en las zonas de renta muy baja",
+   "x": 16.429,
+   "y": 72.662,
+   "w": 21.643,
+   "h": 4.299
+  },
+  {
+   "n": 17,
+   "title": "Así habrían quedado las elecciones si los votos de Alvise hubieran ido a PP y a Vox",
+   "x": 39.143,
+   "y": 72.662,
+   "w": 21.643,
+   "h": 5.415
+  },
+  {
+   "n": 8,
+   "title": "Marlaska volverá como juez adscrito al Supremo, sin dictar sentencias durante dos años, gracias a una 'puerta giratoria' de su propio Gobierno",
+   "x": 62.143,
+   "y": 19.856,
+   "w": 21.429,
+   "h": 5.907
+  },
+  {
+   "n": 7,
+   "title": "«PP y Vox tienen los mismos escaños que Rajoy en 2011... y sin amenaza de rescate»",
+   "x": 39.143,
+   "y": 30.916,
+   "w": 21.643,
+   "h": 5.973
+  },
+  {
+   "n": 11,
+   "title": "¿Cuáles son las fórmulas de pacto entre PP y Vox?: los escenarios tras el 29-N",
+   "x": 16.429,
+   "y": 39.514,
+   "w": 15.714,
+   "h": 9.485
+  },
+  {
+   "n": 15,
+   "title": "El mapa del avance de la derecha en España, municipio a municipio",
+   "x": 16.429,
+   "y": 67.903,
+   "w": 44.286,
+   "h": 3.643
+  },
+  {
+   "n": 12,
+   "title": "Los errores de cálculo del pacto PP-Vox que les alejan de la mayoría de tres quintos del Senado",
+   "x": 33.571,
+   "y": 39.514,
+   "w": 15.714,
+   "h": 10.305
+  },
+  {
+   "n": 13,
+   "title": "Los ocho años de Tezanos al servicio del sanchismo: infló al PSOE en el 70 % de las elecciones mientras quitaba 5 puntos al PP",
+   "x": 50.714,
+   "y": 39.514,
+   "w": 15.714,
+   "h": 11.651
+  },
+  {
+   "n": 5,
+   "title": "Feijóo se marca Gobierno en enero y dos presupuestos frente a una izquierda en liquidación",
+   "x": 16.429,
+   "y": 25.369,
+   "w": 44.286,
+   "h": 4.463
+  },
+  {
+   "n": 19,
+   "title": "Los errores en cadena que han propiciado la debacle de Podemos, una década después de lograr 71 escaños",
+   "x": 39.286,
+   "y": 79.422,
+   "w": 21.429,
+   "h": 10.863
+  },
+  {
+   "n": 18,
+   "title": "El difícil horizonte que se abre para los Sánchez Gómez tras las elecciones generales",
+   "x": 16.429,
+   "y": 79.422,
+   "w": 21.429,
+   "h": 10.994
+  }
+ ]
+}

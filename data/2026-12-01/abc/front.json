@@ -1,0 +1,24 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 1588,
+ "bytes": 132368,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "Las claves que explican la victoria de Feijóo",
+   "x": 10.5,
+   "y": 89.106,
+   "w": 18.143,
+   "h": 3.338
+  },
+  {
+   "n": 18,
+   "title": "Cuatro millones de lectores eligieron ABC para seguir la cobertura del 29N",
+   "x": 51.071,
+   "y": 76.952,
+   "w": 18.143,
+   "h": 14.673
+  }
+ ]
+}
