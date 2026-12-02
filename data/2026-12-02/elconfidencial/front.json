@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3221,
+ "bytes": 224188,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "Directo. División socialista sobre elegir al nuevo líder antes o después de las municipales",
+   "x": 8.857,
+   "y": 38.311,
+   "w": 26.286,
+   "h": 1.894
+  },
+  {
+   "n": 13,
+   "title": "Comienzan las quinielas para fiscal general: de Alejandro Luzón a García-Panasco",
+   "x": 8.857,
+   "y": 42.813,
+   "w": 26.286,
+   "h": 2.67
+  },
+  {
+   "n": 12,
+   "title": "El miedo cambia de bando en RTVE, pero... no será fácil la revolución",
+   "x": 64.857,
+   "y": 34.306,
+   "w": 26.286,
+   "h": 3.322
+  },
+  {
+   "n": 18,
+   "title": "Murió 'Anotop at', ahora solo queda Núñez Feijóo",
+   "x": 64.857,
+   "y": 73.145,
+   "w": 26.286,
+   "h": 3.322
+  },
+  {
+   "n": 17,
+   "title": "La socialdemocracia en la era de la tecnología global",
+   "x": 64.857,
+   "y": 67.929,
+   "w": 26.286,
+   "h": 4.191
+  },
+  {
+   "n": 8,
+   "title": "La caída de Sánchez revuelve el PSOE-M y amenaza a Óscar López y Maroto",
+   "x": 8.857,
+   "y": 30.487,
+   "w": 26.286,
+   "h": 7.327
+  },
+  {
+   "n": 20,
+   "title": "Juan Bravo, Carlos Novillo, Paloma Martín... los 'ministrables' en las quinielas del ladrillo",
+   "x": 8.857,
+   "y": 85.005,
+   "w": 26.286,
+   "h": 8.941
+  },
+  {
+   "n": 14,
+   "title": "Feijóo busca un pacto de \"legislatura\" con Vox que asegure los PGE y los barones prevén que entre en el Gobierno",
+   "x": 8.857,
+   "y": 46.911,
+   "w": 26.286,
+   "h": 9.686
+  },
+  {
+   "n": 11,
+   "title": "Anatomía de un Fiasco Amplio: el barrio que pasó de votar a Sumar a votar al PP",
+   "x": 64.857,
+   "y": 23.036,
+   "w": 26.286,
+   "h": 10.245
+  },
+  {
+   "n": 16,
+   "title": "Antonio Casado. El sanchismo ha muerto: ¡Viva el PSOE!",
+   "x": 8.857,
+   "y": 62.713,
+   "w": 19.714,
+   "h": 14.281
+  },
+  {
+   "n": 6,
+   "title": "Muere Warren Buffett, el 'Oráculo de Omaha', a los 96 años",
+   "x": 8.857,
+   "y": 17.976,
+   "w": 82.286,
+   "h": 3.477
+  },
+  {
+   "n": 19,
+   "title": "¿Es posible construir un millón de viviendas en esta legislatura? Hay mimbres, pero falta estructura",
+   "x": 8.857,
+   "y": 79.137,
+   "w": 54.286,
+   "h": 17.138
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3741,
+ "bytes": 289238,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "El ex delegado del Gobierno en Ceuta, preguntado el 29J por Moncloa sobre la visita de Sánchez: \"Ya tarda\"",
+   "x": 32.429,
+   "y": 43.224,
+   "w": 17,
+   "h": 3.662
+  },
+  {
+   "n": 16,
+   "title": "Rusia apunta a los puentes de Kiev con misiles: al menos cinco muertos y más de 60 heridos",
+   "x": 68.714,
+   "y": 53.675,
+   "w": 17,
+   "h": 3.662
+  },
+  {
+   "n": 14,
+   "title": "Muere Warren Buffett, exdirector ejecutivo de Berkshire Hathaway, a los 96 años",
+   "x": 50.571,
+   "y": 57.792,
+   "w": 17,
+   "h": 4.731
+  },
+  {
+   "n": 18,
+   "title": "Huang afronta el escrutinio del Congreso por sus vínculos con una presunta espía china",
+   "x": 68.714,
+   "y": 69.848,
+   "w": 17,
+   "h": 4.731
+  },
+  {
+   "n": 7,
+   "title": "Los barones del PP se posicionan a favor de que Vox entre en el Gobierno",
+   "x": 44.5,
+   "y": 26.838,
+   "w": 17,
+   "h": 4.812
+  },
+  {
+   "n": 9,
+   "title": "El último desplante al Rey: Sánchez no le llamó para adelantarle su dimisión",
+   "x": 14.286,
+   "y": 47.34,
+   "w": 17,
+   "h": 5.239
+  },
+  {
+   "n": 11,
+   "title": "El juez descarta definitivamente investigar el \"enchufe\" de \"Miss Asturias\"",
+   "x": 50.571,
+   "y": 47.34,
+   "w": 17,
+   "h": 5.239
+  },
+  {
+   "n": 12,
+   "title": "Dos modelos de gestora",
+   "x": 68.714,
+   "y": 47.34,
+   "w": 17,
+   "h": 5.239
+  },
+  {
+   "n": 8,
+   "title": "El 29N en clave madrileña: Ayuso y Almeida sumarían más votos que toda la izquierda junta... pero podrían necesitar a Vox",
+   "x": 44.5,
+   "y": 36.835,
+   "w": 17,
+   "h": 5.293
+  },
+  {
+   "n": 15,
+   "title": "Más de 100 muertos tras naufragar en Mauritania un cayuco con 314 inmigrantes que viajaba hacia Canarias",
+   "x": 50.571,
+   "y": 67.736,
+   "w": 17,
+   "h": 5.293
+  },
+  {
+   "n": 19,
+   "title": "Un finlandés comparte el día en que su banco le ingresó por error 472 billones de euros: «Ni siquiera existe tanto dinero en el mundo»",
+   "x": 14.286,
+   "y": 90.377,
+   "w": 17,
+   "h": 6.415
+  },
+  {
+   "n": 20,
+   "title": "Aurelio Montes del Campo, bodeguero chileno, desmonta el mito de que los jóvenes beben menos vino: «Todos empezamos a tomarlo sobre los treinta»",
+   "x": 32.429,
+   "y": 90.377,
+   "w": 17,
+   "h": 6.415
+  },
+  {
+   "n": 17,
+   "title": "Rusia expulsa al agregado militar danés como medida de represalia",
+   "x": 68.714,
+   "y": 57.792,
+   "w": 17,
+   "h": 6.843
+  },
+  {
+   "n": 6,
+   "title": "El PSOE se divide para abordar la sucesión de Pedro Sánchez",
+   "x": 14.286,
+   "y": 22.721,
+   "w": 29.071,
+   "h": 6.228
+  },
+  {
+   "n": 5,
+   "title": "Feijóo pone rumbo a la Moncloa sin revancha ni olvido: «Va a levantar las alfombras»",
+   "x": 14.286,
+   "y": 10.425,
+   "w": 35.714,
+   "h": 7.378
+  },
+  {
+   "n": 13,
+   "title": "Interior presionó al delegado del Gobierno en Ceuta para que dijese que Marruecos estaba colaborando en la frontera",
+   "x": 14.286,
+   "y": 53.675,
+   "w": 35.143,
+   "h": 7.511
+  },
+  {
+   "n": 3,
+   "title": "El PP blinda cinco áreas del nuevo Gobierno frente a Vox",
+   "x": 14.286,
+   "y": 1.096,
+   "w": 71.429,
+   "h": 8.233
+  }
+ ]
+}

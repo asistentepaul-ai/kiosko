@@ -1,0 +1,88 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3020,
+ "bytes": 194532,
+ "hotspots": [
+  {
+   "n": 19,
+   "title": "La web que impulsa a Sánchez en la ONU incumple las normas de protección de datos",
+   "x": 40.357,
+   "y": 49.603,
+   "w": 20.571,
+   "h": 1.656
+  },
+  {
+   "n": 18,
+   "title": "Franco apoya a Sánchez para la ONU: su web no verifica quién firma",
+   "x": 40.357,
+   "y": 45.927,
+   "w": 20.571,
+   "h": 3.477
+  },
+  {
+   "n": 14,
+   "title": "El Gobierno cerró agosto con 13.200 millones de fondos europeos sin ejecutar",
+   "x": 50.786,
+   "y": 25.132,
+   "w": 34.786,
+   "h": 2.682
+  },
+  {
+   "n": 20,
+   "title": "Clamor en el PSOE para que Montero siga los pasos de Sánchez y dimita de sus cargos",
+   "x": 14.5,
+   "y": 89.735,
+   "w": 46.429,
+   "h": 2.119
+  },
+  {
+   "n": 10,
+   "title": "El PSOE ofrece a Armengol presidir la gestora del partido tras la dimisión de Sánchez",
+   "x": 14.5,
+   "y": 92.947,
+   "w": 46.429,
+   "h": 3.079
+  },
+  {
+   "n": 15,
+   "title": "Los funcionarios del 29-N, aliviados: alertar de los 500 verificadores evitó el amaño",
+   "x": 14.5,
+   "y": 29.139,
+   "w": 22.714,
+   "h": 9.669
+  },
+  {
+   "n": 16,
+   "title": "Feijóo investigará cuando sea investido el irregular aumento del voto al PSOE en Melilla",
+   "x": 39.286,
+   "y": 29.139,
+   "w": 22.714,
+   "h": 9.669
+  },
+  {
+   "n": 17,
+   "title": "‘Operación salvar a Alba’: ZP y su hija mayor buscan cómo exculpar a su hermana",
+   "x": 14.5,
+   "y": 39.801,
+   "w": 22.714,
+   "h": 11.954
+  },
+  {
+   "n": 13,
+   "title": "Un audio destapa el chantaje de UGT a denunciantes internos de acoso laboral",
+   "x": 14.5,
+   "y": 18.444,
+   "w": 34.786,
+   "h": 9.371
+  },
+  {
+   "n": 11,
+   "title": "Podemos se plantea la disolución del partido y convertirse en fundación o entidad cultural",
+   "x": 14.5,
+   "y": 11.589,
+   "w": 71.071,
+   "h": 5.861
+  }
+ ]
+}
