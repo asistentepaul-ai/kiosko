@@ -1,0 +1,88 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3148,
+ "bytes": 212970,
+ "hotspots": [
+  {
+   "n": 19,
+   "title": "Dónde comer el mejor cordero asado en Madrid",
+   "x": 63.214,
+   "y": 82.687,
+   "w": 7.571,
+   "h": 2.668
+  },
+  {
+   "n": 18,
+   "title": "La UCO pide investigar a Sánchez",
+   "x": 62.357,
+   "y": 76.715,
+   "w": 23.214,
+   "h": 4.257
+  },
+  {
+   "n": 17,
+   "title": "Tezanos gastó 28 millones en estudios externos pese a más que duplicar el presupuesto del CIS",
+   "x": 14.5,
+   "y": 81.989,
+   "w": 46.429,
+   "h": 2.891
+  },
+  {
+   "n": 20,
+   "title": "Cuatro de cada diez víctimas de violencia intrafamiliar en España son varones",
+   "x": 14.5,
+   "y": 87.008,
+   "w": 22.286,
+   "h": 9.18
+  },
+  {
+   "n": 13,
+   "title": "Begoña Gómez sale de su reclusión para buscar una casa a la que mudarse",
+   "x": 14.5,
+   "y": 25.572,
+   "w": 22.714,
+   "h": 9.371
+  },
+  {
+   "n": 14,
+   "title": "Dirigentes del PSOE impulsan a la alcaldesa de Palencia como líder: «Es hora de una mujer»",
+   "x": 39.286,
+   "y": 25.572,
+   "w": 22.714,
+   "h": 9.371
+  },
+  {
+   "n": 15,
+   "title": "Pillan a un mando de Tráfico ebrio con el coche oficial y en dirección contraria",
+   "x": 14.5,
+   "y": 35.896,
+   "w": 22.714,
+   "h": 9.371
+  },
+  {
+   "n": 16,
+   "title": "Pedro Sánchez nos ha hecho peores",
+   "x": 14.5,
+   "y": 48.094,
+   "w": 23.714,
+   "h": 11.086
+  },
+  {
+   "n": 11,
+   "title": "La UCO encuentra una reunión con el «gran jefe»: «Estuve con Sánchez y sus mariachis»",
+   "x": 14.5,
+   "y": 15.311,
+   "w": 34.786,
+   "h": 8.99
+  },
+  {
+   "n": 12,
+   "title": "Hallan un nexo entre la ‘cloaca’ de Sánchez y la consultora preferida de Zapatero",
+   "x": 50.786,
+   "y": 15.311,
+   "w": 34.786,
+   "h": 8.99
+  }
+ ]
+}

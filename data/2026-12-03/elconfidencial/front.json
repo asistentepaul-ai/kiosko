@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2672,
+ "bytes": 196672,
+ "hotspots": [
+  {
+   "n": 18,
+   "title": "Ayuso lee el panegírico del sanchismo con Pablo Motos",
+   "x": 43.857,
+   "y": 70.659,
+   "w": 19.286,
+   "h": 4.004
+  },
+  {
+   "n": 15,
+   "title": "Page respalda a la balear al frente de la gestora del PSOE como figura de consenso",
+   "x": 43.857,
+   "y": 52.246,
+   "w": 19.286,
+   "h": 4.903
+  },
+  {
+   "n": 16,
+   "title": "¿Reducir el número de ministerios sirve para algo? No es ahorro, es eficiencia",
+   "x": 43.857,
+   "y": 58.383,
+   "w": 19.286,
+   "h": 4.903
+  },
+  {
+   "n": 17,
+   "title": "El plan del PP para el CIS: mandato limitado, profunda renovación y ok del Congreso",
+   "x": 43.857,
+   "y": 64.521,
+   "w": 19.286,
+   "h": 4.903
+  },
+  {
+   "n": 20,
+   "title": "¿Está dispuesto Feijóo a ceder poder para salvar a España?",
+   "x": 64.857,
+   "y": 78.293,
+   "w": 26.286,
+   "h": 4.004
+  },
+  {
+   "n": 10,
+   "title": "Armengol presidirá la gestora del PSOE tras prometer consenso y puestos a los críticos mientras menguan los sanchistas",
+   "x": 8.857,
+   "y": 70.284,
+   "w": 33.286,
+   "h": 5.427
+  },
+  {
+   "n": 19,
+   "title": "Tatiana Abellán. Tiene el miedo muchos ojos. Perder las elecciones no es perder la democracia",
+   "x": 8.857,
+   "y": 78.293,
+   "w": 19.714,
+   "h": 17.216
+  },
+  {
+   "n": 12,
+   "title": "El documento acerca al PSOE a su \"inevitable\" imputación en plena guerra interna por la sucesión en el partido",
+   "x": 8.857,
+   "y": 34.993,
+   "w": 26.286,
+   "h": 14.671
+  },
+  {
+   "n": 13,
+   "title": "La Guardia Civil reúne \"22 indicios o evidencias\" sobre la implicación del presidente en la organización criminal",
+   "x": 36.857,
+   "y": 34.993,
+   "w": 26.286,
+   "h": 14.671
+  },
+  {
+   "n": 14,
+   "title": "Los wasaps de la 'dos' de Marlaska al delegado en Ceuta: \"Importante agradecer el trabajo marroquí\"",
+   "x": 64.857,
+   "y": 34.993,
+   "w": 26.286,
+   "h": 14.671
+  },
+  {
+   "n": 11,
+   "title": "La UCO acabó el informe sobre Sánchez hace un mes, pero lo frenó para no influir en el 29N",
+   "x": 8.857,
+   "y": 27.246,
+   "w": 82.286,
+   "h": 6.849
+  }
+ ]
+}

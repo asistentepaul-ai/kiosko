@@ -1,0 +1,24 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4161,
+ "bytes": 329470,
+ "hotspots": [
+  {
+   "n": 17,
+   "title": "La presidenta madrileña se sincera sobre los dos abortos que sufrió: «No estoy hecha para cuidar de una persona en concreto, sino a todas a la vez»",
+   "x": 10.5,
+   "y": 95.842,
+   "w": 53.643,
+   "h": 1.274
+  },
+  {
+   "n": 10,
+   "title": "La Tercera Ormuz, el bloqueo que hace temblar la economía mundial, por Michael Ignatieff",
+   "x": 66.286,
+   "y": 13.434,
+   "w": 23.214,
+   "h": 4.494
+  }
+ ]
+}

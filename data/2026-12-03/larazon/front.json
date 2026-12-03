@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2405,
+ "bytes": 193808,
+ "hotspots": [
+  {
+   "n": 12,
+   "title": "La UCO apunta a Pedro Sánchez como \"beneficiario\" de las cloacas del PSOE y pide investigarle",
+   "x": 50,
+   "y": 28.15,
+   "w": 35.714,
+   "h": 1.913
+  },
+  {
+   "n": 15,
+   "title": "Las \"cloacas del PSOE\" también intentaron frenar una denuncia contra los padres de Sánchez: \"Tengo que parar otro incendio\"",
+   "x": 44.5,
+   "y": 48.898,
+   "w": 17,
+   "h": 5.696
+  },
+  {
+   "n": 14,
+   "title": "Guerra en el PSOE por borrar el sanchismo y volver al «aparato»",
+   "x": 44.5,
+   "y": 40.748,
+   "w": 17,
+   "h": 6.445
+  },
+  {
+   "n": 13,
+   "title": "El sanchismo tapa a su candidato: «Ya saldrá»",
+   "x": 14.286,
+   "y": 44.74,
+   "w": 29.071,
+   "h": 4.324
+  },
+  {
+   "n": 16,
+   "title": "Información detectó el reparto de papeletas del PSOE en la frontera de Melilla con Marruecos",
+   "x": 14.286,
+   "y": 73.389,
+   "w": 17,
+   "h": 8.233
+  },
+  {
+   "n": 17,
+   "title": "Denuncia de un militante socialista",
+   "x": 32.429,
+   "y": 73.389,
+   "w": 17,
+   "h": 8.233
+  },
+  {
+   "n": 18,
+   "title": "Anegado en su ciénaga",
+   "x": 50.571,
+   "y": 73.389,
+   "w": 17,
+   "h": 8.233
+  },
+  {
+   "n": 19,
+   "title": "Isabel Díaz Ayuso en 'El Hormiguero' sobre ser ministra: \"Por España todo el mundo sabe que doy mi vida, pero tengo un compromiso con Madrid\"",
+   "x": 68.714,
+   "y": 73.389,
+   "w": 17,
+   "h": 8.233
+  },
+  {
+   "n": 8,
+   "title": "La UCO deja a Sánchez al borde de la imputación",
+   "x": 14.286,
+   "y": 1.705,
+   "w": 71.429,
+   "h": 4.2
+  },
+  {
+   "n": 11,
+   "title": "La UCO ató el informe contra Sánchez hace «meses» pero no quiso influir en las elecciones",
+   "x": 14.286,
+   "y": 15.343,
+   "w": 35.714,
+   "h": 11.476
+  },
+  {
+   "n": 20,
+   "title": "Un dron ruso explota delante de la embajada de Alemania en Kiev: los nuevos ataques dejan al menos 24 muertos",
+   "x": 14.286,
+   "y": 83.326,
+   "w": 35.143,
+   "h": 11.684
+  }
+ ]
+}
