@@ -1,0 +1,72 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2866,
+ "bytes": 188616,
+ "hotspots": [
+  {
+   "n": 19,
+   "title": "Expósito: «Feijóo se va a rodear de técnicos; Sánchez era un líder norcoreano»",
+   "x": 40.357,
+   "y": 47.767,
+   "w": 20.571,
+   "h": 3.664
+  },
+  {
+   "n": 17,
+   "title": "Los beneficiarios del ingreso mínimo vital en Ceuta y Melilla triplican la media nacional",
+   "x": 14.5,
+   "y": 46.964,
+   "w": 22.714,
+   "h": 3.664
+  },
+  {
+   "n": 14,
+   "title": "El abogado de Puigdemont advirtió al empresario de las intenciones del PSOE",
+   "x": 50.786,
+   "y": 24.983,
+   "w": 34.786,
+   "h": 2.826
+  },
+  {
+   "n": 20,
+   "title": "Los barones del PSOE buscan unas primarias de consenso: «El sanchismo ya no existe»",
+   "x": 14.5,
+   "y": 92.638,
+   "w": 46.429,
+   "h": 3.175
+  },
+  {
+   "n": 15,
+   "title": "La Policía investiga un plan del PSOE para expulsar al PP del poder en Melilla",
+   "x": 14.5,
+   "y": 29.204,
+   "w": 22.714,
+   "h": 10.188
+  },
+  {
+   "n": 16,
+   "title": "Una ‘instrucción’ de la época ZP permite a los marroquíes tener doble nacionalidad",
+   "x": 39.286,
+   "y": 29.204,
+   "w": 22.714,
+   "h": 10.188
+  },
+  {
+   "n": 12,
+   "title": "La UCO consiguió los chats que señalan a Sánchez cinco meses antes de las elecciones",
+   "x": 14.5,
+   "y": 12.212,
+   "w": 71.071,
+   "h": 4.676
+  },
+  {
+   "n": 13,
+   "title": "Una imagen de tráfico, clave para aclarar si Dolset estuvo con Sánchez en Moncloa",
+   "x": 14.5,
+   "y": 17.934,
+   "w": 34.786,
+   "h": 9.874
+  }
+ ]
+}

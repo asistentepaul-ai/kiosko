@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2588,
+ "bytes": 183738,
+ "hotspots": [
+  {
+   "n": 18,
+   "title": "El dilema de Abascal: así les fue a sus socios europeos",
+   "x": 8.857,
+   "y": 84.892,
+   "w": 19.714,
+   "h": 4.791
+  },
+  {
+   "n": 11,
+   "title": "Sí al cambio, no a la venganza",
+   "x": 64.857,
+   "y": 28.13,
+   "w": 26.286,
+   "h": 4.134
+  },
+  {
+   "n": 12,
+   "title": "La política española se independiza de la catalana",
+   "x": 64.857,
+   "y": 33.539,
+   "w": 26.286,
+   "h": 4.134
+  },
+  {
+   "n": 14,
+   "title": "Independencia energética y competitividad",
+   "x": 64.857,
+   "y": 45.44,
+   "w": 26.286,
+   "h": 4.134
+  },
+  {
+   "n": 9,
+   "title": "Ceuta. La jueza encausa a la 'número dos' de Interior por la gestión de la crisis migratoria",
+   "x": 8.857,
+   "y": 43.74,
+   "w": 26.286,
+   "h": 4.637
+  },
+  {
+   "n": 20,
+   "title": "La guerra por el último escaño en Asturias que 'salpica' a Murcia, a Felipe González y a la Pasionaria",
+   "x": 64.857,
+   "y": 77.589,
+   "w": 26.286,
+   "h": 5.062
+  },
+  {
+   "n": 13,
+   "title": "Un fogonazo trágico en Sant Boi de Llobregat",
+   "x": 64.857,
+   "y": 38.949,
+   "w": 26.286,
+   "h": 5.216
+  },
+  {
+   "n": 8,
+   "title": "Guardias civiles cargan contra Marlaska por dudar de su labor mientras mantiene investigada a toda su cúpula de Interior",
+   "x": 8.857,
+   "y": 37.403,
+   "w": 26.286,
+   "h": 5.719
+  },
+  {
+   "n": 16,
+   "title": "El PP espera que el Gobierno en funciones le consulte la prórroga de las ayudas a los carburantes",
+   "x": 8.857,
+   "y": 59.544,
+   "w": 26.286,
+   "h": 5.719
+  },
+  {
+   "n": 17,
+   "title": "El movimiento de Vox que hizo posible un gobierno conjunto con el Partido Popular",
+   "x": 8.857,
+   "y": 77.589,
+   "w": 19.714,
+   "h": 17.774
+  },
+  {
+   "n": 6,
+   "title": "Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán el puesto de director de la RAE el próximo 10 de diciembre",
+   "x": 8.857,
+   "y": 22.372,
+   "w": 82.286,
+   "h": 4.328
+  },
+  {
+   "n": 7,
+   "title": "Un nuevo fiscal general decidirá si pide imputar a Pedro Sánchez tras las declaraciones de los miembros de las cloacas",
+   "x": 8.857,
+   "y": 28.13,
+   "w": 26.286,
+   "h": 14.992
+  },
+  {
+   "n": 15,
+   "title": "Los fondos retoman los procesos de venta de sus viviendas con la subida de tipos como nueva amenaza",
+   "x": 8.857,
+   "y": 52.241,
+   "w": 54.286,
+   "h": 21.329
+  }
+ ]
+}
