@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3233,
+ "bytes": 218210,
+ "hotspots": [
+  {
+   "n": 16,
+   "title": "Reconstruir la política exterior",
+   "x": 62.357,
+   "y": 74.204,
+   "w": 7.571,
+   "h": 2.598
+  },
+  {
+   "n": 10,
+   "title": "La meteórica caída del sanchismo: sus partidarios se quedan en minoría en el PSOE",
+   "x": 38.857,
+   "y": 21.59,
+   "w": 22.286,
+   "h": 3.248
+  },
+  {
+   "n": 18,
+   "title": "De la resaca electoral al informe de la UCO contra Sánchez",
+   "x": 62.357,
+   "y": 82.029,
+   "w": 23.214,
+   "h": 3.341
+  },
+  {
+   "n": 17,
+   "title": "El futuro del PSOE sin Sánchez",
+   "x": 62.357,
+   "y": 77.389,
+   "w": 23.214,
+   "h": 4.145
+  },
+  {
+   "n": 15,
+   "title": "El líder melillense que ayudó al PSOE el 29-N buscaba ser indultado por Sánchez",
+   "x": 14.5,
+   "y": 82.431,
+   "w": 46.429,
+   "h": 2.815
+  },
+  {
+   "n": 7,
+   "title": "El PSOE arrebata un escaño al BNG en La Coruña por el voto CERA",
+   "x": 14.5,
+   "y": 27.56,
+   "w": 22.714,
+   "h": 9.032
+  },
+  {
+   "n": 12,
+   "title": "España necesita generar 22 empleos para sacar a un trabajador del paro",
+   "x": 39.286,
+   "y": 27.56,
+   "w": 22.714,
+   "h": 9.032
+  },
+  {
+   "n": 13,
+   "title": "De los barrios populares al choque con la CEOE: Vox se hace con el discurso obrerista",
+   "x": 14.5,
+   "y": 37.519,
+   "w": 22.714,
+   "h": 9.434
+  },
+  {
+   "n": 14,
+   "title": "RTVE gastará 12.000 euros en un «picnic» para las campanadas de fin de año",
+   "x": 39.286,
+   "y": 37.519,
+   "w": 22.714,
+   "h": 9.434
+  },
+  {
+   "n": 19,
+   "title": "El asalto a Ceuta lleva al mínimo histórico la simpatía de los españoles hacia Marruecos",
+   "x": 14.5,
+   "y": 86.607,
+   "w": 22.286,
+   "h": 9.681
+  },
+  {
+   "n": 20,
+   "title": "Tardón ve «difícil de creer» que se ignorasen las alertas sobre el asalto en una reunión",
+   "x": 38.857,
+   "y": 86.607,
+   "w": 22.286,
+   "h": 9.681
+  },
+  {
+   "n": 9,
+   "title": "Cerdán hizo pantallazos de mensajes con Sánchez días antes de estallar su caso",
+   "x": 14.5,
+   "y": 15.899,
+   "w": 22.286,
+   "h": 10.424
+  },
+  {
+   "n": 8,
+   "title": "La UCO descubre chats de las ‘cloacas’ con el constructor que pagó mujeres a Ábalos",
+   "x": 14.5,
+   "y": 10.826,
+   "w": 71.071,
+   "h": 4.145
+  }
+ ]
+}

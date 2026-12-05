@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 5175,
+ "bytes": 491308,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "Voto CERA. El PSOE arrebata al BNG el último escaño por la provincia de A Coruña",
+   "x": 8.857,
+   "y": 35.594,
+   "w": 26.286,
+   "h": 1.179
+  },
+  {
+   "n": 20,
+   "title": "La socióloga que estudia el impacto social de los LLM: \"El algoritmo comunica, no piensa. No es inteligente\"",
+   "x": 8.857,
+   "y": 63.343,
+   "w": 19.714,
+   "h": 2.783
+  },
+  {
+   "n": 18,
+   "title": "Camarero, la senadora más votada en Valencia, se perfila para un cargo en el Gobierno",
+   "x": 8.857,
+   "y": 53.739,
+   "w": 19.714,
+   "h": 2.86
+  },
+  {
+   "n": 10,
+   "title": "La trama maniobró para que la Policía Nacional investigara a la UCO: \"Moncloa estaba esperando la denuncia\"",
+   "x": 8.857,
+   "y": 20.502,
+   "w": 26.286,
+   "h": 2.86
+  },
+  {
+   "n": 13,
+   "title": "Crece el apoyo interno a la celebración de primarias tras las autonómicas en contra del núcleo duro de sanchistas",
+   "x": 8.857,
+   "y": 29.72,
+   "w": 26.286,
+   "h": 5.565
+  },
+  {
+   "n": 16,
+   "title": "Antonio Casado. La tentación de comparar sanchismo con franquismo",
+   "x": 8.857,
+   "y": 38.744,
+   "w": 19.714,
+   "h": 8.889
+  },
+  {
+   "n": 17,
+   "title": "Conde, Castro, Bravo, De la Serna o Ezcurra: los nombres que más suenan para el nuevo Gobierno lleno de 'tecnócratas' de Feijóo",
+   "x": 8.857,
+   "y": 48.966,
+   "w": 19.714,
+   "h": 8.889
+  },
+  {
+   "n": 19,
+   "title": "El experto que susurraba a De Cos sobre tipos de interés crea una IA para saber qué hará el BCE (y lo que debería hacer)",
+   "x": 8.857,
+   "y": 58.57,
+   "w": 19.714,
+   "h": 8.889
+  },
+  {
+   "n": 8,
+   "title": "El Tribunal Supremo de Estados Unidos autoriza la ejecución de Nidal Hasan, el atacante de Fort Hood",
+   "x": 8.857,
+   "y": 88.792,
+   "w": 19.714,
+   "h": 8.889
+  },
+  {
+   "n": 11,
+   "title": "José María Olmo, sobre las cloacas del Partido Socialista: \"Todo converge en una única persona: Pedro Sánchez\"",
+   "x": 64.857,
+   "y": 14.068,
+   "w": 26.286,
+   "h": 6.841
+  },
+  {
+   "n": 9,
+   "title": "\"Leire no trabaja aquí\": intrahistoria de la exclusiva que destapó las cloacas del PSOE y ya acorrala a Pedro Sánchez",
+   "x": 8.857,
+   "y": 14.068,
+   "w": 54.286,
+   "h": 10.667
+  }
+ ]
+}
