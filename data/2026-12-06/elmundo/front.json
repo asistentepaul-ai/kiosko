@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4699,
+ "bytes": 551678,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
+   "x": 53.357,
+   "y": 96.084,
+   "w": 16.214,
+   "h": 1.362
+  },
+  {
+   "n": 14,
+   "title": "En el mes final de los fondos, la UE da ya el 100% a Italia y sopesa si España merece llegar al 60%",
+   "x": 46.857,
+   "y": 18.11,
+   "w": 19.5,
+   "h": 1.745
+  },
+  {
+   "n": 15,
+   "title": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
+   "x": 46.857,
+   "y": 20.621,
+   "w": 19.5,
+   "h": 1.766
+  },
+  {
+   "n": 4,
+   "title": "Xavier García Albiol",
+   "x": 73.357,
+   "y": 8.215,
+   "w": 19.5,
+   "h": 1.766
+  },
+  {
+   "n": 18,
+   "title": "Muere el piloto de una aeronave en un accidente poco después de despegar del aeródromo de Benabarre",
+   "x": 68.929,
+   "y": 32.283,
+   "w": 23.929,
+   "h": 1.745
+  },
+  {
+   "n": 2,
+   "title": "Alberto Núñez Feijóo",
+   "x": 7.143,
+   "y": 9.577,
+   "w": 19.5,
+   "h": 2.192
+  },
+  {
+   "n": 6,
+   "title": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+   "x": 7.143,
+   "y": 5.256,
+   "w": 19.5,
+   "h": 2.66
+  },
+  {
+   "n": 13,
+   "title": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
+   "x": 7.143,
+   "y": 28.942,
+   "w": 37.143,
+   "h": 1.873
+  },
+  {
+   "n": 3,
+   "title": "Vivienda Dos Hermanas",
+   "x": 29.214,
+   "y": 13.705,
+   "w": 41.571,
+   "h": 2
+  },
+  {
+   "n": 12,
+   "title": "El día que volví a Venezuela nueve años, seis meses y 72 horas después: la casa en la que me encañonaron está patas arriba, faltan mis vecinos, no sé ni pagar una botella de agua...",
+   "x": 7.143,
+   "y": 25.665,
+   "w": 37.143,
+   "h": 2.511
+  },
+  {
+   "n": 11,
+   "title": "Podemos ante si presentarse o no en mayo: \"Ya no es referente electoral\"",
+   "x": 73.357,
+   "y": 10.747,
+   "w": 19.5,
+   "h": 5.81
+  },
+  {
+   "n": 20,
+   "title": "Agustín Tapia, el número uno que sueña con un oro: \"Lo más importante es que el pádel sea olímpico\"",
+   "x": 73.357,
+   "y": 40.668,
+   "w": 19.5,
+   "h": 6.214
+  },
+  {
+   "n": 16,
+   "title": "Matt Calkins (Appian): \"La revolución de la IA aún no ha comenzado; le falta llegar a los trabajos más valiosos del mundo\"",
+   "x": 46.857,
+   "y": 23.133,
+   "w": 19.5,
+   "h": 6.512
+  },
+  {
+   "n": 17,
+   "title": "Cuenta Digital suma nuevas funciones para simplificar trámites, ahorrar papeleo y seguir cada gestión",
+   "x": 7.143,
+   "y": 32.283,
+   "w": 59.214,
+   "h": 3.873
+  }
+ ]
+}

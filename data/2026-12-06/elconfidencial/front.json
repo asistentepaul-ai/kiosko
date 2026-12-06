@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3101,
+ "bytes": 196418,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "La sonrisa (y la mueca) del régimen",
+   "x": 64.857,
+   "y": 23.476,
+   "w": 26.286,
+   "h": 3.45
+  },
+  {
+   "n": 12,
+   "title": "La avería del PSOE. El Manual",
+   "x": 64.857,
+   "y": 33.28,
+   "w": 26.286,
+   "h": 3.45
+  },
+  {
+   "n": 13,
+   "title": "La Fiscalía, la acción popular y el cambio de ciclo",
+   "x": 64.857,
+   "y": 37.794,
+   "w": 26.286,
+   "h": 3.45
+  },
+  {
+   "n": 15,
+   "title": "La gestora del PSOE entierra el hacha de guerra y blinda el legado del ya presidente en funciones",
+   "x": 8.857,
+   "y": 59.207,
+   "w": 33.286,
+   "h": 3.999
+  },
+  {
+   "n": 17,
+   "title": "Peligros de una democracia gamificada por 'farmear' aura: \"Quiero que los políticos vuelvan a ser aburridos\"",
+   "x": 43.857,
+   "y": 55.885,
+   "w": 19.286,
+   "h": 6.965
+  },
+  {
+   "n": 16,
+   "title": "Nicolás Redondo: \"No se construye el socialismo reformista sin que el proyecto populista de Sánchez muera\"",
+   "x": 43.857,
+   "y": 43.502,
+   "w": 19.286,
+   "h": 11.319
+  },
+  {
+   "n": 9,
+   "title": "Feijóo y Abascal negociarán en paralelo al calendario institucional para tener el Gobierno listo después de Reyes",
+   "x": 8.857,
+   "y": 31.216,
+   "w": 26.286,
+   "h": 9.287
+  },
+  {
+   "n": 20,
+   "title": "Los ricos con los ricos y los pobres con los pobres: el matrimonio eleva la desigualdad",
+   "x": 8.857,
+   "y": 81.296,
+   "w": 19.714,
+   "h": 14.834
+  },
+  {
+   "n": 7,
+   "title": "El Barça de Flick es imparable: Gavi levanta al Camp Nou y el Celta de Vigo se lleva una goleada (4-1)",
+   "x": 8.857,
+   "y": 18.671,
+   "w": 82.286,
+   "h": 3.612
+  },
+  {
+   "n": 19,
+   "title": "Generación 'Sephora Kids': ni muñecas ni juegos de mesa, ahora las niñas piden sérums en la carta de los Reyes Magos",
+   "x": 8.857,
+   "y": 65.431,
+   "w": 26.857,
+   "h": 13.641
+  },
+  {
+   "n": 14,
+   "title": "Armengol prioriza \"armar oposición\" contra el Gobierno 'Francoenstein' a resolver el calendario de las primarias",
+   "x": 8.857,
+   "y": 43.502,
+   "w": 33.286,
+   "h": 19.703
+  },
+  {
+   "n": 8,
+   "title": "Los jueces esperan un \"mazazo\" final de Sánchez: \"No se resistirá a indultar a García Ortiz para mostrar desprecio\"",
+   "x": 8.857,
+   "y": 23.476,
+   "w": 54.286,
+   "h": 17.801
+  }
+ ]
+}

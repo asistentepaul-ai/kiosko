@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3724,
+ "bytes": 261534,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "El PSOE pretende blindar al presidente de RTVE con un decreto exprés",
+   "x": 14.5,
+   "y": 19.227,
+   "w": 34.786,
+   "h": 2.175
+  },
+  {
+   "n": 17,
+   "title": "El futuro del PSOE sin Sánchez",
+   "x": 62.357,
+   "y": 75.483,
+   "w": 23.214,
+   "h": 3.598
+  },
+  {
+   "n": 16,
+   "title": "La campaña personalista de Irene Montero irrita a su círculo de confianza en Podemos",
+   "x": 14.5,
+   "y": 76.638,
+   "w": 46.429,
+   "h": 2.444
+  },
+  {
+   "n": 12,
+   "title": "La Policía ‘cazó’ en un colegio de Melilla a un implicado en la compra de votos de 2023",
+   "x": 14.5,
+   "y": 22.476,
+   "w": 22.714,
+   "h": 7.841
+  },
+  {
+   "n": 13,
+   "title": "Seis miembros de una familia se nacionalizan por una aplicación irregular de la ‘ley de nietos’",
+   "x": 39.286,
+   "y": 22.476,
+   "w": 22.714,
+   "h": 7.841
+  },
+  {
+   "n": 18,
+   "title": "Las razones de Sánchez para el 29-N: diez millones en ayudas y un futuro judicial «negro»",
+   "x": 14.5,
+   "y": 80.156,
+   "w": 22.714,
+   "h": 7.922
+  },
+  {
+   "n": 19,
+   "title": "Una asociación compuesta por nietos de víctimas de ETA premiará a Jon Echeverría",
+   "x": 39.286,
+   "y": 80.156,
+   "w": 22.714,
+   "h": 7.922
+  },
+  {
+   "n": 20,
+   "title": "Silva-Herzog: «Sheinbaum se inaugura sepultando la independencia judicial»",
+   "x": 14.5,
+   "y": 88.856,
+   "w": 22.714,
+   "h": 7.922
+  },
+  {
+   "n": 14,
+   "title": "Cuatro reformas fiscales que PP y Vox pueden aprobar sin comprometer el Presupuesto",
+   "x": 14.5,
+   "y": 31.122,
+   "w": 22.714,
+   "h": 8.19
+  },
+  {
+   "n": 15,
+   "title": "Así moldeaba Negreira a los árbitros sin necesidad de amañar partidos",
+   "x": 39.286,
+   "y": 31.122,
+   "w": 22.714,
+   "h": 8.19
+  },
+  {
+   "n": 9,
+   "title": "El Gobierno ha disparado un 43% el gasto de personal y duplicado la factura de asesores",
+   "x": 14.5,
+   "y": 9.398,
+   "w": 71.071,
+   "h": 3.598
+  },
+  {
+   "n": 11,
+   "title": "Sánchez recurrió a la consultora que pagaba a Zapatero para formar a cuadros del PSOE",
+   "x": 50.786,
+   "y": 13.802,
+   "w": 34.786,
+   "h": 7.599
+  }
+ ]
+}
