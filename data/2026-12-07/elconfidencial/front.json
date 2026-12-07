@@ -1,0 +1,80 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2021,
+ "bytes": 122104,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "Feijóo versus De la Rocha: el fin del capitalismo sanchista",
+   "x": 64.857,
+   "y": 36.022,
+   "w": 26.286,
+   "h": 5.294
+  },
+  {
+   "n": 16,
+   "title": "Así es como la democracia se ha deshecho de Sánchez",
+   "x": 64.857,
+   "y": 42.949,
+   "w": 26.286,
+   "h": 5.294
+  },
+  {
+   "n": 18,
+   "title": "Pacto en el PSOE: al que levante la mano, se la cortan",
+   "x": 64.857,
+   "y": 57.001,
+   "w": 26.286,
+   "h": 5.294
+  },
+  {
+   "n": 17,
+   "title": "Industrializar España",
+   "x": 64.857,
+   "y": 49.876,
+   "w": 26.286,
+   "h": 5.492
+  },
+  {
+   "n": 20,
+   "title": "Las municipales y el fracaso del Frente Amplio complican su supervivencia",
+   "x": 8.857,
+   "y": 76.101,
+   "w": 26.286,
+   "h": 11.677
+  },
+  {
+   "n": 13,
+   "title": "Marlaska deja en el aire su escaño, Cuerpo se va a casa y Óscar López abandona la batalla por las primarias",
+   "x": 8.857,
+   "y": 46.512,
+   "w": 26.286,
+   "h": 14.052
+  },
+  {
+   "n": 11,
+   "title": "El Real Betis gana el partido del año: noquea al Atlético de Madrid y desata la locura en el descuento (5-6)",
+   "x": 8.857,
+   "y": 28.649,
+   "w": 82.286,
+   "h": 5.542
+  },
+  {
+   "n": 12,
+   "title": "La hoja de ruta de PP y Vox: programa antes de Nochebuena, investidura después de Reyes y priorizar una \"coalición\"",
+   "x": 8.857,
+   "y": 36.022,
+   "w": 54.286,
+   "h": 27.313
+  },
+  {
+   "n": 19,
+   "title": "La historia del increíble partido menguante: cómo Podemos pasó de 71 escaños a solo el 0,3% de los votos",
+   "x": 8.857,
+   "y": 66.749,
+   "w": 54.286,
+   "h": 27.313
+  }
+ ]
+}

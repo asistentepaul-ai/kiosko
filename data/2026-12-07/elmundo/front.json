@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4708,
+ "bytes": 514610,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
+   "x": 53.357,
+   "y": 96.432,
+   "w": 16.214,
+   "h": 1.02
+  },
+  {
+   "n": 10,
+   "title": "Tribunales. Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
+   "x": 73.357,
+   "y": 8.05,
+   "w": 19.5,
+   "h": 1.062
+  },
+  {
+   "n": 12,
+   "title": "Coalición. PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+   "x": 73.357,
+   "y": 12.681,
+   "w": 19.5,
+   "h": 1.062
+  },
+  {
+   "n": 13,
+   "title": "Despido procedente de Pedro y Pablo",
+   "x": 73.357,
+   "y": 14.507,
+   "w": 19.5,
+   "h": 1.317
+  },
+  {
+   "n": 17,
+   "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+   "x": 46.857,
+   "y": 20.922,
+   "w": 19.5,
+   "h": 1.763
+  },
+  {
+   "n": 16,
+   "title": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
+   "x": 46.857,
+   "y": 17.991,
+   "w": 19.5,
+   "h": 2.167
+  },
+  {
+   "n": 7,
+   "title": "Feijóo quiere llegar a Moncloa rápido en enero para dirigir a tiempo el cierre contable de 2026 y corregir 'ingeniería' de Sánchez",
+   "x": 7.143,
+   "y": 10.896,
+   "w": 19.5,
+   "h": 2.188
+  },
+  {
+   "n": 8,
+   "title": "Francisco de la Torre: \"Las cuentas no permiten bajadas masivas de impuestos sin que se note en el déficit público\"",
+   "x": 7.143,
+   "y": 13.849,
+   "w": 19.5,
+   "h": 2.613
+  },
+  {
+   "n": 9,
+   "title": "Anticorrupción pide a la Audiencia que ordene al juez Calama investigar a Zapatero por malversación con las joyas",
+   "x": 73.357,
+   "y": 5.246,
+   "w": 19.5,
+   "h": 2.613
+  },
+  {
+   "n": 15,
+   "title": "El PSOE se entrega a una \"dirección política\" para evitar \"navajazos\" tras la dimisión fulminante de Sánchez",
+   "x": 7.143,
+   "y": 28.292,
+   "w": 37.143,
+   "h": 1.869
+  },
+  {
+   "n": 14,
+   "title": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
+   "x": 7.143,
+   "y": 25.531,
+   "w": 37.143,
+   "h": 1.997
+  },
+  {
+   "n": 6,
+   "title": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
+   "x": 7.143,
+   "y": 5.246,
+   "w": 19.5,
+   "h": 4.864
+  },
+  {
+   "n": 19,
+   "title": "Las imágenes del pequeño Lucas antes de morir muestran un calvario de malos tratos",
+   "x": 46.857,
+   "y": 24.32,
+   "w": 19.5,
+   "h": 5.777
+  },
+  {
+   "n": 20,
+   "title": "Cuenta Digital suma nuevas funciones para simplificar trámites, ahorrar papeleo y seguir cada gestión",
+   "x": 7.143,
+   "y": 31.606,
+   "w": 59.214,
+   "h": 3.866
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4142,
+ "bytes": 310166,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "Susana Guasch: «El ‘caso Negreira’ es el mayor escándalo en el fútbol»",
+   "x": 40.357,
+   "y": 34.693,
+   "w": 20.571,
+   "h": 2.535
+  },
+  {
+   "n": 15,
+   "title": "Todos contra Rufián: un sector de ERC y Colau le culpan de la derrota electoral de la izquierda",
+   "x": 14.5,
+   "y": 62.265,
+   "w": 46.429,
+   "h": 2.197
+  },
+  {
+   "n": 11,
+   "title": "Una carta y una reunión, claves en la muerte del directivo de PDVSA que iba a confesar",
+   "x": 14.5,
+   "y": 21.849,
+   "w": 22.714,
+   "h": 7.05
+  },
+  {
+   "n": 12,
+   "title": "Zarrías, el nexo de las ‘cloacas’ con Zapatero, los rescates y las mordidas en obra pública",
+   "x": 39.286,
+   "y": 21.849,
+   "w": 22.714,
+   "h": 7.05
+  },
+  {
+   "n": 7,
+   "title": "El Betis conquista el Metropolitano en el descuento en un partido loco con 11 goles",
+   "x": 14.5,
+   "y": 89.86,
+   "w": 22.286,
+   "h": 7.243
+  },
+  {
+   "n": 18,
+   "title": "La UCO registra la sede del gigante Euroenergo en una operación de fraude de fuel",
+   "x": 14.5,
+   "y": 73.95,
+   "w": 22.714,
+   "h": 7.122
+  },
+  {
+   "n": 19,
+   "title": "RTVE destina 195.000 euros anuales a proteger a su presidente con dos escoltas",
+   "x": 39.286,
+   "y": 73.95,
+   "w": 22.714,
+   "h": 7.122
+  },
+  {
+   "n": 20,
+   "title": "Los bancos certifican la caída de las hipotecas con un descenso del 4,7% en octubre",
+   "x": 14.5,
+   "y": 81.772,
+   "w": 22.714,
+   "h": 7.122
+  },
+  {
+   "n": 17,
+   "title": "Las mujeres nacidas en el extranjero abortan un 50% más que las de España",
+   "x": 63.286,
+   "y": 65.427,
+   "w": 22.286,
+   "h": 7.557
+  },
+  {
+   "n": 16,
+   "title": "Los marroquíes representan el 29% de todos los beneficiarios del ingreso mínimo en Melilla",
+   "x": 38.857,
+   "y": 65.427,
+   "w": 22.286,
+   "h": 7.557
+  },
+  {
+   "n": 8,
+   "title": "Albares ordena a los cónsules que aceleren las nacionalizaciones de ‘nietos’ pese al 29-N",
+   "x": 14.5,
+   "y": 9.054,
+   "w": 71.071,
+   "h": 2.511
+  },
+  {
+   "n": 13,
+   "title": "El nuevo partido ‘indepe’ del País Vasco mantiene posiciones próximas a Moscú",
+   "x": 14.5,
+   "y": 29.623,
+   "w": 22.714,
+   "h": 7.967
+  },
+  {
+   "n": 9,
+   "title": "El Parlamento Europeo pide a Bruselas que investigue la ‘ley de nietos’ de Sánchez",
+   "x": 14.5,
+   "y": 14.051,
+   "w": 34.786,
+   "h": 6.832
+  },
+  {
+   "n": 10,
+   "title": "La Policía española denuncia ante la UE el ‘coladero’ de ilegales del puerto de Gibraltar",
+   "x": 50.786,
+   "y": 14.051,
+   "w": 34.786,
+   "h": 6.832
+  }
+ ]
+}
