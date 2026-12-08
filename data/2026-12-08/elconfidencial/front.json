@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 5200,
+ "bytes": 406522,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "La Mesa del Turismo confía en Feijóo. \"Nos dijo de puño y letra que es sensible con el turismo\"",
+   "x": 8.857,
+   "y": 23.365,
+   "w": 26.286,
+   "h": 1.173
+  },
+  {
+   "n": 12,
+   "title": "La política exterior que España necesita",
+   "x": 64.857,
+   "y": 17.154,
+   "w": 26.286,
+   "h": 2.058
+  },
+  {
+   "n": 13,
+   "title": "Derechas, el pacto y la parafernalia",
+   "x": 64.857,
+   "y": 19.846,
+   "w": 26.286,
+   "h": 2.058
+  },
+  {
+   "n": 18,
+   "title": "\"Dije que no, que a mi hija no la iban a cortar\": el drama de la mutilación femenina clandestina que nunca acaba",
+   "x": 8.857,
+   "y": 52.231,
+   "w": 19.714,
+   "h": 2.769
+  },
+  {
+   "n": 15,
+   "title": "Entidades independentistas se ponen ya en pie de guerra tras la victoria de la derecha en las elecciones generales",
+   "x": 8.857,
+   "y": 31.231,
+   "w": 26.286,
+   "h": 2.308
+  },
+  {
+   "n": 11,
+   "title": "¿Confianza Feijóo-Sánchez? No se puede romper lo que está roto",
+   "x": 64.857,
+   "y": 14,
+   "w": 26.286,
+   "h": 2.519
+  },
+  {
+   "n": 8,
+   "title": "La mitad del aumento del gasto público se destinó a IMV, jubilados y absentismo",
+   "x": 8.857,
+   "y": 17.981,
+   "w": 26.286,
+   "h": 5.077
+  },
+  {
+   "n": 19,
+   "title": "Este es el mapa del rastro que dejan los drones rusos sobre Kiev: la conclusión es especialmente dura",
+   "x": 8.857,
+   "y": 57.615,
+   "w": 19.714,
+   "h": 8.846
+  },
+  {
+   "n": 6,
+   "title": "Hernández de Cos supera el examen de la Eurocámara y queda a un paso de la presidencia del BCE",
+   "x": 8.857,
+   "y": 95.904,
+   "w": 19.714,
+   "h": 4.096
+  },
+  {
+   "n": 17,
+   "title": "Este fotógrafo vivió la gran epidemia de ébola de 2014 que vuelve a causar el pánico: \"Entraba y estaban a punto de morir\"",
+   "x": 8.857,
+   "y": 48.019,
+   "w": 19.714,
+   "h": 8.885
+  },
+  {
+   "n": 16,
+   "title": "Más allá del Bernabéu: dentro de la lucha de los vecinos europeos contra el ruido",
+   "x": 8.857,
+   "y": 38.558,
+   "w": 26.857,
+   "h": 8.135
+  },
+  {
+   "n": 14,
+   "title": "Inquietud en Cataluña por el plan de Feijóo: delegado del Gobierno e inversiones, claves contra el independentismo",
+   "x": 8.857,
+   "y": 25.942,
+   "w": 54.286,
+   "h": 10.615
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4287,
+ "bytes": 326892,
+ "hotspots": [
+  {
+   "n": 20,
+   "title": "Un fiel de Pardo de Vera salpicado por amaños sigue al frente de la patronal de obras de túneles",
+   "x": 62.357,
+   "y": 57.709,
+   "w": 23.214,
+   "h": 1.936
+  },
+  {
+   "n": 13,
+   "title": "El piso de la novia de Ábalos que investiga la UCO está a nombre de una directiva de Prisa",
+   "x": 14.5,
+   "y": 13.623,
+   "w": 22.357,
+   "h": 2.869
+  },
+  {
+   "n": 19,
+   "title": "ADIF colocó a un amigo del jefe de Gabinete de Ábalos en plena trama Koldo",
+   "x": 14.5,
+   "y": 63.914,
+   "w": 46.429,
+   "h": 2.123
+  },
+  {
+   "n": 12,
+   "title": "El Gobierno mintió a la UE en 2024 al certificar obras sin ejecutar del Imserso",
+   "x": 14.5,
+   "y": 8.164,
+   "w": 22.357,
+   "h": 5.085
+  },
+  {
+   "n": 11,
+   "title": "Qué puede y qué no puede hacer un Gobierno en funciones",
+   "x": 63.286,
+   "y": 90.46,
+   "w": 22.286,
+   "h": 6.741
+  },
+  {
+   "n": 16,
+   "title": "Los extranjeros copan ya el 45% de las compras de viviendas de lujo en Madrid",
+   "x": 14.5,
+   "y": 25.449,
+   "w": 22.714,
+   "h": 6.811
+  },
+  {
+   "n": 17,
+   "title": "El chollo de trabajar en La Moncloa: menú del día por 7,90 euros y cañas por 1,15",
+   "x": 14.5,
+   "y": 32.96,
+   "w": 22.714,
+   "h": 7.115
+  },
+  {
+   "n": 18,
+   "title": "La Perdiz Rojiblanca, la peña secreta del Atlético de Madrid dentro del CNI",
+   "x": 39.286,
+   "y": 32.96,
+   "w": 22.714,
+   "h": 7.115
+  },
+  {
+   "n": 14,
+   "title": "El último ‘regalo’ del PSOE al arquitecto de la Expo de Osaka: otros tres nuevos contratos",
+   "x": 14.5,
+   "y": 17.915,
+   "w": 34.786,
+   "h": 6.601
+  },
+  {
+   "n": 15,
+   "title": "España concentra un tercio de las regiones europeas con mayor pobreza energética",
+   "x": 50.786,
+   "y": 17.915,
+   "w": 34.786,
+   "h": 6.601
+  }
+ ]
+}

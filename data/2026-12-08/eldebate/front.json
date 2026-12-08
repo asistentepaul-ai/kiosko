@@ -1,0 +1,160 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3517,
+ "bytes": 301284,
+ "hotspots": [
+  {
+   "n": 6,
+   "title": "Los sindicatos policiales, ante la salida de Marlaska: «Es el peor ministro del Interior de la democracia»",
+   "x": 62.143,
+   "y": 22.064,
+   "w": 21.429,
+   "h": 2.445
+  },
+  {
+   "n": 16,
+   "title": "El Rey y Feijóo, casi 20 años de relación y un tramo del Camino de Santiago",
+   "x": 67.857,
+   "y": 69.178,
+   "w": 15.714,
+   "h": 4.009
+  },
+  {
+   "n": 5,
+   "title": "¿Se puede deshacer un indulto? Esto es lo que dice la ley ante el caso de García Ortiz",
+   "x": 62.143,
+   "y": 17.202,
+   "w": 21.429,
+   "h": 3.981
+  },
+  {
+   "n": 3,
+   "title": "La hoja de ruta de Bildu para llegar al Gobierno vasco aprovechando el desplome del PNV",
+   "x": 16.429,
+   "y": 27.04,
+   "w": 21.643,
+   "h": 4.691
+  },
+  {
+   "n": 4,
+   "title": "La 'ley de nietos vasca' que propone el PP podría frenar el auge de Bildu en el País Vasco",
+   "x": 39.143,
+   "y": 27.04,
+   "w": 21.643,
+   "h": 4.691
+  },
+  {
+   "n": 11,
+   "title": "El nuevo gobierno tiene que favorecer que los privados construyan vivienda y no interferir",
+   "x": 16.429,
+   "y": 57.208,
+   "w": 21.429,
+   "h": 5.146
+  },
+  {
+   "n": 12,
+   "title": "Las dos bombas que deberá desactivar Hernández de Cos cuando desembarque en el BCE",
+   "x": 39.286,
+   "y": 57.208,
+   "w": 21.429,
+   "h": 5.175
+  },
+  {
+   "n": 15,
+   "title": "Los enchufados por Sánchez que se quedarán sin trabajo público: de los ocho exministros sanchistas a Tezanos",
+   "x": 50.714,
+   "y": 63.548,
+   "w": 15.714,
+   "h": 9.411
+  },
+  {
+   "n": 20,
+   "title": "Se busca senador del PSOE: a los socialistas les sobra un puesto tras el 29N y a Morant le falta un cargo",
+   "x": 16.429,
+   "y": 87.177,
+   "w": 15.714,
+   "h": 9.411
+  },
+  {
+   "n": 13,
+   "title": "Cómo prepara Canal de Isabel II el abastecimiento de agua a Madrid para los próximos años",
+   "x": 16.429,
+   "y": 63.548,
+   "w": 15.714,
+   "h": 10.35
+  },
+  {
+   "n": 14,
+   "title": "Dos ministerios han inyectado 4,5 millones a la empresa familiar de una secretaria de Estado a pesar de estar investigada por la UCO",
+   "x": 33.571,
+   "y": 63.548,
+   "w": 15.714,
+   "h": 11.061
+  },
+  {
+   "n": 2,
+   "title": "El PNV se librará de quedar relegado al grupo mixto gracias a una doble componenda",
+   "x": 16.429,
+   "y": 21.979,
+   "w": 44.286,
+   "h": 4.123
+  },
+  {
+   "n": 19,
+   "title": "J-50, el caza de sexta generación que desafía la supremacía aérea occidental",
+   "x": 62.143,
+   "y": 75.775,
+   "w": 21.429,
+   "h": 9.269
+  },
+  {
+   "n": 18,
+   "title": "«Eran tantos que pusieron requisitos»: fracasa el programa de asistencia social del régimen cubano",
+   "x": 39.286,
+   "y": 75.775,
+   "w": 21.429,
+   "h": 9.411
+  },
+  {
+   "n": 7,
+   "title": "Diez claves que desmienten que la victoria del PSOE en el voto CERA entra dentro de lo normal",
+   "x": 62.143,
+   "y": 25.675,
+   "w": 21.429,
+   "h": 9.667
+  },
+  {
+   "n": 10,
+   "title": "Los barrios fantasma de la burbuja inmobiliaria resucitan y cuelgan el cartel de completo",
+   "x": 39.286,
+   "y": 45.522,
+   "w": 21.429,
+   "h": 9.667
+  },
+  {
+   "n": 17,
+   "title": "Marruecos ya se ve con la final del Mundial 2030 y saca pecho a costa del caos de sedes en España",
+   "x": 16.429,
+   "y": 75.775,
+   "w": 21.429,
+   "h": 9.667
+  },
+  {
+   "n": 9,
+   "title": "Albares publica en pleno puente de la Constitución la creación de nueve oficinas consulares que firmó antes del 29-N",
+   "x": 16.429,
+   "y": 45.522,
+   "w": 21.429,
+   "h": 10.52
+  },
+  {
+   "n": 8,
+   "title": "El PSOE arrasó entre los inmigrantes, más movilizados que nunca tras la avalancha de nacionalizaciones",
+   "x": 16.429,
+   "y": 36.508,
+   "w": 44.286,
+   "h": 7.848
+  }
+ ]
+}
