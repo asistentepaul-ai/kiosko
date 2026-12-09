@@ -1,0 +1,80 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2730,
+ "bytes": 181264,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "Directo. El PSOE de Melilla niega irregularidades en su histórica victoria: \"No son votos de marroquíes\"",
+   "x": 8.857,
+   "y": 61.722,
+   "w": 26.286,
+   "h": 2.234
+  },
+  {
+   "n": 18,
+   "title": "No había tantos jóvenes 'ninis' en España desde la pandemia",
+   "x": 8.857,
+   "y": 75.604,
+   "w": 19.714,
+   "h": 4.542
+  },
+  {
+   "n": 20,
+   "title": "Núñez Feijóo se viene arriba antes de tiempo",
+   "x": 64.857,
+   "y": 91.685,
+   "w": 26.286,
+   "h": 3.919
+  },
+  {
+   "n": 16,
+   "title": "\"Siguen explorando\": mensajes de Interior prueban la parálisis que facilitó la avalancha de inmigrantes en Ceuta",
+   "x": 64.857,
+   "y": 59.451,
+   "w": 26.286,
+   "h": 4.799
+  },
+  {
+   "n": 12,
+   "title": "Las últimas batallas de Ayuso y Sánchez: aún colean siete procedimientos en el TC",
+   "x": 8.857,
+   "y": 52.491,
+   "w": 26.286,
+   "h": 8.645
+  },
+  {
+   "n": 17,
+   "title": "¿Inmigrantes sí o no? Una propuesta para el relevo generacional, mejorar los salarios y la productividad",
+   "x": 8.857,
+   "y": 67.656,
+   "w": 19.714,
+   "h": 16.85
+  },
+  {
+   "n": 9,
+   "title": "El Barça se tambalea contra el Manchester City, pero jamás se dobla: Raphinha catapulta al equipo (2-1)",
+   "x": 8.857,
+   "y": 30.366,
+   "w": 82.286,
+   "h": 4.103
+  },
+  {
+   "n": 15,
+   "title": "Pedro Sánchez aprobó más decretos-ley desde que convocó las elecciones que Mariano Rajoy en todo un año",
+   "x": 64.857,
+   "y": 44.908,
+   "w": 26.286,
+   "h": 13.333
+  },
+  {
+   "n": 10,
+   "title": "Bono cobró comisiones por obtener licencias del Gobierno de Sánchez para plantas solares",
+   "x": 8.857,
+   "y": 35.824,
+   "w": 82.286,
+   "h": 7.729
+  }
+ ]
+}

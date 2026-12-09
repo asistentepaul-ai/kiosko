@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4014,
+ "bytes": 298640,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "De las saunas de los Gómez a la oficina de Bono: la ‘milla de oro’ de los escándalos del PSOE",
+   "x": 39.286,
+   "y": 25.511,
+   "w": 22.714,
+   "h": 2.616
+  },
+  {
+   "n": 18,
+   "title": "La Fiscalía pide prisión para una alto mando de la Guardia Civil por violencia doméstica",
+   "x": 62.357,
+   "y": 55.306,
+   "w": 23.214,
+   "h": 2.566
+  },
+  {
+   "n": 17,
+   "title": "La UDEF aportará informes sobre las joyas y las cuentas de Zapatero antes de su declaración",
+   "x": 14.5,
+   "y": 61.933,
+   "w": 46.429,
+   "h": 2.267
+  },
+  {
+   "n": 19,
+   "title": "Feijóo podrá apoyarse en una ley de Ribera para embridar a la CNMC en materia eléctrica",
+   "x": 14.5,
+   "y": 65.197,
+   "w": 22.286,
+   "h": 7.2
+  },
+  {
+   "n": 9,
+   "title": "El Barça tumba al City con un gol de Raphinha",
+   "x": 63.286,
+   "y": 89.811,
+   "w": 22.286,
+   "h": 7.2
+  },
+  {
+   "n": 20,
+   "title": "Los dos senadores del PSOE por Melilla alejan la mayoría del PP para cambiar el TC",
+   "x": 38.857,
+   "y": 65.197,
+   "w": 22.286,
+   "h": 7.2
+  },
+  {
+   "n": 13,
+   "title": "Los cambios no previstos en contratos públicos de obras se disparan un 160% en un año",
+   "x": 14.5,
+   "y": 20.852,
+   "w": 22.714,
+   "h": 7.275
+  },
+  {
+   "n": 15,
+   "title": "De Escrivá a Olóndriz: los ‘sanchistas’ a los que Feijóo no podrá quitar su poder",
+   "x": 14.5,
+   "y": 28.874,
+   "w": 22.714,
+   "h": 7.598
+  },
+  {
+   "n": 16,
+   "title": "El Gobierno investiga la relación entre el amor y el abandono escolar",
+   "x": 39.286,
+   "y": 28.874,
+   "w": 22.714,
+   "h": 7.598
+  },
+  {
+   "n": 10,
+   "title": "La UCO sospecha de una posible comisión ilegal relacionada con Pedro Sánchez",
+   "x": 14.5,
+   "y": 8.719,
+   "w": 71.071,
+   "h": 3.338
+  },
+  {
+   "n": 11,
+   "title": "El PP prepara ya el relevo de la directora del CNI y estudia cambios en el segundo nivel",
+   "x": 14.5,
+   "y": 12.805,
+   "w": 34.786,
+   "h": 7.05
+  },
+  {
+   "n": 12,
+   "title": "Antifraude de la UE investiga los contratos con fondos europeos del Puerto de Valencia",
+   "x": 50.786,
+   "y": 12.805,
+   "w": 34.786,
+   "h": 7.05
+  }
+ ]
+}
