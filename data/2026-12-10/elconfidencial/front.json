@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4877,
+ "bytes": 339586,
+ "hotspots": [
+  {
+   "n": 18,
+   "title": "¿Qué pinta Feijóo en la foto de la ultraderecha europea?",
+   "x": 64.857,
+   "y": 44.146,
+   "w": 26.286,
+   "h": 2.194
+  },
+  {
+   "n": 20,
+   "title": "Reformas, pucherazos y pucheritos",
+   "x": 64.857,
+   "y": 50.379,
+   "w": 26.286,
+   "h": 2.194
+  },
+  {
+   "n": 13,
+   "title": "Armengol anticipa más pactos con ERC y Bildu y evita criticar el sanchismo",
+   "x": 43.857,
+   "y": 33.709,
+   "w": 19.286,
+   "h": 3.035
+  },
+  {
+   "n": 14,
+   "title": "Nuevo Gobierno. Disenso señala el camino de Abascal con el PP: coalición y eje con Meloni y Le Pen",
+   "x": 43.857,
+   "y": 37.072,
+   "w": 19.286,
+   "h": 3.363
+  },
+  {
+   "n": 8,
+   "title": "Informe forense: la cloaca del PSOE dio vida a la denuncia contra el juez Peinado en los cinco días de reflexión de Sánchez",
+   "x": 64.857,
+   "y": 14.927,
+   "w": 26.286,
+   "h": 2.686
+  },
+  {
+   "n": 19,
+   "title": "¿El empresario español te parece sumiso al Gobierno? Mira antes a EEUU",
+   "x": 64.857,
+   "y": 47.017,
+   "w": 26.286,
+   "h": 2.686
+  },
+  {
+   "n": 10,
+   "title": "La UDEF vincula las joyas de Zapatero a una firma libanesa que vende en Qatar, Marruecos, Emiratos y Arabia Saudí",
+   "x": 64.857,
+   "y": 21.304,
+   "w": 26.286,
+   "h": 3.035
+  },
+  {
+   "n": 16,
+   "title": "Estos son los nombramientos críticos",
+   "x": 8.857,
+   "y": 44.146,
+   "w": 19.714,
+   "h": 9.432
+  },
+  {
+   "n": 6,
+   "title": "¿Está España sobreestimando el poder militar de Marruecos? El espejismo de los F-16",
+   "x": 8.857,
+   "y": 88.107,
+   "w": 19.714,
+   "h": 9.432
+  },
+  {
+   "n": 7,
+   "title": "Bono camufló las comisiones por plantas solares con facturas por 'escanear documentos': 9.000€ en 60 días",
+   "x": 8.857,
+   "y": 25.651,
+   "w": 54.286,
+   "h": 3.65
+  },
+  {
+   "n": 11,
+   "title": "Génova pide a Moncloa que Sánchez responda a Feijóo sobre sus 93 exigencias el próximo lunes",
+   "x": 8.857,
+   "y": 30.695,
+   "w": 33.286,
+   "h": 9.658
+  }
+ ]
+}

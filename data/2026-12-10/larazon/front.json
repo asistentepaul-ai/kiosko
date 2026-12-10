@@ -1,0 +1,128 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2409,
+ "bytes": 223456,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "Qué pasaría con el indulto a García Ortiz si Sánchez lo aprueba antes de dejar el Gobierno",
+   "x": 14.286,
+   "y": 55.957,
+   "w": 29.071,
+   "h": 1.91
+  },
+  {
+   "n": 6,
+   "title": "Isabel Díaz Ayuso: «Estoy convencida de que Sánchez acabará sentado en el banquillo»",
+   "x": 50,
+   "y": 11.623,
+   "w": 35.714,
+   "h": 1.91
+  },
+  {
+   "n": 7,
+   "title": "Ayuso presenta «Íntimo»: 35.000 fotos, la amenaza de Sánchez en pandemia y ¿un posible adiós?",
+   "x": 50,
+   "y": 13.533,
+   "w": 35.714,
+   "h": 1.91
+  },
+  {
+   "n": 12,
+   "title": "Las opciones del PSOE para confrontar con Feijóo en el Congreso: Armengol, Robles, Lastra...",
+   "x": 14.286,
+   "y": 57.866,
+   "w": 29.071,
+   "h": 2.906
+  },
+  {
+   "n": 20,
+   "title": "Eisenkot pacta con los ultraortodoxos y podría desbancar a Netanyahu",
+   "x": 50.571,
+   "y": 88.584,
+   "w": 17,
+   "h": 6.434
+  },
+  {
+   "n": 13,
+   "title": "El \"número dos\" de Bolaños acompañará a Marlaska en el Tribunal Supremo",
+   "x": 44.5,
+   "y": 40.349,
+   "w": 17,
+   "h": 7.347
+  },
+  {
+   "n": 14,
+   "title": "Biedma recibe amenazas de muerte tras retirarle Interior la escolta: \"Voy a ser tu peor pesadilla\"",
+   "x": 44.5,
+   "y": 55.791,
+   "w": 17,
+   "h": 7.347
+  },
+  {
+   "n": 15,
+   "title": "Sánchez y Feijóo se reunirán en la Moncloa quince días después de las elecciones para \"empezar a trabajar\" en el traspaso de poderes",
+   "x": 14.286,
+   "y": 71.399,
+   "w": 17,
+   "h": 9.091
+  },
+  {
+   "n": 16,
+   "title": "Armengol pide que la fecha del Congreso que elegirá al sucesor de Sánchez se debata de manera interna: «Tenemos que estar a la altura»",
+   "x": 32.429,
+   "y": 71.399,
+   "w": 17,
+   "h": 9.091
+  },
+  {
+   "n": 17,
+   "title": "Ofensiva de Vox contra el CERA: recurre ante las juntas provinciales los resultados del 29N y paraliza la entrega de credenciales",
+   "x": 50.571,
+   "y": 71.399,
+   "w": 17,
+   "h": 9.091
+  },
+  {
+   "n": 18,
+   "title": "El coronel Balas elogia a la UCO por soportar \"lo peor\" en pleno cerco de Marlaska",
+   "x": 68.714,
+   "y": 71.399,
+   "w": 17,
+   "h": 9.091
+  },
+  {
+   "n": 10,
+   "title": "\"Operación PSOE\": la cloaca elaboró un documento para implicar al PP en una \"organización criminal\"",
+   "x": 14.286,
+   "y": 44.334,
+   "w": 29.071,
+   "h": 7.098
+  },
+  {
+   "n": 5,
+   "title": "Ayuso, «libre y valiente» en la presentación de su libro",
+   "x": 50,
+   "y": 1.702,
+   "w": 35.714,
+   "h": 5.895
+  },
+  {
+   "n": 19,
+   "title": "La llegada de AfD al poder divide a los conservadores alemanes y pone a Merz a la defensiva",
+   "x": 14.286,
+   "y": 82.192,
+   "w": 35.143,
+   "h": 11.665
+  },
+  {
+   "n": 8,
+   "title": "La Policía vincula el asalto a Ceuta con un \"proyecto de reconquista\" marroquí",
+   "x": 14.286,
+   "y": 19.718,
+   "w": 71.429,
+   "h": 12.536
+  }
+ ]
+}

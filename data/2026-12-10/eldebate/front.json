@@ -1,0 +1,160 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3847,
+ "bytes": 299620,
+ "hotspots": [
+  {
+   "n": 8,
+   "title": "Los españoles tenían razón",
+   "x": 16.429,
+   "y": 53.288,
+   "w": 21.429,
+   "h": 1.69
+  },
+  {
+   "n": 4,
+   "title": "«La cloaca del PSOE era tan grande que han tenido que abrir piezas nuevas»",
+   "x": 62.143,
+   "y": 20.432,
+   "w": 21.429,
+   "h": 2.236
+  },
+  {
+   "n": 9,
+   "title": "Abascal rompería el patrón si no es vicepresidente: en las regiones el candidato siempre lo ha sido",
+   "x": 39.286,
+   "y": 53.288,
+   "w": 21.429,
+   "h": 2.755
+  },
+  {
+   "n": 5,
+   "title": "Ernest Urtasun deja la primera línea política y no recogerá el acta de diputado",
+   "x": 16.429,
+   "y": 37.354,
+   "w": 44.286,
+   "h": 1.82
+  },
+  {
+   "n": 3,
+   "title": "La juez Biedma recibe una amenaza de muerte tras Interior reducirle la escolta: «Tendrían que matar a tus hijas y después a ti»",
+   "x": 62.143,
+   "y": 15.727,
+   "w": 21.429,
+   "h": 3.899
+  },
+  {
+   "n": 18,
+   "title": "Luces y sombras de la economía argentina tras tres años de Milei",
+   "x": 50.714,
+   "y": 77.203,
+   "w": 15.714,
+   "h": 7.278
+  },
+  {
+   "n": 16,
+   "title": "La censura en Francia: el caso del librero Antoine Boussin",
+   "x": 16.429,
+   "y": 77.203,
+   "w": 15.714,
+   "h": 7.408
+  },
+  {
+   "n": 10,
+   "title": "Hasta 1.200 km de autonomía y carga en 18 minutos: así es la nueva gama de Dongfeng en España",
+   "x": 16.429,
+   "y": 57.109,
+   "w": 15.714,
+   "h": 8.578
+  },
+  {
+   "n": 12,
+   "title": "Elena Arafat, la joven que llegó a Moncloa con 22 años de la mano de Sánchez y ahora ocupará el escaño de Marlaska",
+   "x": 50.714,
+   "y": 57.109,
+   "w": 15.714,
+   "h": 8.604
+  },
+  {
+   "n": 17,
+   "title": "«El plan del siglo»: Francia construirá hasta 20 nucleares mientras Alemania bordea la crisis tras cerrar las suyas",
+   "x": 33.571,
+   "y": 77.203,
+   "w": 15.714,
+   "h": 8.604
+  },
+  {
+   "n": 11,
+   "title": "El Ayuntamiento de Barcelona activa una campaña para censar a 128.000 extranjeros antes de las municipales",
+   "x": 33.571,
+   "y": 57.109,
+   "w": 15.714,
+   "h": 8.812
+  },
+  {
+   "n": 19,
+   "title": "España subvenciona la compra de coches chinos híbridos pero no la de coches fabricados en Valladolid, Vigo o Valencia",
+   "x": 67.857,
+   "y": 77.203,
+   "w": 15.714,
+   "h": 9.254
+  },
+  {
+   "n": 14,
+   "title": "'Abramos este melón'... ¿Es definitivo el hundimiento del socialismo en Europa?",
+   "x": 39.286,
+   "y": 66.987,
+   "w": 21.429,
+   "h": 8.474
+  },
+  {
+   "n": 13,
+   "title": "Estados Unidos prueba ya un nuevo interceptor de drones con guiado láser de precisión milimétrica",
+   "x": 16.429,
+   "y": 66.987,
+   "w": 21.429,
+   "h": 8.604
+  },
+  {
+   "n": 15,
+   "title": "Madrid estudia instalar una gran cruz de acero de casi 25 metros junto al Bernabéu en homenaje al Papa",
+   "x": 62.143,
+   "y": 66.987,
+   "w": 21.429,
+   "h": 8.604
+  },
+  {
+   "n": 20,
+   "title": "Pulso en Manacor por una macromezquita de 1.100 metros: Vox exige al alcalde que la bloquee y defienda «nuestras raíces»",
+   "x": 39.286,
+   "y": 87.497,
+   "w": 21.429,
+   "h": 9.384
+  },
+  {
+   "n": 6,
+   "title": "Sánchez se recluye en la Moncloa a la espera del pacto entre el PP y Vox que lo desaloje",
+   "x": 16.429,
+   "y": 42.735,
+   "w": 21.429,
+   "h": 9.488
+  },
+  {
+   "n": 7,
+   "title": "Las provincias donde el PSOE se quedó más cerca de ganar otro escaño con el voto CERA",
+   "x": 39.286,
+   "y": 42.735,
+   "w": 21.429,
+   "h": 9.488
+  },
+  {
+   "n": 2,
+   "title": "Bono cobró 2 millones de euros a través de facturas manipuladas por conseguir licencias de Transición Ecológica",
+   "x": 16.429,
+   "y": 20.094,
+   "w": 44.286,
+   "h": 4.965
+  }
+ ]
+}
