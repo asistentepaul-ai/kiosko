@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3394,
+ "bytes": 234366,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "De las negociaciones PP-Vox a las joyas de Zapatero",
+   "x": 62.357,
+   "y": 66.382,
+   "w": 23.214,
+   "h": 3.182
+  },
+  {
+   "n": 8,
+   "title": "La empresa que pagó a Bono presumía de lograr el «100%» de licencias del Gobierno",
+   "x": 14.5,
+   "y": 21.096,
+   "w": 34.786,
+   "h": 2.387
+  },
+  {
+   "n": 9,
+   "title": "Los negocios energéticos de Bono que reveló TO salpican a una directora general",
+   "x": 50.786,
+   "y": 21.096,
+   "w": 34.786,
+   "h": 2.387
+  },
+  {
+   "n": 12,
+   "title": "El presidente del PP de Cádiz, al exalcalde de Algeciras: «Si dimites, ella no te denuncia»",
+   "x": 14.5,
+   "y": 39.658,
+   "w": 22.714,
+   "h": 3.801
+  },
+  {
+   "n": 14,
+   "title": "Técnicos de Hacienda alertan del «descontrol» en las cuentas que se va a encontrar el PP",
+   "x": 14.5,
+   "y": 74.219,
+   "w": 46.429,
+   "h": 2.681
+  },
+  {
+   "n": 16,
+   "title": "Podemos cuenta con un botín de 11 millones antes de decidir su cierre definitivo",
+   "x": 14.5,
+   "y": 78.079,
+   "w": 22.286,
+   "h": 8.515
+  },
+  {
+   "n": 18,
+   "title": "El empleo, en su peor dato en cinco años pese a la regularización de inmigrantes",
+   "x": 63.286,
+   "y": 78.079,
+   "w": 22.286,
+   "h": 8.515
+  },
+  {
+   "n": 17,
+   "title": "La CNMC sanchista ‘obligó’ a Telefónica a incluir ‘La Séptima’ en Movistar Plus",
+   "x": 38.857,
+   "y": 78.079,
+   "w": 22.286,
+   "h": 8.515
+  },
+  {
+   "n": 10,
+   "title": "‘Nietos’ nacionalizados sin derecho a voto aseguran haber votado en la urna del escrutinio",
+   "x": 14.5,
+   "y": 24.661,
+   "w": 22.714,
+   "h": 8.603
+  },
+  {
+   "n": 11,
+   "title": "El exalcalde de Algeciras denuncia coacciones de cargos del PP para dimitir",
+   "x": 39.286,
+   "y": 24.661,
+   "w": 22.714,
+   "h": 8.603
+  },
+  {
+   "n": 19,
+   "title": "La ruta migratoria que conecta Argelia con Murcia se dispara: 4.600 llegadas en un año",
+   "x": 14.5,
+   "y": 87.773,
+   "w": 22.714,
+   "h": 8.692
+  },
+  {
+   "n": 20,
+   "title": "Condenan a Renfe a readmitir a un directivo tras acusarle de un fraude sin pruebas",
+   "x": 39.286,
+   "y": 87.773,
+   "w": 22.714,
+   "h": 8.692
+  },
+  {
+   "n": 13,
+   "title": "Moncloa adjudica de nuevo un retrato de Leonor sin saberlo la fotógrafa",
+   "x": 39.286,
+   "y": 34.148,
+   "w": 22.714,
+   "h": 9.311
+  },
+  {
+   "n": 7,
+   "title": "Una energética disparó sus subvenciones de cero a 110 millones tras contratar a Bono",
+   "x": 14.5,
+   "y": 10.312,
+   "w": 71.071,
+   "h": 3.948
+  }
+ ]
+}

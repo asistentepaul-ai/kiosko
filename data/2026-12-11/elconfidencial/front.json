@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2961,
+ "bytes": 209020,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "De trampas y pucherazos",
+   "x": 64.857,
+   "y": 24.586,
+   "w": 26.286,
+   "h": 2.904
+  },
+  {
+   "n": 13,
+   "title": "Unos cuernos europeos: el primer ataque de celos de Vox",
+   "x": 64.857,
+   "y": 34.144,
+   "w": 26.286,
+   "h": 3.614
+  },
+  {
+   "n": 14,
+   "title": "La ruptura del contrato social con los jóvenes",
+   "x": 64.857,
+   "y": 38.872,
+   "w": 26.286,
+   "h": 3.614
+  },
+  {
+   "n": 16,
+   "title": "El Comité Judío de EEUU, en la pugna Trump-Sánchez por los puertos españoles",
+   "x": 8.857,
+   "y": 51.976,
+   "w": 19.714,
+   "h": 4.998
+  },
+  {
+   "n": 12,
+   "title": "Hipocresía ante el hacinamiento: ¡oh, cómo viven los inmigrantes pobres!",
+   "x": 64.857,
+   "y": 28.605,
+   "w": 26.286,
+   "h": 4.424
+  },
+  {
+   "n": 18,
+   "title": "De Miami Beach al barrio de Salamanca: el nuevo uso del palacete oculto de dos inversores mexicanos en Madrid",
+   "x": 64.857,
+   "y": 67.714,
+   "w": 26.286,
+   "h": 4.424
+  },
+  {
+   "n": 19,
+   "title": "A subasta el chalé en Boadilla del nieto del fundador de Banca March por sus deudas con Hacienda",
+   "x": 64.857,
+   "y": 73.252,
+   "w": 26.286,
+   "h": 4.424
+  },
+  {
+   "n": 9,
+   "title": "Caso Bono: a González le \"duele\" que haya socialistas que cobren comisiones dudosas con Gobiernos de su partido",
+   "x": 8.857,
+   "y": 32.692,
+   "w": 26.286,
+   "h": 10.537
+  },
+  {
+   "n": 15,
+   "title": "Israel da carpetazo a la era Netanyahu: \"Nos dirigíamos a un precipicio. Voy a cambiar el rumbo\"",
+   "x": 8.857,
+   "y": 45.559,
+   "w": 19.714,
+   "h": 15.535
+  },
+  {
+   "n": 20,
+   "title": "Querella del exalcalde de Algeciras al 'dos' del PP-A por coacciones grabadas: \"Voy a tener que hacer cosas que te van a perjudicar\"",
+   "x": 8.857,
+   "y": 80.412,
+   "w": 19.714,
+   "h": 15.535
+  },
+  {
+   "n": 7,
+   "title": "El PP recurrirá la decisión de la JEC de llevar a Ester Muñoz a la Fiscalía por exhibir su voto el 29-N",
+   "x": 8.857,
+   "y": 19.554,
+   "w": 82.286,
+   "h": 3.783
+  },
+  {
+   "n": 17,
+   "title": "La brecha ideológica que divide a España y complica un pacto de Estado por la vivienda",
+   "x": 8.857,
+   "y": 67.714,
+   "w": 54.286,
+   "h": 10.368
+  },
+  {
+   "n": 8,
+   "title": "El juez decidirá sobre la imputación de Pedro Sánchez en pleno relevo en Moncloa y pendiente de su nuevo aforamiento",
+   "x": 8.857,
+   "y": 24.586,
+   "w": 54.286,
+   "h": 18.642
+  }
+ ]
+}
