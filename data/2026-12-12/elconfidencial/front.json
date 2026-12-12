@@ -1,0 +1,88 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3114,
+ "bytes": 213588,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "Directo. Se prevé que el 'expresident' aterrice en El Prat a las 10:00 y se traslade en coche al Parlament",
+   "x": 8.857,
+   "y": 39.017,
+   "w": 26.286,
+   "h": 1.959
+  },
+  {
+   "n": 20,
+   "title": "La jueza de Adamuz ordena rastrear de urgencia las canteras de origen del balasto donde descarriló el Iryo",
+   "x": 8.857,
+   "y": 89.306,
+   "w": 19.714,
+   "h": 5.523
+  },
+  {
+   "n": 12,
+   "title": "Eisenkot por Netanyahu: ¿tal para cual en la tragedia de Gaza?",
+   "x": 64.857,
+   "y": 36.866,
+   "w": 26.286,
+   "h": 4.207
+  },
+  {
+   "n": 17,
+   "title": "\"El narco se lo pone fácil a la poli\". El libro maldito sobre el capo gallego que vale lo mismo que 30 gramos de cocaína",
+   "x": 64.857,
+   "y": 64.387,
+   "w": 26.286,
+   "h": 4.207
+  },
+  {
+   "n": 18,
+   "title": "¿Qué hacía el narcotraficante a remojo en el río Miño? De la chulería a la resignación del narco de Cambados",
+   "x": 64.857,
+   "y": 69.653,
+   "w": 26.286,
+   "h": 5.491
+  },
+  {
+   "n": 9,
+   "title": "Andalucía elimina impuestos ecológicos y la Oficina del Cambio Climático",
+   "x": 8.857,
+   "y": 30.026,
+   "w": 26.286,
+   "h": 8.478
+  },
+  {
+   "n": 14,
+   "title": "Más bares y viajes a cambio de una cesta de la compra contenida: la paradoja del consumo español para 2027",
+   "x": 8.857,
+   "y": 49.39,
+   "w": 26.286,
+   "h": 9.249
+  },
+  {
+   "n": 16,
+   "title": "Policías y jueces que lucharon contra Sito Miñanco desmontan su mito: \"Siempre ha sido un gañán\"",
+   "x": 8.857,
+   "y": 64.387,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 7,
+   "title": "\"Estoy aquí en nombre de Juanma y de Alberto\": los cargos del PP querellados por Landaluce esgrimían el respaldo de la cúpula",
+   "x": 8.857,
+   "y": 81.374,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 13,
+   "title": "La crisis de las grandes urbes: la fuga de residentes de Madrid se acelera y supera la que se vivió en la pandemia",
+   "x": 8.857,
+   "y": 43.32,
+   "w": 54.286,
+   "h": 17.726
+  }
+ ]
+}

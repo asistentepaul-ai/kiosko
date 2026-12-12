@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3072,
+ "bytes": 199490,
+ "hotspots": [
+  {
+   "n": 18,
+   "title": "De las negociaciones PP-Vox a las joyas de Zapatero",
+   "x": 62.357,
+   "y": 81.087,
+   "w": 23.214,
+   "h": 3.516
+  },
+  {
+   "n": 17,
+   "title": "José Bono, en el punto de mira",
+   "x": 62.357,
+   "y": 76.204,
+   "w": 23.214,
+   "h": 4.362
+  },
+  {
+   "n": 16,
+   "title": "Varapalo judicial al PSOE: acusar a Sánchez de «pucherazo» es libertad de expresión",
+   "x": 14.5,
+   "y": 80.859,
+   "w": 46.429,
+   "h": 2.962
+  },
+  {
+   "n": 12,
+   "title": "La Policía pilla a inmigrantes de Ceuta cruzando a la Península con pasaportes prestados",
+   "x": 14.5,
+   "y": 27.246,
+   "w": 22.714,
+   "h": 9.505
+  },
+  {
+   "n": 13,
+   "title": "El ‘número dos’ de la Policía marroquí estuvo cerca de Ceuta durante el asalto",
+   "x": 39.286,
+   "y": 27.246,
+   "w": 22.714,
+   "h": 9.505
+  },
+  {
+   "n": 14,
+   "title": "Alerta judicial: mandan a los jueces una guía para detectar pruebas manipuladas con IA",
+   "x": 14.5,
+   "y": 37.728,
+   "w": 22.714,
+   "h": 9.928
+  },
+  {
+   "n": 15,
+   "title": "Actas ocultas prueban que Negreira evaluaba a los árbitros",
+   "x": 39.286,
+   "y": 37.728,
+   "w": 22.714,
+   "h": 9.928
+  },
+  {
+   "n": 19,
+   "title": "Puigdemont busca un baño de masas en Barcelona: fletan autobuses desde los pueblos",
+   "x": 14.5,
+   "y": 85.905,
+   "w": 22.286,
+   "h": 10.189
+  },
+  {
+   "n": 20,
+   "title": "Abascal viaja a Italia para exhibir músculo internacional en plena negociación con el PP",
+   "x": 63.286,
+   "y": 85.905,
+   "w": 22.286,
+   "h": 10.189
+  },
+  {
+   "n": 9,
+   "title": "Los dueños de Air Europa se citaron con Zapatero y Bono tras caerse la ‘vía Begoña’",
+   "x": 14.5,
+   "y": 11.393,
+   "w": 71.071,
+   "h": 4.362
+  },
+  {
+   "n": 10,
+   "title": "Albares amenazó con tumbar las sanciones de la UE a Venezuela si no se excluía a Delcy",
+   "x": 14.5,
+   "y": 16.732,
+   "w": 34.786,
+   "h": 9.212
+  },
+  {
+   "n": 11,
+   "title": "Un informe internacional dice que Sánchez «blanqueó» a Maduro tras el robo electoral",
+   "x": 50.786,
+   "y": 16.732,
+   "w": 34.786,
+   "h": 9.212
+  }
+ ]
+}

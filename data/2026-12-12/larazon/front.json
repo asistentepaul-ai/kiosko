@@ -1,0 +1,160 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4310,
+ "bytes": 333144,
+ "hotspots": [
+  {
+   "n": 4,
+   "title": "La Guardia Civil espera «pasar página» con la renovación de su cúpula tras el \"Caso Cloacas\"",
+   "x": 50,
+   "y": 14.2,
+   "w": 35.714,
+   "h": 1.067
+  },
+  {
+   "n": 7,
+   "title": "Ni un Almax en Ferraz",
+   "x": 44.5,
+   "y": 29.374,
+   "w": 17,
+   "h": 2.622
+  },
+  {
+   "n": 20,
+   "title": "Ana y Loyola de Palacio, 20 años de «diálogos mudos»",
+   "x": 44.5,
+   "y": 94.107,
+   "w": 17,
+   "h": 3.109
+  },
+  {
+   "n": 6,
+   "title": "Bruselas indaga en el campamento de migrantes del puerto de Ceuta",
+   "x": 44.5,
+   "y": 21.253,
+   "w": 17,
+   "h": 3.596
+  },
+  {
+   "n": 19,
+   "title": "José Corbacho: «La Reina me dijo que habría querido ser crítica de cine»",
+   "x": 44.5,
+   "y": 85.499,
+   "w": 17,
+   "h": 4.084
+  },
+  {
+   "n": 9,
+   "title": "Francisco Gutiérrez, juez de Violencia sobre la Mujer: \"Ponemos menos pulseras por la angustia de las víctimas\"",
+   "x": 14.286,
+   "y": 44.756,
+   "w": 17,
+   "h": 4.107
+  },
+  {
+   "n": 10,
+   "title": "Gaza, Irán y Líbano: los tres grandes desafíos de Eisenkot tras la era Netanyahu",
+   "x": 32.429,
+   "y": 44.756,
+   "w": 17,
+   "h": 4.107
+  },
+  {
+   "n": 11,
+   "title": "Putin acepta una tregua por Navidad y un canje de prisioneros, según Trump",
+   "x": 50.571,
+   "y": 44.756,
+   "w": 17,
+   "h": 4.107
+  },
+  {
+   "n": 12,
+   "title": "El Gobierno francés supera dos mociones de censura gracias a la extrema derecha de Le Pen",
+   "x": 68.714,
+   "y": 44.756,
+   "w": 17,
+   "h": 4.107
+  },
+  {
+   "n": 13,
+   "title": "Heladas de hasta -3 grados, nieblas densas en la meseta Norte y rachas muy fuertes de viento: el aviso de la AEMET sobre lo que ocurrirá este sábado 12 de diciembre",
+   "x": 14.286,
+   "y": 62.575,
+   "w": 17,
+   "h": 6.079
+  },
+  {
+   "n": 14,
+   "title": "Precio de la luz hoy, sábado 12 de diciembre, por horas: el MWh se mantiene estable, aunque se disparará durante las últimas horas del día, alcanzando los 235 euros al final del mismo",
+   "x": 32.429,
+   "y": 62.575,
+   "w": 17,
+   "h": 6.079
+  },
+  {
+   "n": 15,
+   "title": "San Sebastián repartirá más de 10.000 entradas gratuitas para su Parque Infantil de Navidad",
+   "x": 50.571,
+   "y": 62.575,
+   "w": 17,
+   "h": 6.079
+  },
+  {
+   "n": 16,
+   "title": "Vitoria inaugura su pista de hielo natural de 700 metros cuadrados en el parque de la Florida",
+   "x": 68.714,
+   "y": 62.575,
+   "w": 17,
+   "h": 6.079
+  },
+  {
+   "n": 3,
+   "title": "Los ocho puestos «calientes» de Interior que cambiará Feijóo",
+   "x": 14.286,
+   "y": 7.68,
+   "w": 35.714,
+   "h": 6.404
+  },
+  {
+   "n": 8,
+   "title": "Isabel Díaz Ayuso: «Con el sanchismo ha habido miedo en España»",
+   "x": 14.286,
+   "y": 32.947,
+   "w": 35.714,
+   "h": 6.404
+  },
+  {
+   "n": 5,
+   "title": "La Audiencia avala la instrucción de Pedraz por el caso cloacas en pleno cerco al PSOE y a Sánchez",
+   "x": 14.286,
+   "y": 23.48,
+   "w": 29.071,
+   "h": 8.515
+  },
+  {
+   "n": 18,
+   "title": "Carmen Martínez Bordiú: ¿reclamará el ducado de Franco que le arrebató Pedro Sánchez?",
+   "x": 14.286,
+   "y": 87.726,
+   "w": 29.071,
+   "h": 9.49
+  },
+  {
+   "n": 17,
+   "title": "”Beber agua de mar no elimina toxina, ni alcaliniza, ni tiene propiedades terapéuticas”",
+   "x": 50,
+   "y": 73.225,
+   "w": 35.714,
+   "h": 7.773
+  },
+  {
+   "n": 2,
+   "title": "Feijóo a su núcleo duro: «Quiero tener el Gobierno en marcha el 15 de enero»",
+   "x": 14.286,
+   "y": 0.951,
+   "w": 71.429,
+   "h": 5.777
+  }
+ ]
+}
