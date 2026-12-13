@@ -1,0 +1,168 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4259,
+ "bytes": 348768,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "La incertidumbre cruza la frontera de Gibraltar",
+   "x": 44.5,
+   "y": 75.018,
+   "w": 17,
+   "h": 3.123
+  },
+  {
+   "n": 4,
+   "title": "Juego de truños en el PSOE",
+   "x": 44.5,
+   "y": 19.183,
+   "w": 17,
+   "h": 3.146
+  },
+  {
+   "n": 16,
+   "title": "La Orquesta Sinfónica de Madrid quiere hacerse oír también fuera del foso",
+   "x": 44.5,
+   "y": 82.742,
+   "w": 17,
+   "h": 3.639
+  },
+  {
+   "n": 5,
+   "title": "Así deja Albares el Ministerio de Exteriores: malestar, agravios y una \"generación perdida\"",
+   "x": 44.5,
+   "y": 26.908,
+   "w": 17,
+   "h": 4.156
+  },
+  {
+   "n": 6,
+   "title": "Puigdemont se envalentona ante los suyos y desafía a España: \"No renunciaremos nunca a la independencia\"",
+   "x": 14.286,
+   "y": 35.642,
+   "w": 17,
+   "h": 4.156
+  },
+  {
+   "n": 7,
+   "title": "Mónica García deja unas listas de espera de vergüenza",
+   "x": 50.571,
+   "y": 35.642,
+   "w": 17,
+   "h": 4.156
+  },
+  {
+   "n": 8,
+   "title": "Al menos once muertos y 1.800 heridos en una explosión en una fábrica de explosivos en Serbia",
+   "x": 68.714,
+   "y": 35.642,
+   "w": 17,
+   "h": 4.156
+  },
+  {
+   "n": 9,
+   "title": "La Aemet prevé nieblas densas este domingo 13 de diciembre: máximas de solo 5 grados en varias ciudades y tormentas en La Palma",
+   "x": 14.286,
+   "y": 54.191,
+   "w": 17,
+   "h": 5.142
+  },
+  {
+   "n": 10,
+   "title": "Mallorca reivindica uno de sus juegos de cartas más tradicionales con un torneo para mayores de 60 años",
+   "x": 32.429,
+   "y": 54.191,
+   "w": 17,
+   "h": 5.142
+  },
+  {
+   "n": 11,
+   "title": "Los taxistas de Ibiza volverán a recorrer la isla con los mayores de las residencias para disfrutar del alumbrado navideño",
+   "x": 50.571,
+   "y": 54.191,
+   "w": 17,
+   "h": 5.142
+  },
+  {
+   "n": 12,
+   "title": "Un montañero sobrevive 22 horas en pleno frío tras caer por un desnivel de 50 metros: “Pensaba en mi novia, embarazada de nueve meses”",
+   "x": 68.714,
+   "y": 54.191,
+   "w": 17,
+   "h": 5.142
+  },
+  {
+   "n": 17,
+   "title": "Álvaro Urquijo (Los Secretos): \"No estamos en contra de la IA, pero somos artesanos\"",
+   "x": 14.286,
+   "y": 90.96,
+   "w": 17,
+   "h": 6.222
+  },
+  {
+   "n": 18,
+   "title": "Jorge Rey y sus cabañuelas anticipan la llegada de un frente por el norte peninsular con lluvias, frío y nevadas en varias provincias: \"El miércoles 16 entraría un frente por el norte\"",
+   "x": 32.429,
+   "y": 90.96,
+   "w": 17,
+   "h": 6.222
+  },
+  {
+   "n": 19,
+   "title": "Un detenido en Barcelona por intentar secuestrar a varios niños ofreciéndoles chocolatinas",
+   "x": 50.571,
+   "y": 90.96,
+   "w": 17,
+   "h": 6.222
+  },
+  {
+   "n": 20,
+   "title": "China presenta el Flying Blade, un buque de guerra sin tripulación de 460 toneladas y un alcance por encima de los 4.500 km",
+   "x": 68.714,
+   "y": 90.96,
+   "w": 17,
+   "h": 6.222
+  },
+  {
+   "n": 13,
+   "title": "La vacua herencia de Mónica García",
+   "x": 50,
+   "y": 63.959,
+   "w": 35.714,
+   "h": 6.48
+  },
+  {
+   "n": 2,
+   "title": "Las «cloacas» del PSOE iban a Moncloa como «Pedro por su casa»",
+   "x": 50,
+   "y": 7.772,
+   "w": 35.714,
+   "h": 6.856
+  },
+  {
+   "n": 14,
+   "title": "«La obsesión por la buena alimentación puede ser dañina»",
+   "x": 14.286,
+   "y": 77.295,
+   "w": 29.071,
+   "h": 9.087
+  },
+  {
+   "n": 3,
+   "title": "El líder saharaui Ghali, a un paso de ser declarado en rebeldía por no pagar la factura del hospital",
+   "x": 14.286,
+   "y": 21.437,
+   "w": 29.071,
+   "h": 9.627
+  },
+  {
+   "n": 1,
+   "title": "Los dos dilemas de Abascal: el desgaste del poder y el desafío de los \"cuadros\"",
+   "x": 14.286,
+   "y": 0.963,
+   "w": 71.429,
+   "h": 5.846
+  }
+ ]
+}
