@@ -1,0 +1,88 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3025,
+ "bytes": 242410,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "Lo que ocurrió en Moncloa la noche del 29-N",
+   "x": 64.857,
+   "y": 24.066,
+   "w": 26.286,
+   "h": 3.537
+  },
+  {
+   "n": 15,
+   "title": "La \"muerte\" de Sánchez resucita a Juan Carlos I",
+   "x": 64.857,
+   "y": 28.694,
+   "w": 26.286,
+   "h": 3.537
+  },
+  {
+   "n": 17,
+   "title": "Puigdemont y Sánchez: juguetes rotos de un trienio negro",
+   "x": 64.857,
+   "y": 38.876,
+   "w": 26.286,
+   "h": 4.331
+  },
+  {
+   "n": 16,
+   "title": "España debe volver a la realpolitik en exterior",
+   "x": 64.857,
+   "y": 33.322,
+   "w": 26.286,
+   "h": 4.463
+  },
+  {
+   "n": 19,
+   "title": "La Unión Europea advierte a Marlaska por su dosier secreto de periodistas y exige proteger las opiniones políticas",
+   "x": 8.857,
+   "y": 54.149,
+   "w": 26.286,
+   "h": 4.893
+  },
+  {
+   "n": 10,
+   "title": "'Maragall, despedida a un político seductor e inacabado', por José Antonio Zarzalejos",
+   "x": 8.857,
+   "y": 87.702,
+   "w": 26.286,
+   "h": 8.331
+  },
+  {
+   "n": 12,
+   "title": "El gran pastel que se reparte en RTVE no es político... y está en juego",
+   "x": 8.857,
+   "y": 30.909,
+   "w": 26.286,
+   "h": 8.727
+  },
+  {
+   "n": 11,
+   "title": "El PP encarga a varios 'headhunters' una lista de candidatos para despolitizar el Ibex 35",
+   "x": 8.857,
+   "y": 24.066,
+   "w": 54.286,
+   "h": 18.248
+  },
+  {
+   "n": 18,
+   "title": "Bono utilizó de intermediario para cobrar las comisiones de renovables a un exCEO del consorcio del AVE a La Meca",
+   "x": 8.857,
+   "y": 45.488,
+   "w": 54.286,
+   "h": 18.248
+  },
+  {
+   "n": 20,
+   "title": "Los otros traspasos de poder: del \"levantar la alfombra\" de Calvo-Sotelo a los \"novatos\" de Aznar o la ruptura con Zapatero por el 11-M",
+   "x": 8.857,
+   "y": 67.174,
+   "w": 54.286,
+   "h": 18.248
+  }
+ ]
+}
