@@ -1,0 +1,72 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2836,
+ "bytes": 179164,
+ "hotspots": [
+  {
+   "n": 16,
+   "title": "Fernández Díaz podrá eludir su ingreso en prisión si recurre la sentencia de ‘Kitchen’",
+   "x": 39.286,
+   "y": 38.505,
+   "w": 22.714,
+   "h": 3.702
+  },
+  {
+   "n": 13,
+   "title": "La red que pagó dos millones a Bono terminó en manos de su socio en Dominicana",
+   "x": 14.5,
+   "y": 27.645,
+   "w": 34.786,
+   "h": 2.856
+  },
+  {
+   "n": 20,
+   "title": "El Gobierno revela que el megaproyecto eólico de Forestalia tiene 60 recursos pendientes",
+   "x": 14.5,
+   "y": 92.56,
+   "w": 46.429,
+   "h": 3.209
+  },
+  {
+   "n": 18,
+   "title": "La mortalidad infantil repunta un 15% en España y alcanza su cifra más alta desde 2019",
+   "x": 14.5,
+   "y": 44.958,
+   "w": 22.714,
+   "h": 10.755
+  },
+  {
+   "n": 19,
+   "title": "Adiós al sueño de Fernando Simón: Feijóo elegirá al jefe de la Agencia de Salud",
+   "x": 39.286,
+   "y": 44.958,
+   "w": 22.714,
+   "h": 10.755
+  },
+  {
+   "n": 12,
+   "title": "El negocio oculto de José Bono: un emporio millonario de estancos en la frontera francesa",
+   "x": 14.5,
+   "y": 13.223,
+   "w": 71.071,
+   "h": 3.667
+  },
+  {
+   "n": 15,
+   "title": "Israel recupera relaciones con España y avisa a Feijóo: «Que nadie acorrale a nadie»",
+   "x": 14.5,
+   "y": 31.911,
+   "w": 22.714,
+   "h": 11.989
+  },
+  {
+   "n": 14,
+   "title": "Los españoles han pagado un sobrecoste de 2.200 millones de euros por el apagón",
+   "x": 50.786,
+   "y": 20.522,
+   "w": 34.786,
+   "h": 9.979
+  }
+ ]
+}

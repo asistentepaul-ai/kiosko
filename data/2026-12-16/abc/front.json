@@ -1,0 +1,24 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4765,
+ "bytes": 395534,
+ "hotspots": [
+  {
+   "n": 20,
+   "title": "'La bola negra' hace historia en los Goya con 20 nominaciones e iguala el récord histórico",
+   "x": 71.357,
+   "y": 95.992,
+   "w": 18.143,
+   "h": 1.49
+  },
+  {
+   "n": 19,
+   "title": "Día redondo para 'La bola negra': la 'shortlist' de los Oscar le da opciones en al menos cinco categorías",
+   "x": 71.357,
+   "y": 93.075,
+   "w": 18.143,
+   "h": 1.931
+  }
+ ]
+}

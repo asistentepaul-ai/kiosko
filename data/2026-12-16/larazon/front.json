@@ -1,0 +1,128 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3045,
+ "bytes": 247620,
+ "hotspots": [
+  {
+   "n": 9,
+   "title": "El juez Pedraz cita al testaferro de hidrocarburos que llegó a estar en busca y captura",
+   "x": 44.5,
+   "y": 22.726,
+   "w": 17,
+   "h": 4.499
+  },
+  {
+   "n": 10,
+   "title": "El desafío militar de Feijóo: cómo llenar los cuarteles",
+   "x": 44.5,
+   "y": 40,
+   "w": 17,
+   "h": 5.09
+  },
+  {
+   "n": 17,
+   "title": "Trump y Xi abordan en Miami la renovación de la tregua arancelaria",
+   "x": 50.571,
+   "y": 76.617,
+   "w": 17,
+   "h": 5.09
+  },
+  {
+   "n": 18,
+   "title": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+   "x": 68.714,
+   "y": 63.711,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 19,
+   "title": "El G20 concluye en Miami sin resolver las diferencias sobre el comercio y Ucrania",
+   "x": 68.714,
+   "y": 75.895,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 11,
+   "title": "El caos del traspaso pasa factura a España en Bruselas",
+   "x": 14.286,
+   "y": 51.494,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 12,
+   "title": "La Fundación Franco pide que se anule la primera vista judicial para su ilegalización fijada este viernes",
+   "x": 32.429,
+   "y": 51.494,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 13,
+   "title": "El PP se compromete a revisar el polémico decreto de los MIR de Mónica García",
+   "x": 50.571,
+   "y": 51.494,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 14,
+   "title": "Un gran desencuentro",
+   "x": 68.714,
+   "y": 51.494,
+   "w": 17,
+   "h": 5.813
+  },
+  {
+   "n": 16,
+   "title": "El G20 de Donald Trump: alfombra roja para los líderes mundiales y penurias para los periodistas",
+   "x": 50.571,
+   "y": 63.711,
+   "w": 17,
+   "h": 6.502
+  },
+  {
+   "n": 20,
+   "title": "Lorenzo Caprile, rebelde de vieja escuela: «Me quedaba entrar en el Museo del Prado, ¡y ya estamos allí!»",
+   "x": 14.286,
+   "y": 89.688,
+   "w": 23.071,
+   "h": 6.371
+  },
+  {
+   "n": 8,
+   "title": "Las «cloacas» usaron la causa de Sito Miñanco para anular la corrupción del PSOE",
+   "x": 14.286,
+   "y": 22.726,
+   "w": 29.071,
+   "h": 7.652
+  },
+  {
+   "n": 15,
+   "title": "Los presos políticos de Venezuela salen de las cárceles con las cicatrices del horror",
+   "x": 14.286,
+   "y": 58.654,
+   "w": 35.143,
+   "h": 9.228
+  },
+  {
+   "n": 7,
+   "title": "Pactos con países de origen: la 'remigración' que le ofrece Feijóo a Abascal",
+   "x": 50,
+   "y": 10.213,
+   "w": 35.714,
+   "h": 11.166
+  },
+  {
+   "n": 6,
+   "title": "El PSOE busca líder para «varias legislaturas en la oposición»",
+   "x": 14.286,
+   "y": 1.346,
+   "w": 71.429,
+   "h": 7.521
+  }
+ ]
+}
