@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2432,
+ "bytes": 184074,
+ "hotspots": [
+  {
+   "n": 19,
+   "title": "Ayuso ejerce de 'poli malo' frente a Vox y la prioridad nacional en plena negociación",
+   "x": 43.857,
+   "y": 82.771,
+   "w": 19.286,
+   "h": 4.235
+  },
+  {
+   "n": 17,
+   "title": "Montse Lluís: la voz 'discreta' de Abascal y el 'clan catalán' que entra hoy en Moncloa",
+   "x": 43.857,
+   "y": 69.285,
+   "w": 19.286,
+   "h": 5.387
+  },
+  {
+   "n": 18,
+   "title": "El PP quiere la Presidencia del Senado, la Mesa del Congreso y dar a Vox puestos clave",
+   "x": 43.857,
+   "y": 76.028,
+   "w": 19.286,
+   "h": 5.387
+  },
+  {
+   "n": 20,
+   "title": "Gamarra: \"Las cosas van bien\" en las conversaciones con Vox y \"no tardará\" el pacto",
+   "x": 43.857,
+   "y": 88.363,
+   "w": 19.286,
+   "h": 5.387
+  },
+  {
+   "n": 12,
+   "title": "Sánchez y el efecto espejo de Rajoy y González",
+   "x": 64.857,
+   "y": 40.132,
+   "w": 26.286,
+   "h": 4.4
+  },
+  {
+   "n": 13,
+   "title": "La Kitchen y el pacto de menos robar",
+   "x": 64.857,
+   "y": 45.888,
+   "w": 26.286,
+   "h": 4.4
+  },
+  {
+   "n": 14,
+   "title": "El vértigo de gobernar marea a Santi Abascal",
+   "x": 64.857,
+   "y": 51.645,
+   "w": 26.286,
+   "h": 4.4
+  },
+  {
+   "n": 15,
+   "title": "El plan de la UE suena bien. El G20 nos dice que fracasará",
+   "x": 64.857,
+   "y": 57.401,
+   "w": 26.286,
+   "h": 4.4
+  },
+  {
+   "n": 16,
+   "title": "Nadal, Ildefonso Castro, Bravo, Varela y Ezcurra: los negociadores dibujan las prioridades que quiere Feijóo",
+   "x": 8.857,
+   "y": 89.104,
+   "w": 33.286,
+   "h": 5.962
+  },
+  {
+   "n": 10,
+   "title": "\"Ni investigado ni condenado\": el PP de Feijóo cierra filas con Rajoy y defiende no poner distancia con el expresidente",
+   "x": 8.857,
+   "y": 52.426,
+   "w": 26.286,
+   "h": 12.829
+  },
+  {
+   "n": 7,
+   "title": "El fondo australiano IFM Investors compra a FCC el 51% de Aqualia por 3.000 M",
+   "x": 8.857,
+   "y": 23.808,
+   "w": 82.286,
+   "h": 4.605
+  },
+  {
+   "n": 8,
+   "title": "La Fiscalía Europea investiga ya una ayuda de 3,8M a una planta de renovables ligada a Bono",
+   "x": 8.857,
+   "y": 29.934,
+   "w": 82.286,
+   "h": 8.676
+  },
+  {
+   "n": 9,
+   "title": "La cárcel planea sobre Jorge Fernández Díaz: el Ministerio Público sopesa pedir ya su ingreso en prisión provisional",
+   "x": 8.857,
+   "y": 39.597,
+   "w": 54.286,
+   "h": 26.891
+  }
+ ]
+}
