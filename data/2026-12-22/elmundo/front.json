@@ -1,0 +1,152 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4789,
+ "bytes": 523760,
+ "hotspots": [
+  {
+   "n": 12,
+   "title": "Diplomacia. \"España no puede mantener una confrontación permanente con Marruecos\"",
+   "x": 46.857,
+   "y": 28.607,
+   "w": 19.5,
+   "h": 1.044
+  },
+  {
+   "n": 3,
+   "title": "Justicia. Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
+   "x": 7.143,
+   "y": 8.624,
+   "w": 19.5,
+   "h": 1.044
+  },
+  {
+   "n": 10,
+   "title": "La crisis de la vivienda desmarca a España de Europa: es la principal preocupación del 55% de los españoles y triplica la media comunitaria",
+   "x": 53.357,
+   "y": 96.158,
+   "w": 16.214,
+   "h": 1.336
+  },
+  {
+   "n": 5,
+   "title": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+   "x": 73.357,
+   "y": 8.185,
+   "w": 19.5,
+   "h": 1.712
+  },
+  {
+   "n": 6,
+   "title": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
+   "x": 73.357,
+   "y": 11.088,
+   "w": 19.5,
+   "h": 1.712
+  },
+  {
+   "n": 4,
+   "title": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+   "x": 73.357,
+   "y": 5.283,
+   "w": 19.5,
+   "h": 2.151
+  },
+  {
+   "n": 18,
+   "title": "El chavismo da el primer paso para la derogación de la represiva Ley Simón Bolívar, con la que pretendió condenar por traición a María Corina",
+   "x": 46.857,
+   "y": 46.857,
+   "w": 19.5,
+   "h": 2.548
+  },
+  {
+   "n": 9,
+   "title": "La encrucijada financiera de RTVE tras la marcha atrás del Gobierno: 1.000 millones de euros pendientes del nuevo Congreso",
+   "x": 46.857,
+   "y": 15.661,
+   "w": 19.5,
+   "h": 2.568
+  },
+  {
+   "n": 19,
+   "title": "Polémica por los arcos detectores de metales para evitar el fraude en los exámenes de la Universidad Politécnica: \"Protegemos el valor de los títulos\"",
+   "x": 46.857,
+   "y": 50.177,
+   "w": 19.5,
+   "h": 2.568
+  },
+  {
+   "n": 2,
+   "title": "Indignación en el Tribunal Supremo por el indulto a Álvaro García Ortiz: \"Es una aberración\"",
+   "x": 7.143,
+   "y": 5.283,
+   "w": 19.5,
+   "h": 3.153
+  },
+  {
+   "n": 8,
+   "title": "El exilio cubano de Miami, a favor de una intervención de EEUU: \"Si no es una invasión completa, que sea una invasión seria\"",
+   "x": 7.143,
+   "y": 26.31,
+   "w": 37.143,
+   "h": 1.838
+  },
+  {
+   "n": 17,
+   "title": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina ante el bloqueo de la ONU",
+   "x": 7.143,
+   "y": 57.841,
+   "w": 37.143,
+   "h": 1.838
+  },
+  {
+   "n": 15,
+   "title": "Andrés Roca Rey, el severo hueco que deja en la temporada su repentino adiós: \"Vamos a tener que tirar de mucho ingenio los empresarios\"",
+   "x": 7.143,
+   "y": 54.27,
+   "w": 37.143,
+   "h": 1.942
+  },
+  {
+   "n": 7,
+   "title": "Caos en un AVE Madrid-Málaga durante el primer fin de semana operativo: \"Nos bajaron del tren de madrugada y sin explicaciones\"",
+   "x": 7.143,
+   "y": 23.074,
+   "w": 37.143,
+   "h": 1.963
+  },
+  {
+   "n": 11,
+   "title": "Del cementerio de aviones a Rabat: el rearme de Marruecos, la potencia al alza del norte de África",
+   "x": 46.857,
+   "y": 22.322,
+   "w": 19.5,
+   "h": 6.118
+  },
+  {
+   "n": 20,
+   "title": "La verdadera riqueza empieza por una pregunta: ¿qué vida queremos vivir?",
+   "x": 46.857,
+   "y": 53.498,
+   "w": 19.5,
+   "h": 6.682
+  },
+  {
+   "n": 14,
+   "title": "De Murcia a la cárcel, con escala en Tailandia: el viaje al infierno de María, Andrea y las mulas adolescentes cazadas con las maletas llenas de droga",
+   "x": 7.143,
+   "y": 37.252,
+   "w": 19.5,
+   "h": 8.102
+  },
+  {
+   "n": 13,
+   "title": "Y a ti, ¿a quién te gustaría decir \"Gracias\" esta Navidad?",
+   "x": 7.143,
+   "y": 31.092,
+   "w": 85.714,
+   "h": 4.657
+  }
+ ]
+}

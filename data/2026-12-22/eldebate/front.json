@@ -1,0 +1,152 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3119,
+ "bytes": 240926,
+ "hotspots": [
+  {
+   "n": 1,
+   "title": "Alberto Núñez Feijóo",
+   "x": 62.143,
+   "y": 33.28,
+   "w": 21.429,
+   "h": 2.052
+  },
+  {
+   "n": 9,
+   "title": "Quién es Víctor Soriano, el abogado que abre la puerta a anular el indulto a García Ortiz",
+   "x": 62.143,
+   "y": 35.332,
+   "w": 21.429,
+   "h": 2.757
+  },
+  {
+   "n": 11,
+   "title": "Feijóo incorpora a tres posibles ministros a las negociaciones con Sánchez para el traspaso de poderes",
+   "x": 62.143,
+   "y": 50.305,
+   "w": 21.429,
+   "h": 2.757
+  },
+  {
+   "n": 16,
+   "title": "El PP y Vox acuerdan que tanto el Congreso como el Senado estén presididos por los 'populares'",
+   "x": 16.429,
+   "y": 78.391,
+   "w": 21.429,
+   "h": 3.399
+  },
+  {
+   "n": 10,
+   "title": "El Supremo da cuatro días a la Fiscalía y deberá resolver antes de Reyes si anula las elecciones de Melilla",
+   "x": 62.143,
+   "y": 45.175,
+   "w": 21.429,
+   "h": 3.847
+  },
+  {
+   "n": 5,
+   "title": "Indulto a García Ortiz: qué es un indulto parcial, qué perdona y quién puede recurrirlo",
+   "x": 16.429,
+   "y": 41.071,
+   "w": 44.286,
+   "h": 2.052
+  },
+  {
+   "n": 7,
+   "title": "El Gobierno concede un indulto parcial al maquinista de Angrois, accidente en el que murieron 80 personas",
+   "x": 39.143,
+   "y": 44.181,
+   "w": 21.643,
+   "h": 4.489
+  },
+  {
+   "n": 8,
+   "title": "El primer gran error de García Ortiz: inició su carrera fiscal hundiendo la del jefe de la Policía en Ciudadela que fue absuelto",
+   "x": 62.143,
+   "y": 27.188,
+   "w": 21.429,
+   "h": 4.809
+  },
+  {
+   "n": 17,
+   "title": "La Justicia imputa al Barcelona, a Bartomeu y al hermano de Messi por fraude fiscal",
+   "x": 39.286,
+   "y": 78.391,
+   "w": 21.429,
+   "h": 5.034
+  },
+  {
+   "n": 6,
+   "title": "El Gobierno aprueba cinco años después y en su penúltimo Consejo de Ministros 16 millones para reconstruir tras el volcán de La Palma",
+   "x": 16.429,
+   "y": 44.181,
+   "w": 21.643,
+   "h": 5.034
+  },
+  {
+   "n": 19,
+   "title": "Un joven agrede a Carlos Mazón en plena calle en Alicante",
+   "x": 33.571,
+   "y": 84.739,
+   "w": 15.714,
+   "h": 8.977
+  },
+  {
+   "n": 18,
+   "title": "¿Qué híbrido comprar si buscas ahorrar sin renunciar a calidad? Lo que dicen los datos",
+   "x": 16.429,
+   "y": 84.739,
+   "w": 15.714,
+   "h": 9.779
+  },
+  {
+   "n": 4,
+   "title": "Las tres razones que el Gobierno da para indultar a García Ortiz son a cual más discutible",
+   "x": 16.429,
+   "y": 32.094,
+   "w": 44.286,
+   "h": 3.751
+  },
+  {
+   "n": 12,
+   "title": "Bono se enfrentó a la 'fontanera' para cobrar antes que ella la comisión por la ayuda de 17,3 millones que el Gobierno dio a Forestalia",
+   "x": 16.429,
+   "y": 54.376,
+   "w": 16.071,
+   "h": 10.773
+  },
+  {
+   "n": 20,
+   "title": "La UCO encuentra notas del empresario de las 'cloacas' contra el juez Marchena y magistrados del Supremo y el Constitucional",
+   "x": 50.714,
+   "y": 84.739,
+   "w": 15.714,
+   "h": 11.414
+  },
+  {
+   "n": 14,
+   "title": "El PSOE confirma a Patxi López como portavoz del PSOE en el Congreso y a Juan Espadas, en el Senado",
+   "x": 16.429,
+   "y": 66.464,
+   "w": 21.429,
+   "h": 10.612
+  },
+  {
+   "n": 15,
+   "title": "El agresor de Mazón se entrega en una comisaría de Alicante después de que se difundiera su imagen",
+   "x": 39.286,
+   "y": 66.464,
+   "w": 21.429,
+   "h": 10.612
+  },
+  {
+   "n": 2,
+   "title": "El Gobierno de Sánchez se resiste a despedirse y convoca un último Consejo de Ministros en enero",
+   "x": 16.429,
+   "y": 13.626,
+   "w": 67.143,
+   "h": 4.328
+  }
+ ]
+}

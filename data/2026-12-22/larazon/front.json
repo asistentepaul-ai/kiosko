@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2828,
+ "bytes": 237790,
+ "hotspots": [
+  {
+   "n": 18,
+   "title": "Trump asegura que el inédito fracaso de ley de defensa en el Senado da \"esperanza\" a Irán: \"Está perdiendo estrepitosamente\"",
+   "x": 14.286,
+   "y": 91.832,
+   "w": 35.143,
+   "h": 2.475
+  },
+  {
+   "n": 11,
+   "title": "Las negociaciones de PP y Vox para formar Gobierno entran en la recta final",
+   "x": 44.5,
+   "y": 37.694,
+   "w": 17,
+   "h": 5.481
+  },
+  {
+   "n": 19,
+   "title": "Rusia reabre parcialmente el puente de Crimea tras el último ataque ucraniano",
+   "x": 50.571,
+   "y": 77.122,
+   "w": 17,
+   "h": 5.481
+  },
+  {
+   "n": 12,
+   "title": "Segunda denuncia contra Bono por los contratos a la empresa en que trabajó el jefe de la Policía",
+   "x": 44.5,
+   "y": 50.071,
+   "w": 17,
+   "h": 6.259
+  },
+  {
+   "n": 20,
+   "title": "Macron exige a Israel que se retire del sur de Líbano y aboga por una nueva misión internacional",
+   "x": 50.571,
+   "y": 89.498,
+   "w": 17,
+   "h": 6.259
+  },
+  {
+   "n": 13,
+   "title": "El repliegue policial daña las investigaciones en Ceuta",
+   "x": 14.286,
+   "y": 63.225,
+   "w": 17,
+   "h": 7.001
+  },
+  {
+   "n": 14,
+   "title": "La Audiencia de Madrid constata \"deficiencias\" en el sumario de Begoña Gómez y manda al juzgado subsanarlas para el juicio",
+   "x": 32.429,
+   "y": 63.225,
+   "w": 17,
+   "h": 7.001
+  },
+  {
+   "n": 15,
+   "title": "Armengol mantiene a Patxi López en el Congreso y a Juan Espadas en el Senado, donde también coloca a María Jesús Montero",
+   "x": 50.571,
+   "y": 63.225,
+   "w": 17,
+   "h": 7.001
+  },
+  {
+   "n": 16,
+   "title": "Las mixtificaciones de un indulto",
+   "x": 68.714,
+   "y": 63.225,
+   "w": 17,
+   "h": 7.001
+  },
+  {
+   "n": 10,
+   "title": "Sánchez y Feijóo: lo que esconde la puesta en escena del traspaso de poderes",
+   "x": 14.286,
+   "y": 32.249,
+   "w": 29.071,
+   "h": 8.239
+  },
+  {
+   "n": 9,
+   "title": "El PP cree que el indulto «enrarece» el traspaso de poderes: «No nos van a dar nada»",
+   "x": 14.286,
+   "y": 16.761,
+   "w": 35.714,
+   "h": 9.76
+  },
+  {
+   "n": 17,
+   "title": "Irán cede el control del petróleo al Ejército para financiar la guerra",
+   "x": 14.286,
+   "y": 71.676,
+   "w": 35.143,
+   "h": 9.936
+  },
+  {
+   "n": 8,
+   "title": "Indulto a García Ortiz: el Supremo lo achaca a un \"tribunal gubernativo\" por encima del Poder Judicial",
+   "x": 14.286,
+   "y": 4.279,
+   "w": 71.429,
+   "h": 5.127
+  }
+ ]
+}

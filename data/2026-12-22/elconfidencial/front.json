@@ -1,0 +1,72 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2132,
+ "bytes": 155798,
+ "hotspots": [
+  {
+   "n": 13,
+   "title": "No hay sorpresa: Sánchez termina haciendo sanchismo",
+   "x": 64.857,
+   "y": 34.146,
+   "w": 26.286,
+   "h": 5.019
+  },
+  {
+   "n": 14,
+   "title": "El chiste de la reputación y el indulto",
+   "x": 64.857,
+   "y": 40.713,
+   "w": 26.286,
+   "h": 5.019
+  },
+  {
+   "n": 15,
+   "title": "El día que vuelva Pedro Sánchez",
+   "x": 64.857,
+   "y": 47.28,
+   "w": 26.286,
+   "h": 5.019
+  },
+  {
+   "n": 16,
+   "title": "Antes, el PP estaba incómodo con Vox. Ahora pasa al revés",
+   "x": 64.857,
+   "y": 53.846,
+   "w": 26.286,
+   "h": 5.019
+  },
+  {
+   "n": 11,
+   "title": "El PP estalla por la falta de información. Bolaños avisó a la prensa antes que a Génova",
+   "x": 8.857,
+   "y": 58.537,
+   "w": 26.286,
+   "h": 5.629
+  },
+  {
+   "n": 20,
+   "title": "Portavoces parlamentarios. El PSOE elige a Patxi López en el Congreso y a Espadas en el Senado",
+   "x": 8.857,
+   "y": 88.743,
+   "w": 26.286,
+   "h": 5.629
+  },
+  {
+   "n": 18,
+   "title": "PP y Vox no prevén cerrar el pacto programático hasta después de Navidad",
+   "x": 8.857,
+   "y": 76.923,
+   "w": 26.286,
+   "h": 11.069
+  },
+  {
+   "n": 9,
+   "title": "El Gobierno rechazó el indulto a 19.915 ciudadanos que no eran fiscal general",
+   "x": 8.857,
+   "y": 45.403,
+   "w": 26.286,
+   "h": 12.383
+  }
+ ]
+}
