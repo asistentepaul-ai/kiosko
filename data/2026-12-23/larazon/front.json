@@ -1,0 +1,152 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4923,
+ "bytes": 361930,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "Clint Eastwood, el vaquero del nuevo Oeste que acabó con el \"cine para machos\"",
+   "x": 14.286,
+   "y": 42.393,
+   "w": 35.143,
+   "h": 0.934
+  },
+  {
+   "n": 11,
+   "title": "Tres películas y un mito: la saga que convirtió a Clint Eastwood en leyenda",
+   "x": 14.286,
+   "y": 43.327,
+   "w": 35.143,
+   "h": 0.934
+  },
+  {
+   "n": 7,
+   "title": "Marlaska se va señalado y con Interior imputado",
+   "x": 44.5,
+   "y": 20.597,
+   "w": 17,
+   "h": 2.722
+  },
+  {
+   "n": 13,
+   "title": "Friedrich Merz advierte de que la remigración supone una limpieza étnica",
+   "x": 50.571,
+   "y": 42.373,
+   "w": 17,
+   "h": 3.128
+  },
+  {
+   "n": 14,
+   "title": "EE UU realiza maniobras militares cerca de Cuba en plena escalada de tensión",
+   "x": 68.714,
+   "y": 34.41,
+   "w": 17,
+   "h": 3.148
+  },
+  {
+   "n": 19,
+   "title": "Ayuso lanza una IA que detecta lo que cada alumno lleva peor a la PAU",
+   "x": 44.5,
+   "y": 87.284,
+   "w": 17,
+   "h": 3.148
+  },
+  {
+   "n": 20,
+   "title": "Educación convoca a la nueva Mesa Sectorial madrileña entre protestas",
+   "x": 44.5,
+   "y": 94.394,
+   "w": 17,
+   "h": 3.148
+  },
+  {
+   "n": 8,
+   "title": "El audio del cargo de Indra que compromete a Begoña Gómez: \"Era la mujer del presidente\"",
+   "x": 14.286,
+   "y": 27.28,
+   "w": 17,
+   "h": 3.169
+  },
+  {
+   "n": 9,
+   "title": "Vehículos no tripulados para la Unidad Militar de Emergencias",
+   "x": 32.429,
+   "y": 27.28,
+   "w": 17,
+   "h": 3.169
+  },
+  {
+   "n": 6,
+   "title": "Ghali quiere pagar: pide la factura del hospital al Gobierno riojano cinco años después",
+   "x": 44.5,
+   "y": 13.061,
+   "w": 17,
+   "h": 3.595
+  },
+  {
+   "n": 15,
+   "title": "Trump y Eisenkot abren una nueva etapa en las relaciones entre Estados Unidos e Israel",
+   "x": 68.714,
+   "y": 41.519,
+   "w": 17,
+   "h": 3.595
+  },
+  {
+   "n": 12,
+   "title": "Jensen Huang, CEO de Nvidia, rompe su silencio tras la crisis de la compañía: \"He cometido errores muy profundos\"",
+   "x": 50.571,
+   "y": 34.41,
+   "w": 17,
+   "h": 4.022
+  },
+  {
+   "n": 3,
+   "title": "Urgente Muere Clint Eastwood, leyenda del cine, a los 96 años",
+   "x": 14.286,
+   "y": 37.335,
+   "w": 35.143,
+   "h": 2.052
+  },
+  {
+   "n": 16,
+   "title": "Un vecino de Torre Pacheco llama en directo a \"En boca de todos\" y admite haber atropellado a \"un marroquí\" tras una supuesta amenaza de muerte: \"Me dijeron que me iban a cortar el cuello\"",
+   "x": 50.571,
+   "y": 65.814,
+   "w": 17,
+   "h": 5.322
+  },
+  {
+   "n": 17,
+   "title": "Dra. Elena Riva, neuróloga: «A partir de cuatro ataques de migraña al mes hay que valorar un tratamiento preventivo»",
+   "x": 14.286,
+   "y": 74.284,
+   "w": 35.714,
+   "h": 5.606
+  },
+  {
+   "n": 5,
+   "title": "Feijóo encarga a Álvarez de Toledo devolver la normalidad al Congreso: retirará los pingaganillos",
+   "x": 14.286,
+   "y": 15.011,
+   "w": 29.071,
+   "h": 8.328
+  },
+  {
+   "n": 18,
+   "title": "Hoy se inaugura el soterramiento de la A-5: las cinco preguntas del proyecto estrella de Almeida",
+   "x": 14.286,
+   "y": 89.234,
+   "w": 29.071,
+   "h": 8.328
+  },
+  {
+   "n": 4,
+   "title": "El Gobierno y el PP ponen en marcha el traspaso con la primera reunión técnica",
+   "x": 14.286,
+   "y": 3.291,
+   "w": 71.429,
+   "h": 5.809
+  }
+ ]
+}

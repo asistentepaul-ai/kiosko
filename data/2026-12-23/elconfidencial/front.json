@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 5200,
+ "bytes": 441008,
+ "hotspots": [
+  {
+   "n": 10,
+   "title": "Vox celebra que la \"ilustrada\" Álvarez de Toledo se quede fuera del Ejecutivo",
+   "x": 64.857,
+   "y": 22.692,
+   "w": 26.286,
+   "h": 2.058
+  },
+  {
+   "n": 12,
+   "title": "Guerra judicial en el Mobile World Congress por el evento alternativo que organiza un patrocinador 'disidente'",
+   "x": 8.857,
+   "y": 30.654,
+   "w": 19.714,
+   "h": 3.308
+  },
+  {
+   "n": 17,
+   "title": "La investigación sobre Ceuta apunta al Gobierno por las 10 horas en las que nadie desplegó al Ejército",
+   "x": 8.857,
+   "y": 54.135,
+   "w": 19.714,
+   "h": 3.308
+  },
+  {
+   "n": 15,
+   "title": "El \"Somos más\" cambió de bando: arranca la XVI legislatura",
+   "x": 64.857,
+   "y": 45.538,
+   "w": 26.286,
+   "h": 2.519
+  },
+  {
+   "n": 14,
+   "title": "Políticas de competencia en la nueva era de la tecnología",
+   "x": 64.857,
+   "y": 42.308,
+   "w": 26.286,
+   "h": 2.596
+  },
+  {
+   "n": 7,
+   "title": "La izquierda Frankenstein intenta tutelar la sucesión en el PSOE para perpetuar su influencia en el sanchismo",
+   "x": 8.857,
+   "y": 18.5,
+   "w": 26.286,
+   "h": 6
+  },
+  {
+   "n": 11,
+   "title": "El inesperado 'affaire' entre Uber y Glovo: por qué debería importarte si pides comida a domicilio",
+   "x": 8.857,
+   "y": 26.462,
+   "w": 19.714,
+   "h": 8.846
+  },
+  {
+   "n": 13,
+   "title": "Huida a la desbandada",
+   "x": 8.857,
+   "y": 39.077,
+   "w": 19.714,
+   "h": 8.846
+  },
+  {
+   "n": 16,
+   "title": "Bolaños pasará la Nochevieja en Marruecos: hará un 'tour' por Rabat y Casablanca en pleno traspaso de poderes",
+   "x": 8.857,
+   "y": 49.385,
+   "w": 19.714,
+   "h": 8.846
+  },
+  {
+   "n": 20,
+   "title": "Ciudad de México también pone coto al precio del alquiler, pero ellos enfrentan otro problema: 'too many gringos'",
+   "x": 8.857,
+   "y": 66.173,
+   "w": 19.714,
+   "h": 8.846
+  },
+  {
+   "n": 5,
+   "title": "Muere Clint Eastwood a los 96 años, el terco, incansable y último gran 'cowboy'",
+   "x": 8.857,
+   "y": 97.231,
+   "w": 19.714,
+   "h": 2.769
+  },
+  {
+   "n": 9,
+   "title": "Génova arriesga con el 'verso libre' de Cayetana y promete un Congreso independiente del Gobierno",
+   "x": 64.857,
+   "y": 14.519,
+   "w": 26.286,
+   "h": 7.538
+  },
+  {
+   "n": 18,
+   "title": "Los datos oficiales de cuánta gente hizo huelga el 11-N: ni el 3,5% de trabajadores",
+   "x": 8.857,
+   "y": 58.942,
+   "w": 54.286,
+   "h": 5.904
+  },
+  {
+   "n": 6,
+   "title": "PP y Vox ensayan la prioridad nacional en sus territorios pese al revés del TC en Valencia",
+   "x": 8.857,
+   "y": 14.519,
+   "w": 54.286,
+   "h": 10.615
+  }
+ ]
+}
