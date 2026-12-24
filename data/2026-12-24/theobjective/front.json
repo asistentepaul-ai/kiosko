@@ -1,0 +1,96 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2712,
+ "bytes": 186558,
+ "hotspots": [
+  {
+   "n": 20,
+   "title": "Los mejores libros de 2026, según Ignacio Vidal-Folch",
+   "x": 62.357,
+   "y": 91.63,
+   "w": 23.214,
+   "h": 3.097
+  },
+  {
+   "n": 19,
+   "title": "Marc Márquez, el último capítulo de una leyenda",
+   "x": 62.357,
+   "y": 86.099,
+   "w": 23.214,
+   "h": 4.941
+  },
+  {
+   "n": 18,
+   "title": "Las pensiones de los funcionarios y la deuda disparan los ajustes presupuestarios en 2026",
+   "x": 14.5,
+   "y": 92.22,
+   "w": 46.429,
+   "h": 3.355
+  },
+  {
+   "n": 17,
+   "title": "Francina anda resentida y se le nota",
+   "x": 14.5,
+   "y": 57.006,
+   "w": 23.714,
+   "h": 8.739
+  },
+  {
+   "n": 13,
+   "title": "Montero y Morant apuestan por demorar la sucesión en el PSOE para calmar a sus feudos",
+   "x": 14.5,
+   "y": 30.863,
+   "w": 22.714,
+   "h": 10.878
+  },
+  {
+   "n": 14,
+   "title": "El Frente Amplio se pone en guardia contra PSOE y ERC: «Quieren acabar con nosotros»",
+   "x": 39.286,
+   "y": 30.863,
+   "w": 22.714,
+   "h": 10.878
+  },
+  {
+   "n": 15,
+   "title": "El administrador de Tubos Reunidos lanza un SOS al PP: «No somos Plus Ultra»",
+   "x": 14.5,
+   "y": 42.847,
+   "w": 22.714,
+   "h": 10.878
+  },
+  {
+   "n": 16,
+   "title": "Frialdad en la despedida de Robles del CNI",
+   "x": 39.286,
+   "y": 42.847,
+   "w": 22.714,
+   "h": 10.878
+  },
+  {
+   "n": 10,
+   "title": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
+   "x": 14.5,
+   "y": 12.906,
+   "w": 71.071,
+   "h": 4.941
+  },
+  {
+   "n": 11,
+   "title": "El absentismo laboral ya supera el 10% en ocho sectores económicos clave",
+   "x": 14.5,
+   "y": 18.953,
+   "w": 34.786,
+   "h": 10.435
+  },
+  {
+   "n": 12,
+   "title": "Correos afronta la campaña navideña con más bajas médicas que durante la pandemia",
+   "x": 50.786,
+   "y": 18.953,
+   "w": 34.786,
+   "h": 10.435
+  }
+ ]
+}

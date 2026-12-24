@@ -1,0 +1,136 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2808,
+ "bytes": 220140,
+ "hotspots": [
+  {
+   "n": 7,
+   "title": "El tridente del sanchismo que quiere controlar el futuro del PSOE",
+   "x": 44.5,
+   "y": 22.365,
+   "w": 17,
+   "h": 5.52
+  },
+  {
+   "n": 8,
+   "title": "El Rey mantendrá la ronda de consultas el 28 y 29 de diciembre",
+   "x": 44.5,
+   "y": 34.829,
+   "w": 17,
+   "h": 5.52
+  },
+  {
+   "n": 9,
+   "title": "La acusación insta a la juez a acercar al banquillo a los mossos de la fuga de Puigdemont",
+   "x": 14.286,
+   "y": 47.329,
+   "w": 17,
+   "h": 5.556
+  },
+  {
+   "n": 10,
+   "title": "El PP tantea a mandos uniformados como directores de la Guardia Civil",
+   "x": 32.429,
+   "y": 47.329,
+   "w": 17,
+   "h": 5.556
+  },
+  {
+   "n": 11,
+   "title": "“¿Cómo se escribe ‘koiné’?”",
+   "x": 50.571,
+   "y": 47.329,
+   "w": 17,
+   "h": 5.556
+  },
+  {
+   "n": 12,
+   "title": "Las cartas de Feijóo",
+   "x": 68.714,
+   "y": 47.329,
+   "w": 17,
+   "h": 5.556
+  },
+  {
+   "n": 13,
+   "title": "Rusia lanza una oleada de misiles sobre Kiev horas antes de la tregua de Navidad",
+   "x": 14.286,
+   "y": 59.793,
+   "w": 17,
+   "h": 6.303
+  },
+  {
+   "n": 14,
+   "title": "EE UU y China prorrogan seis meses la tregua comercial para evitar una nueva escalada arancelaria",
+   "x": 32.429,
+   "y": 59.793,
+   "w": 17,
+   "h": 6.303
+  },
+  {
+   "n": 15,
+   "title": "Al menos 54 fallecidos y 60 desaparecidos por un alud de lodo en los Andes peruanos",
+   "x": 50.571,
+   "y": 59.793,
+   "w": 17,
+   "h": 6.303
+  },
+  {
+   "n": 16,
+   "title": "La Fuerza Aérea finlandesa confirma el derribo de un dron que procedía de Rusia",
+   "x": 68.714,
+   "y": 59.793,
+   "w": 17,
+   "h": 6.303
+  },
+  {
+   "n": 17,
+   "title": "Precio de la luz hoy, jueves 24 de diciembre, por horas: una Nochebuena con mínimos por debajo de los 100 euros/MWh y máximos que rozan los 237 euros",
+   "x": 14.286,
+   "y": 87.179,
+   "w": 17,
+   "h": 8.547
+  },
+  {
+   "n": 18,
+   "title": "Una mujer contrata a un detective para encontrar a su gato desaparecido y acaba recuperándolo gracias a la inteligencia artificial",
+   "x": 32.429,
+   "y": 87.179,
+   "w": 17,
+   "h": 8.547
+  },
+  {
+   "n": 19,
+   "title": "Un hombre reclama 12.600 euros a su abogada por negligencia profesional y el Supremo la exime de indemnizarle",
+   "x": 50.571,
+   "y": 87.179,
+   "w": 17,
+   "h": 8.547
+  },
+  {
+   "n": 20,
+   "title": "Un hombre con cáncer reclama 100.000 euros a su aseguradora por incapacidad permanente absoluta y el Supremo le da la razón a la compañía",
+   "x": 68.714,
+   "y": 87.179,
+   "w": 17,
+   "h": 8.547
+  },
+  {
+   "n": 6,
+   "title": "Feijóo exhibe sintonía con Abascal y aprieta para ir a la investidura el 11 de enero",
+   "x": 14.286,
+   "y": 16.88,
+   "w": 29.071,
+   "h": 8.298
+  },
+  {
+   "n": 4,
+   "title": "Cayetana Álvarez de Toledo agita el Congreso con la regeneración",
+   "x": 14.286,
+   "y": 4.309,
+   "w": 71.429,
+   "h": 5.164
+  }
+ ]
+}

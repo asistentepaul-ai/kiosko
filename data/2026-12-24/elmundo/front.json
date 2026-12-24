@@ -1,0 +1,128 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4688,
+ "bytes": 530006,
+ "hotspots": [
+  {
+   "n": 1,
+   "title": "Cayetana Alvarez Toledo",
+   "x": 7.143,
+   "y": 11.455,
+   "w": 19.5,
+   "h": 1.067
+  },
+  {
+   "n": 17,
+   "title": "El crecimiento económico resiste con el impulso del gasto público, pero la desaceleración del consumo de los hogares y la inversión pone a prueba su fortaleza",
+   "x": 53.357,
+   "y": 95.734,
+   "w": 16.214,
+   "h": 1.706
+  },
+  {
+   "n": 8,
+   "title": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+   "x": 7.143,
+   "y": 13.289,
+   "w": 19.5,
+   "h": 2.197
+  },
+  {
+   "n": 11,
+   "title": "El PSOE se entrega a tres 'sabelotodo' del Congreso para sobrevivir al 'rodillo' de una alianza PP-Vox",
+   "x": 73.357,
+   "y": 8.042,
+   "w": 19.5,
+   "h": 2.197
+  },
+  {
+   "n": 16,
+   "title": "Autoataques con IA y búsqueda de brechas: la carrera a contra reloj de las empresas españolas para protegerse ante la última oleada de ciberataques",
+   "x": 46.857,
+   "y": 21.331,
+   "w": 19.5,
+   "h": 2.624
+  },
+  {
+   "n": 13,
+   "title": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+   "x": 73.357,
+   "y": 17.15,
+   "w": 19.5,
+   "h": 2.624
+  },
+  {
+   "n": 9,
+   "title": "Sara Sieira, el relevo del 'martillo' de Armengol como letrada mayor del Congreso",
+   "x": 7.143,
+   "y": 16.254,
+   "w": 19.5,
+   "h": 3.072
+  },
+  {
+   "n": 7,
+   "title": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+   "x": 7.143,
+   "y": 8.042,
+   "w": 19.5,
+   "h": 3.221
+  },
+  {
+   "n": 15,
+   "title": "Ucrania llega a Nochebuena con una tregua tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev",
+   "x": 7.143,
+   "y": 31.677,
+   "w": 37.143,
+   "h": 1.877
+  },
+  {
+   "n": 14,
+   "title": "Los planes de Rusia para destruir Zaporiyia: «Quieren asustarnos para que nos vayamos»",
+   "x": 7.143,
+   "y": 28.925,
+   "w": 37.143,
+   "h": 1.984
+  },
+  {
+   "n": 10,
+   "title": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
+   "x": 29.214,
+   "y": 16.489,
+   "w": 41.571,
+   "h": 2.005
+  },
+  {
+   "n": 12,
+   "title": "De guerrera cultural a mujer de Estado",
+   "x": 73.357,
+   "y": 11.007,
+   "w": 19.5,
+   "h": 5.375
+  },
+  {
+   "n": 18,
+   "title": "Almeida ya tiene su Madrid Río: cicatriza parte de la brecha de la A-5 con un túnel que abraza al de Gallardón: \"Se ha cumplido un sueño\"",
+   "x": 46.857,
+   "y": 28.114,
+   "w": 19.5,
+   "h": 6.677
+  },
+  {
+   "n": 20,
+   "title": "La conexión española de Clint Eastwood",
+   "x": 7.143,
+   "y": 45.179,
+   "w": 50.429,
+   "h": 5.631
+  },
+  {
+   "n": 19,
+   "title": "De los ensayos a la sorpresa: así nació el flashmob navideño de Endesa",
+   "x": 7.143,
+   "y": 36.263,
+   "w": 85.714,
+   "h": 4.757
+  }
+ ]
+}

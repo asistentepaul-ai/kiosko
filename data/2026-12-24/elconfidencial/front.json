@@ -1,0 +1,72 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2133,
+ "bytes": 138016,
+ "hotspots": [
+  {
+   "n": 17,
+   "title": "Cayetana en la torre de Babel",
+   "x": 64.857,
+   "y": 40.694,
+   "w": 26.286,
+   "h": 4.032
+  },
+  {
+   "n": 16,
+   "title": "La legislatura que nunca debió suceder",
+   "x": 64.857,
+   "y": 34.13,
+   "w": 26.286,
+   "h": 5.016
+  },
+  {
+   "n": 18,
+   "title": "Una Nochebuena sin mala hostia",
+   "x": 64.857,
+   "y": 46.273,
+   "w": 26.286,
+   "h": 5.016
+  },
+  {
+   "n": 19,
+   "title": "Sí, es posible que no te 'hackeen'",
+   "x": 64.857,
+   "y": 52.836,
+   "w": 26.286,
+   "h": 5.016
+  },
+  {
+   "n": 14,
+   "title": "Nace el blanco Cayetana. Más Parlamento, menos sanchismo, conflicto a la vista",
+   "x": 8.857,
+   "y": 59.634,
+   "w": 26.286,
+   "h": 5.626
+  },
+  {
+   "n": 12,
+   "title": "La mayoría de PP y Vox amenaza con sacar al PNV y a los socios del PSOE de las primeras filas de la Cámara Baja",
+   "x": 8.857,
+   "y": 45.382,
+   "w": 26.286,
+   "h": 13.502
+  },
+  {
+   "n": 10,
+   "title": "Clint Eastwood: el tipo fuerte y callado",
+   "x": 8.857,
+   "y": 27.145,
+   "w": 82.286,
+   "h": 5.251
+  },
+  {
+   "n": 20,
+   "title": "Los jueces acusan a Sánchez de \"hipocresía\": indulta a García Ortiz mientras busca que le investigue el Supremo",
+   "x": 8.857,
+   "y": 68.495,
+   "w": 54.286,
+   "h": 25.879
+  }
+ ]
+}
