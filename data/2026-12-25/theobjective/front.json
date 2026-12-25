@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3961,
+ "bytes": 244960,
+ "hotspots": [
+  {
+   "n": 9,
+   "title": "El movimiento, gran novedad de la alocución de este año",
+   "x": 14.5,
+   "y": 18.303,
+   "w": 7.571,
+   "h": 2.121
+  },
+  {
+   "n": 15,
+   "title": "Fernández-Ordóñez, la primera mujer que dirige la RAE",
+   "x": 63.214,
+   "y": 65.564,
+   "w": 7.571,
+   "h": 2.121
+  },
+  {
+   "n": 8,
+   "title": "Feijóo celebra el «reconfortante» discurso del Rey mientras la izquierda lo critica",
+   "x": 14.5,
+   "y": 15.476,
+   "w": 22.357,
+   "h": 1.919
+  },
+  {
+   "n": 13,
+   "title": "Esperanza Aguirre: «Me casé con mi marido porque jugaba bien al golf»",
+   "x": 40.357,
+   "y": 36.885,
+   "w": 20.571,
+   "h": 2.651
+  },
+  {
+   "n": 17,
+   "title": "El PP catalán quiere aprovechar el desgaste de Junts para crecer en las municipales",
+   "x": 39.286,
+   "y": 73.719,
+   "w": 22.714,
+   "h": 2.651
+  },
+  {
+   "n": 14,
+   "title": "Pedraz rechaza investigar al exchófer de Sánchez en hidrocarburos por falta de pruebas",
+   "x": 14.5,
+   "y": 65.69,
+   "w": 46.429,
+   "h": 2.297
+  },
+  {
+   "n": 7,
+   "title": "El Rey exige a los políticos poner fin a la división: «No nos lo podemos permitir»",
+   "x": 14.5,
+   "y": 8.735,
+   "w": 22.357,
+   "h": 6.589
+  },
+  {
+   "n": 11,
+   "title": "Guerra en el CGPJ por las «injerencias» de Bolaños para bloquear el Supremo",
+   "x": 14.5,
+   "y": 23.428,
+   "w": 22.714,
+   "h": 7.372
+  },
+  {
+   "n": 12,
+   "title": "Tezanos sigue cobrando: no ha dejado el CIS a pesar de haberlo anunciado",
+   "x": 39.286,
+   "y": 23.428,
+   "w": 22.714,
+   "h": 7.372
+  },
+  {
+   "n": 19,
+   "title": "El Gobierno destina 22.000 euros a un estudio que pide más gais y obesos en el cine",
+   "x": 14.5,
+   "y": 78.339,
+   "w": 22.714,
+   "h": 7.372
+  },
+  {
+   "n": 16,
+   "title": "Podemos se plantea esperar a las elecciones de mayo antes de oficializar su disolución",
+   "x": 14.5,
+   "y": 68.998,
+   "w": 22.714,
+   "h": 8.584
+  },
+  {
+   "n": 20,
+   "title": "Clint Eastwood murió en diciembre",
+   "x": 14.5,
+   "y": 88.235,
+   "w": 46.429,
+   "h": 8.735
+  }
+ ]
+}

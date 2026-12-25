@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2946,
+ "bytes": 301250,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "Donald Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
+   "x": 46.857,
+   "y": 31.84,
+   "w": 19.5,
+   "h": 2.783
+  },
+  {
+   "n": 20,
+   "title": "Un juez de Badalona abre diligencias a Albiol por sus declaraciones contra los migrantes",
+   "x": 46.857,
+   "y": 77.291,
+   "w": 19.5,
+   "h": 2.817
+  },
+  {
+   "n": 8,
+   "title": "El Rey, un Pepito Grillo cargado de sensatez",
+   "x": 73.357,
+   "y": 8.181,
+   "w": 19.5,
+   "h": 2.987
+  },
+  {
+   "n": 12,
+   "title": "Alcaldes de Junts recelan de Puigdemont para combatir a Aliança y piden a Mas en campaña: \"Resta más que suma\"",
+   "x": 46.857,
+   "y": 21.724,
+   "w": 19.5,
+   "h": 3.496
+  },
+  {
+   "n": 13,
+   "title": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+   "x": 46.857,
+   "y": 26.443,
+   "w": 19.5,
+   "h": 4.175
+  },
+  {
+   "n": 10,
+   "title": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
+   "x": 7.143,
+   "y": 33.775,
+   "w": 37.143,
+   "h": 2.376
+  },
+  {
+   "n": 18,
+   "title": "'El Ruso' encabeza la lista de delincuentes más buscados: mató a un policía e hirió a otro",
+   "x": 7.143,
+   "y": 89.341,
+   "w": 37.143,
+   "h": 2.376
+  },
+  {
+   "n": 19,
+   "title": "Marc Márquez, adiós en lo más alto: su respeto a la visión doble y consejos de Pedrosa",
+   "x": 7.143,
+   "y": 92.94,
+   "w": 37.143,
+   "h": 2.987
+  },
+  {
+   "n": 11,
+   "title": "Conmoción en Francia después de que un hombre lanzara desde un tercer piso a las dos bebés de tres meses hijas de su ex pareja: una de ellas ha muerto y la otra está en estado crítico",
+   "x": 7.143,
+   "y": 37.373,
+   "w": 37.143,
+   "h": 3.496
+  },
+  {
+   "n": 7,
+   "title": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+   "x": 7.143,
+   "y": 8.181,
+   "w": 19.5,
+   "h": 7.773
+  },
+  {
+   "n": 15,
+   "title": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+   "x": 46.857,
+   "y": 35.845,
+   "w": 19.5,
+   "h": 9.301
+  },
+  {
+   "n": 17,
+   "title": "El regreso de Elizabeth Holmes: del fraude de Theranos al fenómeno del año que podría hacer historia en los Oscar",
+   "x": 7.143,
+   "y": 61.677,
+   "w": 19.5,
+   "h": 13.17
+  },
+  {
+   "n": 16,
+   "title": "De los ensayos a la sorpresa: así nació el flashmob navideño de Endesa",
+   "x": 7.143,
+   "y": 47.488,
+   "w": 85.714,
+   "h": 7.57
+  }
+ ]
+}
