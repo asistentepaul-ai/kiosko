@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3458,
+ "bytes": 233352,
+ "hotspots": [
+  {
+   "n": 9,
+   "title": "Existe una oportunidad. España ha tardado 16 años en recuperar los 2 M de empleos industriales",
+   "x": 8.857,
+   "y": 35.049,
+   "w": 26.286,
+   "h": 1.764
+  },
+  {
+   "n": 18,
+   "title": "La nueva batalla en Ucrania se libra en los puentes (y no solo en el de Kerch, en Crimea)",
+   "x": 8.857,
+   "y": 77.935,
+   "w": 19.714,
+   "h": 3.47
+  },
+  {
+   "n": 10,
+   "title": "Programas y realidades, o del dicho al hecho",
+   "x": 64.857,
+   "y": 29.844,
+   "w": 26.286,
+   "h": 3.094
+  },
+  {
+   "n": 11,
+   "title": "La(s) lista(s) de las 10 mejores películas, ¡otra vez no!",
+   "x": 64.857,
+   "y": 33.892,
+   "w": 26.286,
+   "h": 3.094
+  },
+  {
+   "n": 20,
+   "title": "El adelanto electoral libró a Marlaska de dar explicaciones en el Congreso sobre el dosier secreto de periodistas",
+   "x": 8.857,
+   "y": 89.532,
+   "w": 19.714,
+   "h": 4.974
+  },
+  {
+   "n": 8,
+   "title": "El declive demográfico del norte peninsular lastra su empleo: aún no ha recuperado el nivel de 2008",
+   "x": 8.857,
+   "y": 30.307,
+   "w": 26.286,
+   "h": 4.28
+  },
+  {
+   "n": 13,
+   "title": "La verdadera lucha que está teniendo lugar en el seno de las derechas",
+   "x": 8.857,
+   "y": 45.951,
+   "w": 26.286,
+   "h": 7.634
+  },
+  {
+   "n": 15,
+   "title": "La España de la solitud: cómo estamos aprendiendo a vivir cada vez más solos",
+   "x": 8.857,
+   "y": 57.981,
+   "w": 19.714,
+   "h": 13.302
+  },
+  {
+   "n": 19,
+   "title": "Pugna con Hacienda, \"imprudencias\" e inestabilidad: así creció el agujero en las cuentas de RTVE",
+   "x": 8.857,
+   "y": 83.227,
+   "w": 19.714,
+   "h": 13.302
+  },
+  {
+   "n": 6,
+   "title": "Más solos, más pantallas y menos horas en la oficina: así hemos desconectado en 15 años",
+   "x": 8.857,
+   "y": 16.744,
+   "w": 82.286,
+   "h": 3.239
+  },
+  {
+   "n": 16,
+   "title": "La epidemia de la soledad. Estamos más solos que nunca. Y vamos a más actos masivos que nunca",
+   "x": 64.857,
+   "y": 57.981,
+   "w": 26.286,
+   "h": 12.608
+  },
+  {
+   "n": 17,
+   "title": "Los cuatro principales escenarios de la política global en 2027",
+   "x": 8.857,
+   "y": 73.279,
+   "w": 54.286,
+   "h": 8.878
+  },
+  {
+   "n": 7,
+   "title": "La cornisa cantábrica se apaga: de ser el motor del crecimiento económico en España a la crisis",
+   "x": 8.857,
+   "y": 21.053,
+   "w": 54.286,
+   "h": 15.963
+  },
+  {
+   "n": 12,
+   "title": "Cuenta atrás para el 11 de enero: el pacto se retrasa y Abascal impacienta a Feijóo con sus \"dudas\" sobre el futuro Gobierno",
+   "x": 8.857,
+   "y": 39.011,
+   "w": 54.286,
+   "h": 15.963
+  }
+ ]
+}

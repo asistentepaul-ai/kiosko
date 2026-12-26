@@ -1,0 +1,152 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2775,
+ "bytes": 246830,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "Finlandia dice que el objeto derribado el miércoles era \"muy probablemente\" un misil de crucero ruso Kh-101",
+   "x": 14.286,
+   "y": 90.126,
+   "w": 35.143,
+   "h": 1.658
+  },
+  {
+   "n": 16,
+   "title": "La hipótesis de un ataque de Rusia a Europa pone en alerta a los servicios de inteligencia",
+   "x": 14.286,
+   "y": 91.82,
+   "w": 35.143,
+   "h": 1.658
+  },
+  {
+   "n": 4,
+   "title": "El PSOE, ante la batalla por el Rey en la nueva Legislatura",
+   "x": 50,
+   "y": 17.586,
+   "w": 35.714,
+   "h": 1.658
+  },
+  {
+   "n": 8,
+   "title": "Los ciberdelincuentes atacan de nuevo: Iberia comunica a sus clientes un ciberataque al sistema de gestión de equipaje extraviado",
+   "x": 14.286,
+   "y": 47.027,
+   "w": 29.071,
+   "h": 2.523
+  },
+  {
+   "n": 5,
+   "title": "Feijóo y sus barones reivindican el discurso del Rey y la izquierda critica su \"equidistancia\" y \"complicidad con el poder\"",
+   "x": 50,
+   "y": 19.243,
+   "w": 35.714,
+   "h": 2.523
+  },
+  {
+   "n": 19,
+   "title": "Serbia celebra elecciones presidenciales bajo la sombra de la mortífera explosión",
+   "x": 68.714,
+   "y": 73.658,
+   "w": 17,
+   "h": 6.342
+  },
+  {
+   "n": 9,
+   "title": "La batalla de Abascal más allá de la Moncloa: de transformar el Congreso a llegar a los medios",
+   "x": 44.5,
+   "y": 31.964,
+   "w": 17,
+   "h": 6.378
+  },
+  {
+   "n": 1,
+   "title": "Pinganillos Congreso",
+   "x": 44.5,
+   "y": 45.369,
+   "w": 17,
+   "h": 6.378
+  },
+  {
+   "n": 17,
+   "title": "El tráfico rodado por el puente de Crimea se reanuda \"bajo esquema temporal\"",
+   "x": 50.571,
+   "y": 73.658,
+   "w": 17,
+   "h": 6.378
+  },
+  {
+   "n": 18,
+   "title": "Eisenkot convoca una reunión del Consejo de Seguridad Nacional ante la violencia antiárabe",
+   "x": 50.571,
+   "y": 87.063,
+   "w": 17,
+   "h": 6.378
+  },
+  {
+   "n": 10,
+   "title": "Miñanco descargó otros 5.000 kilos de cocaína meses antes de su arresto",
+   "x": 14.286,
+   "y": 58.739,
+   "w": 17,
+   "h": 7.892
+  },
+  {
+   "n": 11,
+   "title": "La \"número dos\" de Marlaska precisa a Tardón los mandos de la tres reuniones previas a la entrada masiva",
+   "x": 32.429,
+   "y": 58.739,
+   "w": 17,
+   "h": 7.892
+  },
+  {
+   "n": 12,
+   "title": "CC OO deja a España sin reparto de comida: los 'riders' convocan su primera jornada de huelga nacional este jueves para reclamar mejoras laborales",
+   "x": 50.571,
+   "y": 58.739,
+   "w": 17,
+   "h": 7.892
+  },
+  {
+   "n": 13,
+   "title": "La preocupación domina el ambiente en la Navidad de los cristianos de Oriente Medio",
+   "x": 68.714,
+   "y": 58.739,
+   "w": 17,
+   "h": 7.892
+  },
+  {
+   "n": 20,
+   "title": "El kit de emergencia digital de Canadá: Así trata de proteger a sus ciudadanos de los ciberataques provocados por la Inteligencia Artificial",
+   "x": 68.714,
+   "y": 87.027,
+   "w": 17,
+   "h": 8.649
+  },
+  {
+   "n": 14,
+   "title": "Finlandia investiga la violación de su espacio aéreo por un avión militar ruso",
+   "x": 14.286,
+   "y": 78.847,
+   "w": 35.143,
+   "h": 4.793
+  },
+  {
+   "n": 3,
+   "title": "Feijóo prepara un giro en la relación con el Rey que pone a prueba a Vox",
+   "x": 50,
+   "y": 7.423,
+   "w": 35.714,
+   "h": 6.703
+  },
+  {
+   "n": 7,
+   "title": "El CNI ve «casi imposible» decir la autoría de los ciberataques",
+   "x": 14.286,
+   "y": 26.414,
+   "w": 29.071,
+   "h": 8.396
+  }
+ ]
+}

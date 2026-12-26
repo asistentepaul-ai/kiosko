@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3431,
+ "bytes": 225142,
+ "hotspots": [
+  {
+   "n": 17,
+   "title": "Enrique Riquelme, el empresario que desafió a Florentino",
+   "x": 63.214,
+   "y": 74.468,
+   "w": 7.571,
+   "h": 2.448
+  },
+  {
+   "n": 10,
+   "title": "Moncloa adjudica en un año 3.000 contratos al borde del límite legal",
+   "x": 14.5,
+   "y": 21.626,
+   "w": 22.357,
+   "h": 2.419
+  },
+  {
+   "n": 9,
+   "title": "El Gobierno en funciones ha aprobado 156 millones en ayudas al extranjero desde el 29-N",
+   "x": 14.5,
+   "y": 18.158,
+   "w": 22.357,
+   "h": 3.002
+  },
+  {
+   "n": 11,
+   "title": "Carrera por la sucesión en el PSOE: cuatro facciones pugnan por la secretaría general",
+   "x": 39.143,
+   "y": 21.189,
+   "w": 46.429,
+   "h": 2.652
+  },
+  {
+   "n": 16,
+   "title": "Feijóo se queda sin margen para cambiar el presupuesto de la UE negociado por Sánchez",
+   "x": 14.5,
+   "y": 73.943,
+   "w": 46.429,
+   "h": 2.652
+  },
+  {
+   "n": 8,
+   "title": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+   "x": 14.5,
+   "y": 10.201,
+   "w": 22.357,
+   "h": 7.491
+  },
+  {
+   "n": 12,
+   "title": "Las normas arbitrales obligaban a Negreira a pedir permiso para cobrar de un club",
+   "x": 14.5,
+   "y": 26.115,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 13,
+   "title": "Robles frenó tras el asalto de Ceuta una orden que favorecía a los espías militares del CNI",
+   "x": 39.286,
+   "y": 26.115,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 14,
+   "title": "Los nuevos diputados suspenden: solo uno de cada cuatro está bien preparado",
+   "x": 14.5,
+   "y": 35.587,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 15,
+   "title": "Sostiene Savater: los valores",
+   "x": 39.286,
+   "y": 35.587,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 18,
+   "title": "El Gobierno concede 49 millones a una empresa que prevé crear solo 42 empleos",
+   "x": 14.5,
+   "y": 78.432,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 19,
+   "title": "Hacienda declara confidencial parte de su ‘software’ para fiscalizar las criptomonedas",
+   "x": 39.286,
+   "y": 78.432,
+   "w": 22.714,
+   "h": 8.598
+  },
+  {
+   "n": 20,
+   "title": "España detectaría un misil como el de Finlandia con un radar instalado en Alicante",
+   "x": 14.5,
+   "y": 87.904,
+   "w": 22.714,
+   "h": 8.598
+  }
+ ]
+}
