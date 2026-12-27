@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4659,
+ "bytes": 530346,
+ "hotspots": [
+  {
+   "n": 12,
+   "title": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
+   "x": 53.357,
+   "y": 92.96,
+   "w": 16.214,
+   "h": 1.03
+  },
+  {
+   "n": 8,
+   "title": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
+   "x": 53.357,
+   "y": 94.677,
+   "w": 16.214,
+   "h": 1.03
+  },
+  {
+   "n": 9,
+   "title": "Felipe VI prepara las rondas de consultas de la vuelta a la normalidad institucional",
+   "x": 53.357,
+   "y": 96.394,
+   "w": 16.214,
+   "h": 1.03
+  },
+  {
+   "n": 16,
+   "title": "Miguel Díaz-Canel: \"Aquí no habrá ni rendición ni sorpresas\"",
+   "x": 46.857,
+   "y": 21.764,
+   "w": 19.5,
+   "h": 1.331
+  },
+  {
+   "n": 11,
+   "title": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
+   "x": 73.357,
+   "y": 5.173,
+   "w": 19.5,
+   "h": 1.76
+  },
+  {
+   "n": 15,
+   "title": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
+   "x": 46.857,
+   "y": 18.802,
+   "w": 19.5,
+   "h": 2.189
+  },
+  {
+   "n": 20,
+   "title": "Alcaraz, Djokovic y el polémico Six Kings Slam de Arabia Saudí: dinero fácil en un conflicto difícil",
+   "x": 7.143,
+   "y": 57.995,
+   "w": 37.143,
+   "h": 1.502
+  },
+  {
+   "n": 6,
+   "title": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
+   "x": 7.143,
+   "y": 5.173,
+   "w": 19.5,
+   "h": 3.799
+  },
+  {
+   "n": 14,
+   "title": "La operación antiterrorista de Valencia destapa cómo los Hermanos Musulmanes se han infiltrado en España y toda la UE para financiar a Hamas",
+   "x": 7.143,
+   "y": 28.182,
+   "w": 37.143,
+   "h": 2.211
+  },
+  {
+   "n": 10,
+   "title": "El insospechado poder de la confianza: por qué su desaparición tiene la culpa de todos nuestros problemas (y cómo podemos recuperarla)",
+   "x": 29.214,
+   "y": 13.672,
+   "w": 41.571,
+   "h": 2.018
+  },
+  {
+   "n": 17,
+   "title": "Radicales 'abertzales' recuperan las protestas frente a las cárceles cuando ya solo medio centenar de etarras están encarcelados",
+   "x": 46.857,
+   "y": 23.868,
+   "w": 19.5,
+   "h": 6.718
+  },
+  {
+   "n": 19,
+   "title": "Así es Coll de Rates, la cumbre que encandila a todos en invierno, con aglomeraciones de ciclistas que cabrean a los pueblos de la zona",
+   "x": 73.357,
+   "y": 40.502,
+   "w": 19.5,
+   "h": 6.718
+  },
+  {
+   "n": 13,
+   "title": "Ignacio Galán, el ingeniero detrás de la 'supereléctrica': \"Fuimos pioneros en anticipar la electrificación y hoy somos líderes haciéndola realidad\"",
+   "x": 73.357,
+   "y": 10.238,
+   "w": 19.5,
+   "h": 7.019
+  },
+  {
+   "n": 18,
+   "title": "En la boca del lobo con Borja Ramírez: el estibador despedido por denunciar la corrupción del puerto de Valencia",
+   "x": 7.143,
+   "y": 40.502,
+   "w": 19.5,
+   "h": 8.328
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4013,
+ "bytes": 285050,
+ "hotspots": [
+  {
+   "n": 14,
+   "title": "Juan Jesús Vivas, el héroe de la resistencia ceutí",
+   "x": 63.214,
+   "y": 66.932,
+   "w": 7.571,
+   "h": 2.093
+  },
+  {
+   "n": 9,
+   "title": "Beatriz Corredor se encaró con el exCEO de Endesa por alertar de desequilibrios antes del apagón",
+   "x": 14.5,
+   "y": 15.525,
+   "w": 22.357,
+   "h": 2.567
+  },
+  {
+   "n": 10,
+   "title": "El carajal que se le plantea a Feijóo para echar al presidente de la «norcoreana» RTVE",
+   "x": 40.571,
+   "y": 15.325,
+   "w": 43.571,
+   "h": 1.595
+  },
+  {
+   "n": 13,
+   "title": "El pagador venezolano de Zapatero fue invitado a un foro que inauguró Albares y avaló Sánchez",
+   "x": 14.5,
+   "y": 70.122,
+   "w": 46.429,
+   "h": 2.268
+  },
+  {
+   "n": 8,
+   "title": "Alertan del riesgo inminente de «ataques rusos» contra el sector energético europeo",
+   "x": 14.5,
+   "y": 8.722,
+   "w": 22.357,
+   "h": 6.404
+  },
+  {
+   "n": 19,
+   "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+   "x": 14.5,
+   "y": 89.808,
+   "w": 22.286,
+   "h": 7.202
+  },
+  {
+   "n": 20,
+   "title": "El bombardero furtivo B-2 usa el mismo sistema que Cristóbal Colón para no perderse",
+   "x": 38.857,
+   "y": 89.808,
+   "w": 22.286,
+   "h": 7.202
+  },
+  {
+   "n": 11,
+   "title": "España tardará 70 años en reducir la deuda hasta los niveles exigidos por Bruselas",
+   "x": 14.5,
+   "y": 19.86,
+   "w": 22.714,
+   "h": 7.276
+  },
+  {
+   "n": 15,
+   "title": "Bolaños suspende el acceso al expediente del indulto de Zapatero al perito de Cerdán",
+   "x": 14.5,
+   "y": 73.386,
+   "w": 22.714,
+   "h": 7.351
+  },
+  {
+   "n": 16,
+   "title": "La salida de Montero de la Eurocámara pone el foco sobre el futuro de Isa Serra",
+   "x": 39.286,
+   "y": 73.386,
+   "w": 22.714,
+   "h": 7.351
+  },
+  {
+   "n": 17,
+   "title": "«Vamos a un enfrentamiento entre China y EEUU y Europa debe elegir bando»",
+   "x": 14.5,
+   "y": 81.485,
+   "w": 22.714,
+   "h": 7.351
+  },
+  {
+   "n": 18,
+   "title": "Algeciras pide más carreteras y tren tras el récord de 500.000 camiones con Marruecos",
+   "x": 39.286,
+   "y": 81.485,
+   "w": 22.714,
+   "h": 7.351
+  },
+  {
+   "n": 12,
+   "title": "Albares inaugura, sin estar terminada, la sede de Casa Asia en Barcelona",
+   "x": 39.286,
+   "y": 27.884,
+   "w": 22.714,
+   "h": 7.6
+  }
+ ]
+}

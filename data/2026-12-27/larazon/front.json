@@ -1,0 +1,160 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3017,
+ "bytes": 260516,
+ "hotspots": [
+  {
+   "n": 12,
+   "title": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras las amenazas de EE UU",
+   "x": 14.286,
+   "y": 78.986,
+   "w": 35.143,
+   "h": 1.525
+  },
+  {
+   "n": 13,
+   "title": "Trump intensifica los preparativos militares en torno a Cuba",
+   "x": 14.286,
+   "y": 80.544,
+   "w": 35.143,
+   "h": 1.525
+  },
+  {
+   "n": 18,
+   "title": "La guerra de Ucrania en cinco Navidades",
+   "x": 14.286,
+   "y": 92.277,
+   "w": 17,
+   "h": 3.745
+  },
+  {
+   "n": 19,
+   "title": "2026: el año en que murió el antifascismo",
+   "x": 32.429,
+   "y": 92.277,
+   "w": 17,
+   "h": 3.745
+  },
+  {
+   "n": 20,
+   "title": "Noruega, el año que lo cambió todo",
+   "x": 50.571,
+   "y": 92.277,
+   "w": 17,
+   "h": 3.745
+  },
+  {
+   "n": 14,
+   "title": "La cita histórica de Marco Rubio con Cuba",
+   "x": 50.571,
+   "y": 65.926,
+   "w": 17,
+   "h": 4.441
+  },
+  {
+   "n": 6,
+   "title": "Pedraz no ve al exjuez del «caso Villarejo» víctima de las «cloacas»",
+   "x": 44.5,
+   "y": 42.691,
+   "w": 17,
+   "h": 5.138
+  },
+  {
+   "n": 7,
+   "title": "Los cuentos y las cuentas",
+   "x": 14.286,
+   "y": 54.325,
+   "w": 17,
+   "h": 5.171
+  },
+  {
+   "n": 8,
+   "title": "El Supremo se acerca al colapso con el 18% de plazas sin renovar",
+   "x": 32.429,
+   "y": 54.325,
+   "w": 17,
+   "h": 5.171
+  },
+  {
+   "n": 9,
+   "title": "El sistema sanitario se encamina hacia el colapso ante la estulticia del Ministerio de Sanidad",
+   "x": 50.571,
+   "y": 54.325,
+   "w": 17,
+   "h": 5.171
+  },
+  {
+   "n": 10,
+   "title": "Junta de Andalucía y PSOE se enzarzan por la gestión de la dependencia",
+   "x": 68.714,
+   "y": 54.325,
+   "w": 17,
+   "h": 5.171
+  },
+  {
+   "n": 5,
+   "title": "\"Expediente Royuela\", al banquillo por el bulo sobre las cuentas de Begoña Gómez",
+   "x": 44.5,
+   "y": 30.394,
+   "w": 17,
+   "h": 5.867
+  },
+  {
+   "n": 15,
+   "title": "La nueva era del \"marroquí\" Eisenkot espolea el eje Rabat-Tel Aviv",
+   "x": 50.571,
+   "y": 76.831,
+   "w": 17,
+   "h": 5.867
+  },
+  {
+   "n": 16,
+   "title": "España vendió en octubre más piezas de armas de guerra a Rabat que en un año",
+   "x": 68.714,
+   "y": 65.926,
+   "w": 17,
+   "h": 5.867
+  },
+  {
+   "n": 17,
+   "title": "Israel elimina al jefe del Estado Mayor de Hizbulá en un bombardeo cerca de Beirut",
+   "x": 68.714,
+   "y": 78.257,
+   "w": 17,
+   "h": 5.867
+  },
+  {
+   "n": 11,
+   "title": "EE UU asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
+   "x": 14.286,
+   "y": 70.699,
+   "w": 35.143,
+   "h": 4.408
+  },
+  {
+   "n": 4,
+   "title": "De la corbata de Idígoras a las once rondas de Felipe VI en un tiempo récord",
+   "x": 14.286,
+   "y": 25.29,
+   "w": 29.071,
+   "h": 7.723
+  },
+  {
+   "n": 3,
+   "title": "Curvas peligrosas en las negociaciones entre PP y Vox: los pactos entran en su fase decisiva",
+   "x": 50,
+   "y": 12.827,
+   "w": 35.714,
+   "h": 11.104
+  },
+  {
+   "n": 1,
+   "title": "Las siete decisiones que Feijóo \"ultima\" para desmontar el sanchismo sin cambiar una ley",
+   "x": 14.286,
+   "y": 1.359,
+   "w": 71.429,
+   "h": 10.109
+  }
+ ]
+}
