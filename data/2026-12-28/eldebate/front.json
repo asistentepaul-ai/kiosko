@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3060,
+ "bytes": 232764,
+ "hotspots": [
+  {
+   "n": 6,
+   "title": "El Rey empieza la ronda: hoy van a Zarzuela cinco mujeres y un hombre, tres son caras nuevas",
+   "x": 62.143,
+   "y": 19.771,
+   "w": 21.429,
+   "h": 3.922
+  },
+  {
+   "n": 11,
+   "title": "El horizonte judicial del PSOE para el 2027: ¿qué puede pasar con los casos que tiene abiertos?",
+   "x": 16.429,
+   "y": 47.778,
+   "w": 44.286,
+   "h": 2.092
+  },
+  {
+   "n": 10,
+   "title": "Los casos de corrupción desvelados en 2026 que arrinconan a Sánchez",
+   "x": 16.429,
+   "y": 38.627,
+   "w": 16.071,
+   "h": 9.15
+  },
+  {
+   "n": 14,
+   "title": "Los votantes del PSOE prefieren a Cuerpo para suceder a Sánchez y los del PP se decantan por Page",
+   "x": 39.286,
+   "y": 64.51,
+   "w": 21.429,
+   "h": 7.288
+  },
+  {
+   "n": 15,
+   "title": "¿Merece la pena un híbrido enchufable? Cuándo compensa y cuándo no",
+   "x": 16.429,
+   "y": 73.137,
+   "w": 15.714,
+   "h": 9.967
+  },
+  {
+   "n": 16,
+   "title": "La victoria de la derecha devuelve el apetito inversor al mercado inmobiliario español",
+   "x": 33.571,
+   "y": 73.137,
+   "w": 15.714,
+   "h": 9.967
+  },
+  {
+   "n": 4,
+   "title": "Albares abandona Exteriores ocultando el papel de Zapatero como ‘embajador’ de Sánchez en Venezuela",
+   "x": 16.429,
+   "y": 26.405,
+   "w": 44.286,
+   "h": 3.824
+  },
+  {
+   "n": 17,
+   "title": "La OTAN prueba nuevos sistemas no tripulados en condiciones extremas en el Ártico",
+   "x": 50.714,
+   "y": 73.137,
+   "w": 15.714,
+   "h": 10.784
+  },
+  {
+   "n": 18,
+   "title": "Niño Becerra explica la clave de la crisis del automóvil europeo y el problema de los coches chinos",
+   "x": 67.857,
+   "y": 73.137,
+   "w": 15.714,
+   "h": 10.817
+  },
+  {
+   "n": 19,
+   "title": "El día de los juiciosos",
+   "x": 16.429,
+   "y": 85.261,
+   "w": 21.429,
+   "h": 8.987
+  },
+  {
+   "n": 20,
+   "title": "Ucrania: Trump busca cerrar la guerra, pero ¿a qué precio? El acuerdo de paz que puede cambiar Europa en 2027",
+   "x": 39.286,
+   "y": 85.261,
+   "w": 21.429,
+   "h": 10.817
+  },
+  {
+   "n": 9,
+   "title": "El golpismo separatista se pone flamenco con el PSOE a la guitarra y a las palmas",
+   "x": 62.143,
+   "y": 26.34,
+   "w": 21.429,
+   "h": 10.948
+  },
+  {
+   "n": 12,
+   "title": "150 días después de la invasión de Ceuta: dos investigados y muchas preguntas pendientes",
+   "x": 16.429,
+   "y": 51.209,
+   "w": 21.429,
+   "h": 11.111
+  },
+  {
+   "n": 13,
+   "title": "Hay que retirar la referencia a las nacionalidades de la Constitución, es un estorbo",
+   "x": 39.286,
+   "y": 51.209,
+   "w": 21.429,
+   "h": 11.961
+  }
+ ]
+}

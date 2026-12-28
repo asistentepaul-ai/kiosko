@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3535,
+ "bytes": 251026,
+ "hotspots": [
+  {
+   "n": 16,
+   "title": "José Vicente de los Mozos, el artífice de la Fórmula 1 en Madrid",
+   "x": 63.214,
+   "y": 68.289,
+   "w": 7.571,
+   "h": 2.376
+  },
+  {
+   "n": 13,
+   "title": "José Luis Moreno Casas: «La invasión de Ceuta es una guerra híbrida en toda regla»",
+   "x": 14.5,
+   "y": 38.246,
+   "w": 22.714,
+   "h": 3.649
+  },
+  {
+   "n": 15,
+   "title": "ADIF reubica al responsable de mantener las vías de Adamuz y Urda en un puesto a medida",
+   "x": 14.5,
+   "y": 74.738,
+   "w": 46.429,
+   "h": 2.574
+  },
+  {
+   "n": 9,
+   "title": "La bunkerización de Sánchez: el presidente se aparta de la sucesión en el PSOE",
+   "x": 14.5,
+   "y": 14.54,
+   "w": 22.286,
+   "h": 8.175
+  },
+  {
+   "n": 10,
+   "title": "El Jemad da el primer paso para reorganizar la inteligencia militar tras los fallos en Ceuta",
+   "x": 63.286,
+   "y": 14.54,
+   "w": 22.286,
+   "h": 8.175
+  },
+  {
+   "n": 17,
+   "title": "El líder de Hazte Oír, la entidad que cerca al PSOE: «Sánchez será imputado en 2027»",
+   "x": 14.5,
+   "y": 78.953,
+   "w": 22.286,
+   "h": 8.175
+  },
+  {
+   "n": 18,
+   "title": "PP y Vox negocian cambiar la Ley de la Carrera Militar para evitar las salidas a los 45 años",
+   "x": 38.857,
+   "y": 78.953,
+   "w": 22.286,
+   "h": 8.175
+  },
+  {
+   "n": 11,
+   "title": "Sin pateras ni saltos a la valla: el 35% de los irregulares llega a España desde Turquía",
+   "x": 14.5,
+   "y": 23.847,
+   "w": 22.714,
+   "h": 8.26
+  },
+  {
+   "n": 12,
+   "title": "El Gobierno aprobó perdonar 941 millones de IVA a RTVE sin todos los informes de Hacienda",
+   "x": 39.286,
+   "y": 23.847,
+   "w": 22.714,
+   "h": 8.26
+  },
+  {
+   "n": 19,
+   "title": "Cuadros y dirigentes de Podemos comienzan a ofrecerse a Frente Amplio",
+   "x": 14.5,
+   "y": 88.26,
+   "w": 22.714,
+   "h": 8.345
+  },
+  {
+   "n": 20,
+   "title": "Los Comuns plantean un frente con Junts para «desobedecer» sentencias contra el catalán",
+   "x": 39.286,
+   "y": 88.26,
+   "w": 22.714,
+   "h": 8.345
+  },
+  {
+   "n": 14,
+   "title": "Defensa recurre a guardias civiles en la reserva contra la okupación de sus inmuebles",
+   "x": 39.286,
+   "y": 32.956,
+   "w": 22.714,
+   "h": 8.939
+  },
+  {
+   "n": 8,
+   "title": "El PSOE infló un 30% su financiación privada al incluir fondos de origen público",
+   "x": 14.5,
+   "y": 9.901,
+   "w": 71.071,
+   "h": 3.791
+  }
+ ]
+}

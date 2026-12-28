@@ -1,0 +1,112 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3114,
+ "bytes": 217958,
+ "hotspots": [
+  {
+   "n": 9,
+   "title": "Abascal ante el precipicio del poder",
+   "x": 64.857,
+   "y": 23.378,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 10,
+   "title": "Israel después de Benjamin Netanyahu",
+   "x": 64.857,
+   "y": 27.874,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 11,
+   "title": "La incómoda verdad sobre el futuro de Cuba",
+   "x": 64.857,
+   "y": 32.37,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 12,
+   "title": "Un mundo en guerra, un orden sin paz",
+   "x": 64.857,
+   "y": 36.866,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 18,
+   "title": "Apollo quiere ganar peso en el Mutua Madrid Open tras hacerse con el Atlético",
+   "x": 64.857,
+   "y": 64.387,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 19,
+   "title": "El Betis negocia con Goldman Sachs un crédito de 400 M para su nuevo estadio",
+   "x": 64.857,
+   "y": 68.882,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 17,
+   "title": "Inversores institucionales de Acciona Energía plantan cara a los Entrecanales por la exclusión de bolsa",
+   "x": 8.857,
+   "y": 70.456,
+   "w": 19.714,
+   "h": 5.523
+  },
+  {
+   "n": 14,
+   "title": "La lenta marcha de Montero anticipa una guerra por su relevo en el partido andaluz tras las elecciones municipales",
+   "x": 8.857,
+   "y": 49.39,
+   "w": 26.286,
+   "h": 9.12
+  },
+  {
+   "n": 7,
+   "title": "Fiscalía Europea 1 - Abogacía del Estado 0: la Unión Europea se anota un tanto en el caso que salpica a Begoña Gómez",
+   "x": 8.857,
+   "y": 31.085,
+   "w": 26.286,
+   "h": 10.019
+  },
+  {
+   "n": 16,
+   "title": "Demanda y jubilaciones entre los próximos de Sánchez Galán en Iberdrola",
+   "x": 8.857,
+   "y": 64.387,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 20,
+   "title": "Cómo unas cartas llegaron a ser tan rentables como Nvidia: la máquina de 150.000 millones que nadie vio venir",
+   "x": 8.857,
+   "y": 81.374,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 6,
+   "title": "Las hijas de Zapatero se delatan: cobraron 300.000€ por publicitar marcas inexistentes con contratos caducados",
+   "x": 8.857,
+   "y": 23.378,
+   "w": 54.286,
+   "h": 17.726
+  },
+  {
+   "n": 13,
+   "title": "Los críticos del PSOE recelan del Senado como cuartel de invierno del sanchismo ante la batalla sucesoria",
+   "x": 8.857,
+   "y": 43.32,
+   "w": 54.286,
+   "h": 17.726
+  }
+ ]
+}

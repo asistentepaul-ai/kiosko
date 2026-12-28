@@ -1,0 +1,128 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2796,
+ "bytes": 253022,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "Cuba acusa a EE UU de \"esgrimir pretextos\" para una agresión militar contra la isla",
+   "x": 14.286,
+   "y": 89.986,
+   "w": 35.143,
+   "h": 1.645
+  },
+  {
+   "n": 8,
+   "title": "El Gobierno recula: el expediente de la regularización de inmigrantes no es secreto",
+   "x": 44.5,
+   "y": 25.608,
+   "w": 17,
+   "h": 4.9
+  },
+  {
+   "n": 19,
+   "title": "El golpe israelí a la cúpula militar de Hizbulá compromete su futuro",
+   "x": 68.714,
+   "y": 71.745,
+   "w": 17,
+   "h": 5.544
+  },
+  {
+   "n": 20,
+   "title": "China y Rusia se disputan África con estrategias diferentes",
+   "x": 68.714,
+   "y": 84.299,
+   "w": 17,
+   "h": 5.544
+  },
+  {
+   "n": 10,
+   "title": "La instrucción de los fiscales y la necesaria independencia",
+   "x": 14.286,
+   "y": 58.476,
+   "w": 17,
+   "h": 6.33
+  },
+  {
+   "n": 11,
+   "title": "El PSOE carga contra Feijóo por pedir que se respete al Rey: \"Sonroja que lo haga quien usa el insulto y el bulo\"",
+   "x": 32.429,
+   "y": 58.476,
+   "w": 17,
+   "h": 6.33
+  },
+  {
+   "n": 12,
+   "title": "España necesita más puentes y menos muros",
+   "x": 50.571,
+   "y": 58.476,
+   "w": 17,
+   "h": 6.33
+  },
+  {
+   "n": 13,
+   "title": "Marruecos atribuye a España las largas colas para atravesar por el paso de Beni Enzar",
+   "x": 68.714,
+   "y": 58.476,
+   "w": 17,
+   "h": 6.33
+  },
+  {
+   "n": 9,
+   "title": "Biedma denuncia calumnias contra ella que ve espoleadas por las acusaciones políticas de \"lawfare\"",
+   "x": 44.5,
+   "y": 44.421,
+   "w": 17,
+   "h": 7.082
+  },
+  {
+   "n": 16,
+   "title": "La guerra de Irán ha dejado \"vulnerable\" a EE UU ante un enemigo más potente, según un informe secreto",
+   "x": 50.571,
+   "y": 71.745,
+   "w": 17,
+   "h": 7.082
+  },
+  {
+   "n": 14,
+   "title": "Trump dice que EE UU \"tiene la oportunidad de liberar Cuba\"",
+   "x": 14.286,
+   "y": 76.896,
+   "w": 35.143,
+   "h": 3.612
+  },
+  {
+   "n": 17,
+   "title": "El triunfo de la Lista de los Estudiantes confirma el giro político de Serbia",
+   "x": 50.571,
+   "y": 85.801,
+   "w": 17,
+   "h": 9.907
+  },
+  {
+   "n": 6,
+   "title": "Radiografía del nuevo Congreso de los Diputados: más doctores, más novatos y peor nota media",
+   "x": 14.286,
+   "y": 25.608,
+   "w": 29.071,
+   "h": 8.333
+  },
+  {
+   "n": 5,
+   "title": "La inflación de ministrables se descontrola antes del reparto del poder",
+   "x": 50,
+   "y": 13.734,
+   "w": 35.714,
+   "h": 10.443
+  },
+  {
+   "n": 3,
+   "title": "La batalla electoral de mayo irrumpe en la negociación entre Feijóo y Abascal",
+   "x": 14.286,
+   "y": 1.466,
+   "w": 71.429,
+   "h": 10.801
+  }
+ ]
+}
