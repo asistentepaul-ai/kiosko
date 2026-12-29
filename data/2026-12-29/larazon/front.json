@@ -1,0 +1,136 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3041,
+ "bytes": 258666,
+ "hotspots": [
+  {
+   "n": 15,
+   "title": "En busca del juez perdido",
+   "x": 50.571,
+   "y": 75.238,
+   "w": 17,
+   "h": 3.716
+  },
+  {
+   "n": 12,
+   "title": "Anticorrupción analiza los pagos bajo sospecha del PSOE a sus abogados",
+   "x": 44.5,
+   "y": 52.22,
+   "w": 17,
+   "h": 5.097
+  },
+  {
+   "n": 14,
+   "title": "Al abrigo de la Corona en un año de crisis, tragedias y tensión política",
+   "x": 50.571,
+   "y": 63.729,
+   "w": 17,
+   "h": 5.097
+  },
+  {
+   "n": 17,
+   "title": "Sanidad insiste en su visión sesgada del acceso a fármacos innovadores",
+   "x": 68.714,
+   "y": 75.929,
+   "w": 17,
+   "h": 5.097
+  },
+  {
+   "n": 11,
+   "title": "Las minorías del Congreso pasan revista ante el Rey: solo UPN confirma su \"sí\" a Feijóo",
+   "x": 44.5,
+   "y": 39.987,
+   "w": 17,
+   "h": 5.82
+  },
+  {
+   "n": 16,
+   "title": "La carrera militar entre España y Marruecos por dominar los cielos del Mediterráneo",
+   "x": 68.714,
+   "y": 63.729,
+   "w": 17,
+   "h": 5.82
+  },
+  {
+   "n": 18,
+   "title": "El año en que la IA hizo polémica de las matemáticas",
+   "x": 14.286,
+   "y": 89.609,
+   "w": 17,
+   "h": 6.445
+  },
+  {
+   "n": 19,
+   "title": "Residencias artísticas: ¿el fin de las giras?",
+   "x": 32.429,
+   "y": 89.609,
+   "w": 17,
+   "h": 6.445
+  },
+  {
+   "n": 20,
+   "title": "Trump, un pato cojo en la Casa Blanca",
+   "x": 50.571,
+   "y": 89.609,
+   "w": 17,
+   "h": 6.445
+  },
+  {
+   "n": 7,
+   "title": "El «infierno en la tierra» que prometió Díaz-Canel se queda en solo un amago diplomático",
+   "x": 14.286,
+   "y": 27.195,
+   "w": 23.071,
+   "h": 6.379
+  },
+  {
+   "n": 8,
+   "title": "Mensaje subliminal a la cúpula cubana: Trump abre un nuevo \"procedimiento legal\" al detenido Maduro",
+   "x": 38.5,
+   "y": 27.195,
+   "w": 23.071,
+   "h": 6.379
+  },
+  {
+   "n": 9,
+   "title": "Cuatro escenarios geopolíticos para Cuba (y todos pasan por la cúpula militar)",
+   "x": 62.643,
+   "y": 27.195,
+   "w": 23.071,
+   "h": 6.379
+  },
+  {
+   "n": 4,
+   "title": "Primer aviso militar a cuba",
+   "x": 14.286,
+   "y": 1.348,
+   "w": 71.429,
+   "h": 2.072
+  },
+  {
+   "n": 10,
+   "title": "Génova señala a Abascal: «La pelota está en su tejado»",
+   "x": 14.286,
+   "y": 34.923,
+   "w": 29.071,
+   "h": 7.662
+  },
+  {
+   "n": 6,
+   "title": "El relevo del castrismo se disputa lejos de Cuba",
+   "x": 50,
+   "y": 10.128,
+   "w": 35.714,
+   "h": 9.076
+  },
+  {
+   "n": 13,
+   "title": "El 23M condiciona la renovación del TC que deja fuera a Conde-Pumpido",
+   "x": 14.286,
+   "y": 68.464,
+   "w": 35.143,
+   "h": 12.595
+  }
+ ]
+}

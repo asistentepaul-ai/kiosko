@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4742,
+ "bytes": 556552,
+ "hotspots": [
+  {
+   "n": 11,
+   "title": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
+   "x": 53.357,
+   "y": 96.457,
+   "w": 16.214,
+   "h": 1.012
+  },
+  {
+   "n": 18,
+   "title": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
+   "x": 46.857,
+   "y": 18.684,
+   "w": 19.5,
+   "h": 2.594
+  },
+  {
+   "n": 19,
+   "title": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
+   "x": 46.857,
+   "y": 22.037,
+   "w": 19.5,
+   "h": 2.594
+  },
+  {
+   "n": 20,
+   "title": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
+   "x": 46.857,
+   "y": 25.39,
+   "w": 19.5,
+   "h": 2.594
+  },
+  {
+   "n": 12,
+   "title": "Cuba, último territorio de ultramar, con 183.000 españoles y un reto para Feijóo: \"Con el PSOE España perdió la oportunidad de participar en la democratización\"",
+   "x": 73.357,
+   "y": 8.077,
+   "w": 19.5,
+   "h": 2.594
+  },
+  {
+   "n": 3,
+   "title": "EEUU busca a la desesperada 'una Delcy' cubana para la 'Cubastroika'",
+   "x": 7.143,
+   "y": 5.146,
+   "w": 19.5,
+   "h": 2.636
+  },
+  {
+   "n": 6,
+   "title": "Derecho y geografía contrapuestos en Cuba",
+   "x": 7.143,
+   "y": 13.728,
+   "w": 19.5,
+   "h": 2.678
+  },
+  {
+   "n": 14,
+   "title": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
+   "x": 7.143,
+   "y": 26.149,
+   "w": 37.143,
+   "h": 1.539
+  },
+  {
+   "n": 4,
+   "title": "El régimen cubano se atrinchera y endurece la represión contra los opositores",
+   "x": 7.143,
+   "y": 9.068,
+   "w": 19.5,
+   "h": 3.037
+  },
+  {
+   "n": 8,
+   "title": "Bombas de 100 kilos para acabar con drones de juguete",
+   "x": 29.214,
+   "y": 13.496,
+   "w": 41.571,
+   "h": 1.476
+  },
+  {
+   "n": 16,
+   "title": "Rechazo trasversal en el Congreso al tijeretazo a las minorías: \"No tendremos voz\"",
+   "x": 7.143,
+   "y": 29.776,
+   "w": 37.143,
+   "h": 2.362
+  },
+  {
+   "n": 13,
+   "title": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
+   "x": 73.357,
+   "y": 11.43,
+   "w": 19.5,
+   "h": 5.736
+  }
+ ]
+}

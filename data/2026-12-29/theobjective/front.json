@@ -1,0 +1,72 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 2756,
+ "bytes": 179274,
+ "hotspots": [
+  {
+   "n": 13,
+   "title": "Marco Rubio, el ‘halcón’ de Trump que aspira a ser el primer presidente hispano de EEUU",
+   "x": 14.5,
+   "y": 38.716,
+   "w": 22.714,
+   "h": 3.81
+  },
+  {
+   "n": 15,
+   "title": "Las 300 empresas españolas en Cuba sufren impagos desde 2016 en plena retirada de la isla",
+   "x": 39.286,
+   "y": 38.716,
+   "w": 22.714,
+   "h": 3.81
+  },
+  {
+   "n": 17,
+   "title": "Bono influyó ante el Gobierno para mejorar los accesos a ‘sus’ estancos de La Junquera",
+   "x": 14.5,
+   "y": 51.524,
+   "w": 22.714,
+   "h": 3.81
+  },
+  {
+   "n": 20,
+   "title": "Programa especial de TO sobre el ataque de EEUU a Cuba",
+   "x": 62.357,
+   "y": 83.237,
+   "w": 23.214,
+   "h": 4.862
+  },
+  {
+   "n": 19,
+   "title": "El PSOE es el partido con más ‘políticos profesionales’ y Vox es el que menos",
+   "x": 14.5,
+   "y": 92.888,
+   "w": 46.429,
+   "h": 2.758
+  },
+  {
+   "n": 12,
+   "title": "Exilio, resistencia o relevo interno: la cúpula cubana debate su respuesta a EEUU",
+   "x": 63.286,
+   "y": 19.993,
+   "w": 22.286,
+   "h": 10.486
+  },
+  {
+   "n": 18,
+   "title": "Dos españoles crean una ‘app’ para que ligue la gente de derechas",
+   "x": 39.286,
+   "y": 44.739,
+   "w": 22.714,
+   "h": 11.067
+  },
+  {
+   "n": 11,
+   "title": "España ha multiplicado por ocho el envío de drones a Cuba en el último año de Sánchez",
+   "x": 14.5,
+   "y": 12.7,
+   "w": 71.071,
+   "h": 6.205
+  }
+ ]
+}
