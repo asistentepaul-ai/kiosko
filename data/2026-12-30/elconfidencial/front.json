@@ -1,0 +1,120 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 4264,
+ "bytes": 295694,
+ "hotspots": [
+  {
+   "n": 1,
+   "title": "Elecciones generales",
+   "x": 8.857,
+   "y": 29.057,
+   "w": 26.286,
+   "h": 1.431
+  },
+  {
+   "n": 17,
+   "title": "Sola ante el peligro de EEUU: la batalla por el tiempo en la que Cuba tiene las de perder",
+   "x": 43.857,
+   "y": 41.721,
+   "w": 19.286,
+   "h": 2.416
+  },
+  {
+   "n": 15,
+   "title": "Sánchez calla hoy mientras condenó otros conflictos estando en funciones en 2023",
+   "x": 43.857,
+   "y": 34.029,
+   "w": 19.286,
+   "h": 3.072
+  },
+  {
+   "n": 16,
+   "title": "El Gobierno destinó a la isla seis millones desde 2024 para salud, comida y urbanismo",
+   "x": 43.857,
+   "y": 37.875,
+   "w": 19.286,
+   "h": 3.072
+  },
+  {
+   "n": 18,
+   "title": "Hasta las grandes estrellas de la tele ya dejan el país: \"Sin luz, no hay nada que narrar\"",
+   "x": 43.857,
+   "y": 44.911,
+   "w": 19.286,
+   "h": 3.072
+  },
+  {
+   "n": 2,
+   "title": "Rosa Capilla pianista",
+   "x": 8.857,
+   "y": 94.77,
+   "w": 26.286,
+   "h": 2.416
+  },
+  {
+   "n": 11,
+   "title": "En Cuba ya no crece la palma",
+   "x": 64.857,
+   "y": 21.013,
+   "w": 26.286,
+   "h": 2.603
+  },
+  {
+   "n": 20,
+   "title": "El sector teme promesas de PP y Vox que frenen las compras y que haya obras sin albañiles",
+   "x": 8.857,
+   "y": 55.464,
+   "w": 19.714,
+   "h": 3.471
+  },
+  {
+   "n": 12,
+   "title": "Vox y la tentación de competir con el hermano mayor",
+   "x": 64.857,
+   "y": 24.39,
+   "w": 26.286,
+   "h": 3.072
+  },
+  {
+   "n": 13,
+   "title": "Manual para avasallar América: Cuba, la última víctima de Trump",
+   "x": 64.857,
+   "y": 28.236,
+   "w": 26.286,
+   "h": 3.072
+  },
+  {
+   "n": 14,
+   "title": "Marco Rubio, en la encrucijada: o Cuba o la presidencia de Estados Unidos",
+   "x": 8.857,
+   "y": 45.333,
+   "w": 33.286,
+   "h": 2.72
+  },
+  {
+   "n": 9,
+   "title": "Feijóo debe decidir si retira una decena de recursos de Sánchez ante el TC, incluido el del no nacido de Ayuso",
+   "x": 8.857,
+   "y": 21.928,
+   "w": 26.286,
+   "h": 6.754
+  },
+  {
+   "n": 19,
+   "title": "La burbuja silenciosa que sí se ha pinchado en 2026: los pisos ya bajan en los portales (y el de tu vecino también lo hace)",
+   "x": 8.857,
+   "y": 49.672,
+   "w": 19.714,
+   "h": 10.788
+  },
+  {
+   "n": 7,
+   "title": "Cuba y EEUU chocan en la ONU en una sesión sin resolución pero mayoritariamente crítica con el bombardeo",
+   "x": 8.857,
+   "y": 13.579,
+   "w": 82.286,
+   "h": 2.627
+  }
+ ]
+}
