@@ -1,0 +1,144 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3011,
+ "bytes": 287566,
+ "hotspots": [
+  {
+   "n": 2,
+   "title": "Díaz-Canel, a Trump: \"No vamos a plegarnos, ni a rendirnos ni a arrodillarnos\"",
+   "x": 50,
+   "y": 10.761,
+   "w": 35.714,
+   "h": 1.528
+  },
+  {
+   "n": 10,
+   "title": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
+   "x": 44.5,
+   "y": 47.692,
+   "w": 17,
+   "h": 5.148
+  },
+  {
+   "n": 9,
+   "title": "Vox quiere llegar al día 12 con pacto: «No habrá vacaciones; no es momento»",
+   "x": 44.5,
+   "y": 35.337,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 11,
+   "title": "La \"diplomacia del puro\": el arma de Aznar y Felipe para la batalla que le espera al PP en Bruselas",
+   "x": 14.286,
+   "y": 59.316,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 12,
+   "title": "El Supremo avala a los jueces que no imputaron a Mazón por la dana: \"No hay indicios de responsabilidad penal\"",
+   "x": 32.429,
+   "y": 59.316,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 13,
+   "title": "El Tribunal Supremo ultima su decisión definitiva sobre la «ley de nietos», que apunta a enero",
+   "x": 50.571,
+   "y": 59.316,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 14,
+   "title": "Zarrías une fuerzas con la exabogada de Koldo para que Pedraz pierda el \"caso cloacas\"",
+   "x": 68.714,
+   "y": 59.316,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 19,
+   "title": "Accidente mortal de Gelida, retrasos e incidencias: Rodalies cierra su peor año en Cataluña",
+   "x": 14.286,
+   "y": 90.136,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 20,
+   "title": "Marc Márquez o cuando el más grande dice adiós en la cima",
+   "x": 32.429,
+   "y": 90.136,
+   "w": 17,
+   "h": 5.878
+  },
+  {
+   "n": 6,
+   "title": "Feijóo busca espantar el espíritu de las «dos almas» en la coalición",
+   "x": 14.286,
+   "y": 38.525,
+   "w": 29.071,
+   "h": 4.583
+  },
+  {
+   "n": 3,
+   "title": "Cuba y su revolución fracasada",
+   "x": 14.286,
+   "y": 22.418,
+   "w": 23.071,
+   "h": 6.443
+  },
+  {
+   "n": 4,
+   "title": "Radiografía del decrépito Ejército cubano, una chatarra soviética sin combustible, recambios ni recursos",
+   "x": 38.5,
+   "y": 22.418,
+   "w": 23.071,
+   "h": 6.443
+  },
+  {
+   "n": 5,
+   "title": "Kim Jong Un repudia el ataque “barbárico” a Cuba, despliega más misiles y reserva sus afectos para Trump",
+   "x": 62.643,
+   "y": 22.418,
+   "w": 23.071,
+   "h": 6.443
+  },
+  {
+   "n": 15,
+   "title": "Un masivo ataque ruso deja a millones de ucranianos sin luz a las puertas de la tregua de Año Nuevo",
+   "x": 14.286,
+   "y": 73.265,
+   "w": 23.071,
+   "h": 8.236
+  },
+  {
+   "n": 16,
+   "title": "Putin y Trump hablan por teléfono de Ucrania y Cuba y se felicitan las fiestas",
+   "x": 38.5,
+   "y": 73.265,
+   "w": 23.071,
+   "h": 8.236
+  },
+  {
+   "n": 18,
+   "title": "Israel crea una cuarta rama de sus Fuerzas Armadas dedicada a los drones y robots de combate",
+   "x": 62.643,
+   "y": 73.265,
+   "w": 23.071,
+   "h": 8.236
+  },
+  {
+   "n": 1,
+   "title": "Trump se refugia en sus aliados norteamericanos",
+   "x": 14.286,
+   "y": 1.362,
+   "w": 35.714,
+   "h": 9.166
+  }
+ ]
+}
