@@ -1,0 +1,104 @@
+{
+ "img": "front.webp",
+ "w": 1400,
+ "h": 3114,
+ "bytes": 263186,
+ "hotspots": [
+  {
+   "n": 17,
+   "title": "Directo Moreno apuesta por la \"reconciliación\" y Ayuso por \"cambio\" en España, Cuba y Venezuela",
+   "x": 8.857,
+   "y": 59.313,
+   "w": 26.286,
+   "h": 1.959
+  },
+  {
+   "n": 10,
+   "title": "El año del pendulazo",
+   "x": 64.857,
+   "y": 23.378,
+   "w": 26.286,
+   "h": 2.762
+  },
+  {
+   "n": 11,
+   "title": "El auténtico progreso se consigue con reformas",
+   "x": 64.857,
+   "y": 27.2,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 12,
+   "title": "La rendición que seguirá en 2027",
+   "x": 64.857,
+   "y": 31.696,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 13,
+   "title": "El síndrome de Instagram antes de Instagram",
+   "x": 64.857,
+   "y": 36.191,
+   "w": 26.286,
+   "h": 3.436
+  },
+  {
+   "n": 19,
+   "title": "Espadas en alto por las audiencias: el resurgir del 'efecto Pedroche' contra la consolidación de TVE",
+   "x": 8.857,
+   "y": 71.387,
+   "w": 19.714,
+   "h": 4.624
+  },
+  {
+   "n": 9,
+   "title": "La inflación castiga a las regiones más ricas de España: País Vasco es un 27% más caro que Extremadura",
+   "x": 8.857,
+   "y": 30.026,
+   "w": 26.286,
+   "h": 4.753
+  },
+  {
+   "n": 15,
+   "title": "La 'malicia destos tiempos'. O por qué Cayetana resulta insoportable",
+   "x": 8.857,
+   "y": 50.321,
+   "w": 26.286,
+   "h": 8.478
+  },
+  {
+   "n": 18,
+   "title": "Última Nochevieja sin \"censura a la cultura\": entre Lorca y la lámpara de Aliexpress de Cristina Pedroche",
+   "x": 8.857,
+   "y": 64.387,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 20,
+   "title": "Cien adolescentes al borde de un ataque de nervios en el Mundial de piano que cumple un siglo de antigüedad",
+   "x": 8.857,
+   "y": 81.374,
+   "w": 19.714,
+   "h": 14.772
+  },
+  {
+   "n": 7,
+   "title": "Endrick sufre una fractura en el pie izquierdo y será baja varios meses tras ser operado",
+   "x": 8.857,
+   "y": 18.593,
+   "w": 82.286,
+   "h": 3.597
+  },
+  {
+   "n": 8,
+   "title": "25 años del euro en las calles: la historia de cómo España pasó del café a 20 duros al precio europeo",
+   "x": 8.857,
+   "y": 23.378,
+   "w": 54.286,
+   "h": 17.726
+  }
+ ]
+}
